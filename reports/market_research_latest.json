@@ -1,50 +1,10 @@
 {
-  "asof_utc": "2026-11-29T19:16:20.978182+00:00",
+  "asof_utc": "2026-11-29T20:56:46.669723+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-11-29T19:16:05.083098+00:00",
+    "asof_utc": "2026-11-29T20:56:31.303859+00:00",
     "training_cutoff_exclusive_utc_date": "2026-11-29",
     "events": [
-      {
-        "id": "serie_a:401874994",
-        "sport": "serie_a",
-        "home": "Como",
-        "away": "Juventus",
-        "start_utc": "2026-11-29T19:45:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "OVER_UNDER_2_5",
-            "sample_min": 38
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "BTTS",
-            "sample_min": 38
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "ASIAN_HOME_MINUS_0_5",
-            "sample_min": 38
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goal-lines",
-            "market": "STAT_73b60a83f156bee9",
-            "sample_min": 38
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goal-lines",
-            "market": "STAT_60e66ba79f025235",
-            "sample_min": 38
-          },
-          {
-            "family": "ELO_STANDARD",
-            "market": "1X2",
-            "sample_min": 80
-          }
-        ]
-      },
       {
         "id": "serie_a:401875095",
         "sport": "serie_a",
@@ -137,81 +97,6 @@
             "family": "ELO_STANDARD",
             "market": "1X2",
             "sample_min": 156
-          }
-        ]
-      },
-      {
-        "id": "ligue_1:401876389",
-        "sport": "ligue_1",
-        "home": "Lyon",
-        "away": "AS Monaco",
-        "start_utc": "2026-11-29T19:45:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "OVER_UNDER_2_5",
-            "sample_min": 92
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "BTTS",
-            "sample_min": 92
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "ASIAN_HOME_MINUS_0_5",
-            "sample_min": 92
-          },
-          {
-            "family": "ELO_STANDARD",
-            "market": "1X2",
-            "sample_min": 183
-          }
-        ]
-      },
-      {
-        "id": "la_liga:401882788",
-        "sport": "la_liga",
-        "home": "Real Sociedad",
-        "away": "Sevilla",
-        "start_utc": "2026-11-29T20:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "OVER_UNDER_2_5",
-            "sample_min": 97
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "BTTS",
-            "sample_min": 97
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goals",
-            "market": "ASIAN_HOME_MINUS_0_5",
-            "sample_min": 97
-          },
-          {
-            "family": "ELO_STANDARD",
-            "market": "1X2",
-            "sample_min": 196
-          }
-        ]
-      },
-      {
-        "id": "nba:401910054",
-        "sport": "nba",
-        "home": "Cleveland Cavaliers",
-        "away": "Miami Heat",
-        "start_utc": "2026-11-29T20:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 101
           }
         ]
       },
@@ -664,38 +549,48 @@
             "sample_min": 100
           }
         ]
+      },
+      {
+        "id": "epl:401879221",
+        "sport": "epl",
+        "home": "Coventry City",
+        "away": "Ipswich Town",
+        "start_utc": "2026-12-01T20:00:00+00:00",
+        "status": "INSUFFICIENT_HISTORY",
+        "forecasts": []
       }
     ]
   },
-  "new_forecasts": 2,
-  "new_settlements": 51,
+  "new_forecasts": 0,
+  "new_settlements": 9,
   "forecasts_total": 1158,
   "zero_stake_forecasts": 1021,
-  "open_observations": 48,
-  "settlements_total": 1107,
-  "candidate_markets": 56,
+  "open_observations": 39,
+  "settlements_total": 1116,
+  "candidate_markets": 44,
   "closing_line_values_available": 2,
   "blocks": {
-    "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 3,
-    "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 3,
-    "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 3,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 27,
-    "NEEDS_100_DISTINCT_EVENTS": 18,
-    "NEEDS_14_DISTINCT_MARKET_DATES": 13,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 27,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 20,
-    "CALIBRATION_ERROR_OVER_10PP": 18,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 6,
-    "missing_timestamped_BTTS_odds": 6,
-    "NEEDS_14_DAY_FORWARD_PERIOD": 7,
-    "NEEDS_TWO_BOOKMAKERS": 6,
-    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 5,
+    "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 2,
+    "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 2,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 22,
+    "NEEDS_100_DISTINCT_EVENTS": 14,
+    "NEEDS_14_DISTINCT_MARKET_DATES": 9,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 22,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 17,
+    "CALIBRATION_ERROR_OVER_10PP": 14,
+    "missing_timestamped_BTTS_odds": 3,
+    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 3,
+    "NEEDS_14_DAY_FORWARD_PERIOD": 5,
+    "NEEDS_TWO_BOOKMAKERS": 4,
+    "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 1,
     "EDGE_BELOW_4PP": 4,
-    "missing_timestamped_OVER_UNDER_2_5_odds": 3,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 9,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 5,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 8,
     "NEEDS_50_HOLDOUT_FORECASTS": 5,
     "HOLDOUT_CALIBRATION_ERROR_OVER_15PP": 5,
-    "missing_timestamped_ML_odds": 15
+    "missing_timestamped_ML_odds": 15,
+    "missing_timestamped_OVER_UNDER_2_5_odds": 1,
+    "insufficient_football_home_away_history": 1
   },
   "history": {
     "requests": 3,
@@ -703,20 +598,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261128&limit=300",
-        "sha256": "f06637ccd34f8a012b9ef00e70624c8138486235b1eb3047abf31182cb2f7f20",
-        "captured_at_utc": "2026-11-29T19:16:05.083098+00:00",
+        "sha256": "e270e1ecece320d20bc1780c8f5b10a396c657d388c690d74d2e6d1a4e1e26c1",
+        "captured_at_utc": "2026-11-29T20:56:31.303859+00:00",
         "completed_games": 2
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261128&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-11-29T19:16:05.083098+00:00",
+        "captured_at_utc": "2026-11-29T20:56:31.303859+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261128&limit=300",
-        "sha256": "9c4bc5dd4bd9aae2741c744b3503e20fd9fdfcf1fac7e7da6847a244f7469fd0",
-        "captured_at_utc": "2026-11-29T19:16:05.083098+00:00",
+        "sha256": "04ccd7badd4545dec3c5c1c0ecd716cd51147c099e71e66a6bfd85a7ca79e5e3",
+        "captured_at_utc": "2026-11-29T20:56:31.303859+00:00",
         "completed_games": 2
       }
     ],
@@ -1054,40 +949,6 @@
     }
   },
   "additional_market_backtests": {
-    "serie_a|STAT_73b60a83f156bee9": {
-      "n": 1212,
-      "brier": 0.3888550085017872,
-      "log_loss": 0.5731443250756572,
-      "uniform_brier": 0.5,
-      "uniform_log_loss": 0.6931471805599453,
-      "market_brier": null,
-      "roi": null,
-      "holdout": {
-        "from": "2025-11-01",
-        "n": 259,
-        "brier": 0.40405318675216034,
-        "log_loss": 0.588215937653087,
-        "ece": 0.0655193333822807
-      },
-      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
-    },
-    "serie_a|STAT_60e66ba79f025235": {
-      "n": 1305,
-      "brier": 0.31002579513721623,
-      "log_loss": 0.47568319607678666,
-      "uniform_brier": 0.5,
-      "uniform_log_loss": 0.6931471805599453,
-      "market_brier": null,
-      "roi": null,
-      "holdout": {
-        "from": "2025-10-29",
-        "n": 263,
-        "brier": 0.296943806855843,
-        "log_loss": 0.46025832123979293,
-        "ece": 0.05821074570858748
-      },
-      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
-    },
     "serie_a|STAT_b69a0aef44fb922f": {
       "n": 1666,
       "brier": 0.3788434346356823,
@@ -1169,42 +1030,6 @@
     ],
     "priced_specs": {
       "serie_a": {
-        "STAT_73b60a83f156bee9": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": 0.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
-        "STAT_60e66ba79f025235": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": -1.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
-        "STAT_9eb1c9fd6136298a": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": -0.25,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT",
-          "provider_market_key": "spreads"
-        },
-        "STAT_2904f94398cc8e45": {
-          "kind": "TOTAL",
-          "metric": "goals",
-          "line": 2.25,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT",
-          "provider_market_key": "totals"
-        },
         "STAT_b69a0aef44fb922f": {
           "kind": "SPREAD",
           "metric": "goals",
