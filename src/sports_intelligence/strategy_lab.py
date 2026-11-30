@@ -609,7 +609,9 @@ def run_strategy_lab(root: Path, now: dt.datetime, fetcher=fetch_text,
         cache = json.loads(archive_path.read_text(encoding="utf8"))
         attach_cached_odds(events, cache.get("snapshots", {}), now)
     # Retrieve confirmed results for ALL outstanding frozen rows, not only yesterday.
-    pending = {}
+    from . import market_price_research
+    price_rows = read_jsonl(root / market_price_research.JOURNAL)
+    pending = dict.fromkeys(market_price_research.pending(price_rows), True)
     for strategy in STRATEGIES:
         for r in read_jsonl(root / "data" / "strategy_ledgers" / (strategy.lower() + ".jsonl")):
             if r.get("status") == "OPEN" and parse_iso(r["start_utc"]) <= now:
@@ -648,6 +650,8 @@ def run_strategy_lab(root: Path, now: dt.datetime, fetcher=fetch_text,
     runtime = freshness(root, now, lab_asof=now.isoformat())
     runtime['scanner_recovery_outcome'] = os.getenv('V3_SCANNER_RECOVERY_OUTCOME','not_requested')
     risk = PaperRiskBook(root, allow_new_entries=not runtime['needs_scanner'])
+    price_report = market_price_research.run(root, events, finals, now, price_rows,
+                                             can_open=not runtime["needs_scanner"])
     market_research = run_research(root, events, models, now, risk, football_history=matches,
                                    previous_settlement_result=research_settlement_result,collect_team_stats=True,learning=learning,selection_experiment=selection_experiment)
     from .auxiliary_portfolios import open_auxiliary_markets
@@ -754,6 +758,7 @@ def run_strategy_lab(root: Path, now: dt.datetime, fetcher=fetch_text,
         "experiment": "PARALLEL_INDEPENDENT_PAPER_ACCOUNTS_V3",
         "daily_paper_minimum": daily_minimum,
         "daily_reference": daily_reference,
+        "market_price_research": price_report,
         "daily_activity": daily_activity,
         "aggregate_risk": risk.summary(),
         "admission_validation":admission_report,

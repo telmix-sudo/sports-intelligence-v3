@@ -13,6 +13,9 @@ FOOTBALL_SEASONS = ("2324", "2425", "2526", "2627")
 FOOTBALL_CSV_BASE = "https://www.football-data.co.uk/mmz4281"
 ESPN_BASE = "https://site.api.espn.com/apis/site/v2/sports"
 SCOREBOARDS = {
+    "primeira_liga": "soccer/por.1",
+    "championship": "soccer/eng.2",
+    "eredivisie": "soccer/ned.1",
     "epl": "soccer/eng.1",
     "la_liga": "soccer/esp.1",
     "bundesliga": "soccer/ger.1",

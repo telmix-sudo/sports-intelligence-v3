@@ -21,6 +21,9 @@ from .metrics import no_vig
 
 UTC = dt.timezone.utc
 ODDS_KEY_MAP = {
+    "primeira_liga": "soccer_portugal_primeira_liga",
+    "championship": "soccer_efl_champ",
+    "eredivisie": "soccer_netherlands_eredivisie",
     "epl": "soccer_epl",
     "la_liga": "soccer_spain_la_liga",
     "bundesliga": "soccer_germany_bundesliga",
@@ -42,7 +45,7 @@ SPORTS_PER_POLL = {
 POLL_HOURS_UTC = tuple(SPORTS_PER_POLL)
 MAX_CALLS_PER_DAY = 16  # backwards compatible name: HTTP requests
 MAX_CREDITS_PER_DAY = 16
-FOOTBALL = {"epl", "la_liga", "bundesliga", "serie_a", "ligue_1"}
+FOOTBALL = {"primeira_liga", "championship", "eredivisie", "epl", "la_liga", "bundesliga", "serie_a", "ligue_1"}
 MAX_SNAPSHOT_AGE_HOURS = 13
 MAX_BOOK_QUOTE_AGE_HOURS = 12
 

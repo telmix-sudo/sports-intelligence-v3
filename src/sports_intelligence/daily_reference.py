@@ -30,7 +30,7 @@ def local_day(timestamp: dt.datetime) -> str:
     return timestamp.astimezone(LOCAL).date().isoformat()
 
 
-def quote_for_reference(e: dict, now: dt.datetime) -> tuple | None:
+def quote_for_reference(e: dict, now: dt.datetime, *, outcomes: int | None = None) -> tuple | None:
     """The Odds API verified prices only. No ESPN non-timestamped odds."""
     try:
         if e.get("paper_execution_enabled") is False:return None
@@ -44,7 +44,7 @@ def quote_for_reference(e: dict, now: dt.datetime) -> tuple | None:
             int(quote.get("bookmaker_count", 0)) < 2):
             return None
         market = quote["market"]
-        required = 3 if e["sport"] in ("epl", "la_liga", "bundesliga", "serie_a", "ligue_1") else 2
+        required = outcomes or (3 if e["sport"] in ("epl", "la_liga", "bundesliga", "serie_a", "ligue_1") else 2)
         if market != ("1X2" if required == 3 else "ML"):
             return None
         prices = [float(x) for x in quote["decimal"]]
