@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T08:09:55.766358+00:00",
+  "generated_at_utc": "2026-11-30T11:38:46.706703+00:00",
   "v1_audit": {
     "rows": 5,
     "wins": 4,
@@ -18,33 +18,33 @@
   "v3_papers_with_stake": 0,
   "strategy_lab_snapshot": {
     "status": "AVAILABLE",
-    "asof_utc": "2026-11-30T02:58:35.353366+00:00",
+    "asof_utc": "2026-11-30T08:46:06.757058+00:00",
     "open_papers_by_strategy": {
-      "ELO_STANDARD": 7,
+      "ELO_STANDARD": 6,
       "ELO_DYNAMIC": 6,
       "POISSON_SHRINK": 6,
       "DIXON_COLES_LOW": 6,
       "ELO_POISSON_BLEND": 6,
       "CONSENSUS_SHRUNK": 6,
-      "DISAGREEMENT_VETO": 7,
-      "MARKET_ANCHORED": 6,
-      "MARKET_DAILY_REFERENCE": 10,
+      "DISAGREEMENT_VETO": 6,
+      "MARKET_ANCHORED": 5,
+      "MARKET_DAILY_REFERENCE": 9,
       "FREQ_SELECTIVE_1_3": 6,
-      "FREQ_BALANCED_3_5": 6,
+      "FREQ_BALANCED_3_5": 5,
       "FREQ_BROAD_5_10": 7
     },
     "settled_papers_by_strategy": {
-      "ELO_STANDARD": 141,
+      "ELO_STANDARD": 142,
       "ELO_DYNAMIC": 143,
       "POISSON_SHRINK": 143,
       "DIXON_COLES_LOW": 142,
       "ELO_POISSON_BLEND": 145,
       "CONSENSUS_SHRUNK": 146,
-      "DISAGREEMENT_VETO": 135,
-      "MARKET_ANCHORED": 142,
-      "MARKET_DAILY_REFERENCE": 299,
+      "DISAGREEMENT_VETO": 136,
+      "MARKET_ANCHORED": 143,
+      "MARKET_DAILY_REFERENCE": 300,
       "FREQ_SELECTIVE_1_3": 135,
-      "FREQ_BALANCED_3_5": 138,
+      "FREQ_BALANCED_3_5": 139,
       "FREQ_BROAD_5_10": 140
     },
     "note": "Independent portfolios: overlapping events, do not sum as unique bets or combine bankrolls."
@@ -53,7 +53,7 @@
   "observations_settled": 28,
   "observations_new_this_run": 0,
   "observations_settled_this_run": 0,
-  "prospective_event_count": 213,
+  "prospective_event_count": 219,
   "market_coverage": {
     "with_complete_odds": 9,
     "with_model": 0
@@ -152,193 +152,256 @@
     "reason": "CC BY-NC-SA licensing: opt-in research only"
   },
   "event_sources": {
-    "sources_checked": 36,
-    "sources_ok": 36,
+    "sources_checked": 48,
+    "sources_ok": 48,
     "sources_failed": 0,
     "errors": [],
     "provenance": [
       {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261129&limit=300",
+        "sha256": "0ce5e16de08da40e41129fcbc5403947ea983071071c294cd8f4f3f70145ca5d",
+        "fetched_at_utc": "2026-11-30T11:38:47.548145+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130&limit=300",
+        "sha256": "a1eb7cb974be5736e06144803d6b2cff40680dd8c54a251d27ec76974e466694",
+        "fetched_at_utc": "2026-11-30T11:38:47.625151+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261201&limit=300",
+        "sha256": "47a49b30162617d9de959829133becedcda38ea46aefc3eedfad9971b75f9625",
+        "fetched_at_utc": "2026-11-30T11:38:47.732091+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261202&limit=300",
+        "sha256": "47a49b30162617d9de959829133becedcda38ea46aefc3eedfad9971b75f9625",
+        "fetched_at_utc": "2026-11-30T11:38:47.887505+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261129&limit=300",
+        "sha256": "32dd2991f0c1f8140ff0bfb42fc9c0246f0b85d532fd57b4797ca3ecc9f8f6fb",
+        "fetched_at_utc": "2026-11-30T11:38:48.326252+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261130&limit=300",
+        "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
+        "fetched_at_utc": "2026-11-30T11:38:48.375593+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261201&limit=300",
+        "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
+        "fetched_at_utc": "2026-11-30T11:38:48.432649+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261202&limit=300",
+        "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
+        "fetched_at_utc": "2026-11-30T11:38:48.529905+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261129&limit=300",
+        "sha256": "5693d571386cfe097b79dc2d2692bc0ac3aa48a7896db287bdc79108ced352f8",
+        "fetched_at_utc": "2026-11-30T11:38:48.606647+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261130&limit=300",
+        "sha256": "25d3b29889170daa3757cc1e58fcbb9867bf09f0558d1a85b861ca5e68860155",
+        "fetched_at_utc": "2026-11-30T11:38:48.689969+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261201&limit=300",
+        "sha256": "25d3b29889170daa3757cc1e58fcbb9867bf09f0558d1a85b861ca5e68860155",
+        "fetched_at_utc": "2026-11-30T11:38:48.761958+00:00"
+      },
+      {
+        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261202&limit=300",
+        "sha256": "25d3b29889170daa3757cc1e58fcbb9867bf09f0558d1a85b861ca5e68860155",
+        "fetched_at_utc": "2026-11-30T11:38:48.921506+00:00"
+      },
+      {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129&limit=300",
         "sha256": "ea703760ee6157a87d47bd4a8e3d25fe3d348bd40b41bcd3ea6a45fc9bf14951",
-        "fetched_at_utc": "2026-11-30T08:09:56.321133+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.021753+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261130&limit=300",
         "sha256": "a5c5a407d8cdd27e2938f56575bfb80a4317f661175ef412aa57264d404723d9",
-        "fetched_at_utc": "2026-11-30T08:09:56.361947+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.157553+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201&limit=300",
-        "sha256": "4384014eb64df7589247edb7304f33e972e3f6ed4ca177581de1591a9311a058",
-        "fetched_at_utc": "2026-11-30T08:09:56.409133+00:00"
+        "sha256": "5de5c155908bb27e17e8bc05e44f39f2c1740af1033891acd1584b4fa2ac21cf",
+        "fetched_at_utc": "2026-11-30T11:38:49.290463+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202&limit=300",
-        "sha256": "93bcbaf720a3ecc994cf185e4fdc2906fe466d0a3a381335c174983032cba1e2",
-        "fetched_at_utc": "2026-11-30T08:09:56.462706+00:00"
+        "sha256": "a02aa2f53be63c83a6468e5f267a5039ccf26b88915569adcd8782935276c308",
+        "fetched_at_utc": "2026-11-30T11:38:49.376969+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261129&limit=300",
         "sha256": "46dd94825e103998b7dbac979a5f739fe4e396fed336b5339752daa034c9988a",
-        "fetched_at_utc": "2026-11-30T08:09:56.607308+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.475374+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261130&limit=300",
-        "sha256": "f3eedbd844869f1465598617c25f3404abf61c2fd3e2fdeb0eeaf3d09cb88756",
-        "fetched_at_utc": "2026-11-30T08:09:56.655519+00:00"
+        "sha256": "8acff2bcf664a2d5220dba1dff4570b9d586a84f9ca6c92126c822df6a93a8bf",
+        "fetched_at_utc": "2026-11-30T11:38:49.570386+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261201&limit=300",
         "sha256": "b7f00c50b93da9df133e784e0f2d9b441c033acd1b2f2db742411908a2708265",
-        "fetched_at_utc": "2026-11-30T08:09:56.690681+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.618995+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202&limit=300",
-        "sha256": "cda9c4a96cfa5e529c3dc4fdf7786b101026def5e3ff7a0f4110b889912104c1",
-        "fetched_at_utc": "2026-11-30T08:09:56.748272+00:00"
+        "sha256": "4a3ae52e5b305468e60a2dd2b1df129e76bf1198e5927de9c2e1190827145460",
+        "fetched_at_utc": "2026-11-30T11:38:49.728998+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261129&limit=300",
         "sha256": "e08e9e515119881c85dc7070c1c0286411c7860c0ff67bd1db87c7273df9a95c",
-        "fetched_at_utc": "2026-11-30T08:09:56.790994+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.874794+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261130&limit=300",
         "sha256": "9a5199d75b57f7af9bdd80b90350b4b9770f006241ede9182813ccf1c1aec25b",
-        "fetched_at_utc": "2026-11-30T08:09:56.825398+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:49.934621+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261201&limit=300",
         "sha256": "9a5199d75b57f7af9bdd80b90350b4b9770f006241ede9182813ccf1c1aec25b",
-        "fetched_at_utc": "2026-11-30T08:09:56.874159+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.001627+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261202&limit=300",
         "sha256": "9a5199d75b57f7af9bdd80b90350b4b9770f006241ede9182813ccf1c1aec25b",
-        "fetched_at_utc": "2026-11-30T08:09:56.921871+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.084432+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261129&limit=300",
         "sha256": "0fddad39209929a52f2e83ca9b07e06bd510ef86dd40a7906409f7d0728fec14",
-        "fetched_at_utc": "2026-11-30T08:09:56.983561+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.192715+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261130&limit=300",
-        "sha256": "b49defaa568e51c97f16201d2a203cf074e195a0e8b324624483c7b0450b4506",
-        "fetched_at_utc": "2026-11-30T08:09:57.026646+00:00"
+        "sha256": "89ff5e938b5bf1c30ccfeaa8993204679171ce68890aba7fe0e52276a1529936",
+        "fetched_at_utc": "2026-11-30T11:38:50.277429+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261201&limit=300",
         "sha256": "2048ebfe872d9a0cca6236e6397c9e0a3044969672cee3a2dfa21cf34c450d5b",
-        "fetched_at_utc": "2026-11-30T08:09:57.069764+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.348599+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261202&limit=300",
         "sha256": "2048ebfe872d9a0cca6236e6397c9e0a3044969672cee3a2dfa21cf34c450d5b",
-        "fetched_at_utc": "2026-11-30T08:09:57.106488+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.447841+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261129&limit=300",
         "sha256": "88af72d06177661872c39ab92649fb9ded33d50ae7034205d3d9273d8559ce71",
-        "fetched_at_utc": "2026-11-30T08:09:57.178002+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.627300+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261130&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-11-30T08:09:57.220734+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:50.674427+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261201&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-11-30T08:09:57.256170+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:51.893276+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261202&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-11-30T08:09:57.301713+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:52.100337+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129&limit=300",
-        "sha256": "50e5a9bee4f96f7b2b77debc31dbc7e6f3f06d5285c9d342075bba8b58554782",
-        "fetched_at_utc": "2026-11-30T08:09:57.354682+00:00"
+        "sha256": "d260a47b12171adc90222b18a4e16133dcd055449cd71fcbd430441c3496c8ad",
+        "fetched_at_utc": "2026-11-30T11:38:52.399061+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261130&limit=300",
-        "sha256": "90fd6e9bd59a398adf8ad2f0b17dff01e05a231ed156f968aa76dfaf036ffe0b",
-        "fetched_at_utc": "2026-11-30T08:09:57.393935+00:00"
+        "sha256": "28ee53def96b514472ce4e498d2be487b1b6b748331f13f5f3eb7f6d5008674a",
+        "fetched_at_utc": "2026-11-30T11:38:52.458763+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261201&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "fetched_at_utc": "2026-11-30T08:09:57.430622+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:52.548205+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261202&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "fetched_at_utc": "2026-11-30T08:09:57.562644+00:00"
+        "fetched_at_utc": "2026-11-30T11:38:52.593208+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=300",
-        "sha256": "330fc371c7944083bb96837933acdf6d860641abf5819cad0bb43fcba503f173",
-        "fetched_at_utc": "2026-11-30T08:09:57.622876+00:00"
+        "sha256": "31f049e90a9c7a6059223100f06298d37d9f0d0088e7e2ebf796c0c6b9bf2aa8",
+        "fetched_at_utc": "2026-11-30T11:38:54.194460+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=300",
-        "sha256": "c80dc43493a75f9a3cee45cbabe531f4e58255a82e1e85022dab3d041fe72afc",
-        "fetched_at_utc": "2026-11-30T08:09:57.695271+00:00"
+        "sha256": "62daf4926c4b8d3dc368130f772bda24e18fb77b5aa580d896b31753abbd9bfe",
+        "fetched_at_utc": "2026-11-30T11:38:55.316347+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=300",
-        "sha256": "da024681fff6fcbfeac2376a704658880efa7fc33b04a272aa188c29c6e7a638",
-        "fetched_at_utc": "2026-11-30T08:09:57.748822+00:00"
+        "sha256": "8b0df584d782dd63e84a79df834287b7a9e65ca65cf650137a59428d019af1c4",
+        "fetched_at_utc": "2026-11-30T11:38:55.422157+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202&limit=300",
-        "sha256": "5f5bacdf512fb4d890f79a9e7859a3bfb4f440de0944542312c8a34f6a2a52f8",
-        "fetched_at_utc": "2026-11-30T08:09:57.796249+00:00"
+        "sha256": "c2704b55e9e6f6939d7362f115049a7858bc12bf99e787a7fbcf776128acf1a2",
+        "fetched_at_utc": "2026-11-30T11:38:55.640244+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129&limit=300",
-        "sha256": "4df421bc3ab419ffb4bc66f7d14804ffe599f802d837fe567bec793f5f3b504f",
-        "fetched_at_utc": "2026-11-30T08:09:57.841505+00:00"
+        "sha256": "b20ea41ab2c49eff8f963759e5372a9c7a14c64a8498cf240b788d9a16507806",
+        "fetched_at_utc": "2026-11-30T11:38:55.720328+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261130&limit=300",
-        "sha256": "b8a217b4b3d5ffafc2bbff90893d0f1eca877c3abaa54ba39df0759b59d9a999",
-        "fetched_at_utc": "2026-11-30T08:09:57.886699+00:00"
+        "sha256": "18473b466350707525d765bb1a1531ed3912baf91149c50c48c616c8f677ea28",
+        "fetched_at_utc": "2026-11-30T11:38:56.153826+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261201&limit=300",
-        "sha256": "b687d989a6819517cb8e40ea5b3733c1be6fa7879ecf4f330d1d196e0a1568e3",
-        "fetched_at_utc": "2026-11-30T08:09:57.942616+00:00"
+        "sha256": "0488a44ededc1691e2a186074d48db0fdfd111b41bf235d01be45389fce49168",
+        "fetched_at_utc": "2026-11-30T11:38:56.877357+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261202&limit=300",
-        "sha256": "4aa9b102420b4eaf1912f28edc853305a2cee2106dbd93f66ee2b9dfaa2c1251",
-        "fetched_at_utc": "2026-11-30T08:09:57.987054+00:00"
+        "sha256": "07969caad96385e7a6744685a3383f476fae2db2d7a7f68de4820eac344badad",
+        "fetched_at_utc": "2026-11-30T11:38:56.983195+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261129&limit=300",
-        "sha256": "245bdecf88c489c488c47fb0d67e321a2e5965a310d6862ee7c144ed606e0652",
-        "fetched_at_utc": "2026-11-30T08:09:58.020981+00:00"
+        "sha256": "f74b65ec329e5e7c3018266109a383d50853fdd1be1796af897ec853215ad7e2",
+        "fetched_at_utc": "2026-11-30T11:38:57.110696+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261130&limit=300",
-        "sha256": "245bdecf88c489c488c47fb0d67e321a2e5965a310d6862ee7c144ed606e0652",
-        "fetched_at_utc": "2026-11-30T08:09:58.054521+00:00"
+        "sha256": "f74b65ec329e5e7c3018266109a383d50853fdd1be1796af897ec853215ad7e2",
+        "fetched_at_utc": "2026-11-30T11:38:57.184019+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261201&limit=300",
-        "sha256": "245bdecf88c489c488c47fb0d67e321a2e5965a310d6862ee7c144ed606e0652",
-        "fetched_at_utc": "2026-11-30T08:09:58.089638+00:00"
+        "sha256": "f74b65ec329e5e7c3018266109a383d50853fdd1be1796af897ec853215ad7e2",
+        "fetched_at_utc": "2026-11-30T11:38:57.236500+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261202&limit=300",
-        "sha256": "245bdecf88c489c488c47fb0d67e321a2e5965a310d6862ee7c144ed606e0652",
-        "fetched_at_utc": "2026-11-30T08:09:58.140599+00:00"
+        "sha256": "f74b65ec329e5e7c3018266109a383d50853fdd1be1796af897ec853215ad7e2",
+        "fetched_at_utc": "2026-11-30T11:38:57.287747+00:00"
       }
     ],
     "by_sport": {
+      "primeira_liga": 4,
+      "championship": 1,
+      "eredivisie": 5,
       "epl": 15,
       "la_liga": 7,
       "bundesliga": 3,
@@ -351,13 +414,13 @@
     }
   },
   "global_discovery": {
-    "asof_utc": "2026-11-30T08:09:55.766358+00:00",
+    "asof_utc": "2026-11-30T11:38:46.706703+00:00",
     "window_hours": 48,
     "modalities_in_catalog": 19,
     "modalities_queried": 19,
     "modalities_with_future_events": 7,
     "modalities_with_timestamped_odds": 3,
-    "future_events": 213,
+    "future_events": 219,
     "by_modality": {
       "american_football": {
         "catalog_sources": [
@@ -390,7 +453,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 7,
+        "queries": 2,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -403,9 +466,9 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 14,
+        "queries": 8,
         "query_errors": 0,
-        "future_events": 39,
+        "future_events": 45,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -430,7 +493,7 @@
         ],
         "queries": 4,
         "query_errors": 0,
-        "future_events": 2,
+        "future_events": 3,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -453,7 +516,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 9,
+        "queries": 6,
         "query_errors": 0,
         "future_events": 1,
         "events_with_odds": 0,
@@ -491,7 +554,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 2,
+        "queries": 1,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -504,7 +567,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 12,
+        "queries": 35,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -543,7 +606,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 7,
+        "queries": 12,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -557,9 +620,9 @@
           "The Odds API",
           "TheSportsDB free"
         ],
-        "queries": 88,
+        "queries": 75,
         "query_errors": 0,
-        "future_events": 146,
+        "future_events": 145,
         "events_with_odds": 2,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -639,14 +702,14 @@
           },
           {
             "family": "baseball",
-            "competition": "lls",
+            "competition": "college-softball",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "nba-summer-california",
-            "events": 0,
+            "competition": "womens-college-basketball",
+            "events": 5,
             "status": "OK"
           },
           {
@@ -657,43 +720,43 @@
           },
           {
             "family": "american_football",
-            "competition": "cfl",
+            "competition": "college-football",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "pga",
+            "competition": "lpga",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "ice_hockey",
-            "competition": "olympics-womens-ice-hockey",
-            "events": 0,
+            "competition": "pwhl",
+            "events": 1,
             "status": "OK"
           },
           {
             "family": "lacrosse",
-            "competition": "womens-college-lacrosse",
+            "competition": "pll",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "banni-fight",
+            "competition": "brazilian-freestyle",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "motorsport",
-            "competition": "nascar-truck",
+            "competition": "nascar-secondary",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "rugby_union",
-            "competition": "164205",
+            "competition": "271937",
             "events": 0,
             "status": "OK"
           },
@@ -705,505 +768,505 @@
           },
           {
             "family": "soccer",
-            "competition": "eng.1",
-            "events": 1,
+            "competition": "bol.1",
+            "events": 3,
             "status": "OK"
           },
           {
             "family": "tennis",
-            "competition": "wta",
+            "competition": "atp",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "volleyball",
-            "competition": "womens-college-volleyball",
+            "competition": "mens-college-volleyball",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "water_polo",
-            "competition": "womens-college-water-polo",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "baseball",
-            "competition": "mexican-winter-league",
+            "competition": "mens-college-water-polo",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "nba-summer-golden-state",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "golf",
-            "competition": "tgl",
+            "competition": "womens-olympics-basketball",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "banzay",
+            "competition": "budo",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "rugby_union",
-            "competition": "267979",
+            "competition": "272073",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.1",
+            "competition": "bol.copa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "cage-warriors",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "282",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bol.ply.rel",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "dream",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "283",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "fng",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289234",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.2",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "ifc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289237",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.camp.carioca",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "ifl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289262",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.camp.gaucho",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "k1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289271",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.camp.mineiro",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "ksw",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289272",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.camp.paulista",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "lfa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289274",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.copa_do_brazil",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "lfc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289277",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bra.supercopa_do_brazil",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "m1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "289279",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "caf.champions",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "mfc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "caf.championship",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "mvp",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "caf.confed",
             "events": 1,
             "status": "OK"
           },
           {
-            "family": "baseball",
-            "competition": "olympics-baseball",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "basketball",
-            "competition": "nba-summer-las-vegas",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "golf",
-            "competition": "womens-olympics-golf",
-            "events": 0,
-            "status": "OK"
-          },
-          {
             "family": "mma",
-            "competition": "barracao",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "268565",
+            "competition": "ofc",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fra.1",
+            "competition": "caf.cosafa",
             "events": 0,
             "status": "OK"
           },
           {
-            "family": "baseball",
-            "competition": "puerto-rican-winter-league",
+            "family": "mma",
+            "competition": "other",
             "events": 0,
             "status": "OK"
           },
           {
-            "family": "basketball",
-            "competition": "nba-summer-orlando",
+            "family": "soccer",
+            "competition": "caf.nations",
             "events": 0,
             "status": "OK"
           },
           {
-            "family": "golf",
-            "competition": "wtgl",
+            "family": "mma",
+            "competition": "pancrase",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "caf.nations_qual",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "pfl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "caf.w.nations",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "pride",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "campeones.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "proelite",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "can.w.nsl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "rfa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chi.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "rizin",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chi.1.promotion.relegation",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "roc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chi.copa_chi",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "sfl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chi.super_cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "shark-fights",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chn.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "shooto-brazil",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "chn.1.promotion.relegation",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "shooto-japan",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "club.friendly",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "shoxc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "col.1",
             "events": 2,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "battlezone",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "270555",
+            "competition": "strikeforce",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "ger.1",
+            "competition": "col.copa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "tfc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "col.superliga",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "tpf",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "ufc",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "vfc",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "baseball",
-            "competition": "venezuelan-winter-league",
+            "competition": "college-baseball",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "nba-summer-sacramento",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "bellator",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "270557",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "ita.1",
-            "events": 2,
-            "status": "OK"
-          },
-          {
-            "family": "baseball",
-            "competition": "world-baseball-classic",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "basketball",
-            "competition": "nba-summer-utah",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "benevides",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "270559",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.asian.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "basketball",
-            "competition": "nbl",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "big-fight",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "270563",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.champions",
-            "events": 6,
-            "status": "OK"
-          },
-          {
-            "family": "basketball",
-            "competition": "wnba",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "blackout",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.champions_qual",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "bosnia",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "boxe",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.cup_qual",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.cupq",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.saff.championship",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "afc.w.asian.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "aff.championship",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.2",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.3",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.copa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.copa_de_la_superliga",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.supercopa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.supercopa.internacional",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "arg.trofeo_de_la_campeones",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "aus.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "aus.w.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "aut.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "bel.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "bel.promotion.relegation",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "uefa.wchampions",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "uefa.wchampions_qual",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "uefa.weuro",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "uru.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "uru.2",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.ncaa.m.1",
-            "events": 1,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.ncaa.w.1",
-            "events": 8,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.nwsl",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.nwsl.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.open",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.usl.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.usl.l1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.usl.l1.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "usa.w.usl.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "ven.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "baseball",
-            "competition": "caribbean-series",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "basketball",
-            "competition": "fiba",
-            "events": 0,
+            "competition": "mens-college-basketball",
+            "events": 10,
             "status": "OK"
           },
           {
             "family": "american_football",
-            "competition": "ufl",
+            "competition": "xfl",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "eur",
+            "competition": "liv",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "ice_hockey",
-            "competition": "mens-college-hockey",
-            "events": 1,
-            "status": "OK"
-          },
-          {
-            "family": "lacrosse",
-            "competition": "nll",
+            "competition": "hockey-world-cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "absolute",
+            "competition": "affliction",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "motorsport",
-            "competition": "nascar-premier",
+            "competition": "irl",
             "events": 0,
             "status": "OK"
           }
@@ -1214,7 +1277,7 @@
       {
         "provider": "The Odds API",
         "usage_credits": 0,
-        "requests": 73,
+        "requests": 72,
         "catalog_families": [
           "american_football",
           "australian_football",
@@ -1316,7 +1379,7 @@
           {
             "family": "cricket",
             "competition": "International Twenty20",
-            "events": 0,
+            "events": 1,
             "status": "OK"
           },
           {
@@ -3044,7 +3107,7 @@
       "allocation": "UNPRICED_MODELLED_EVENTS_THEN_DIVERSITY_4_CREDITS_PER_6H_SLOT",
       "price_lookahead_hours": 48,
       "maximum_daily_credits": 16,
-      "expired_cached_quotes_removed": 16,
+      "expired_cached_quotes_removed": 0,
       "calls_today": 7,
       "credits_today": 9,
       "credits_remaining": 80,
@@ -3055,12 +3118,12 @@
         "basketball",
         "soccer"
       ],
-      "eligible_competitions": 25,
+      "eligible_competitions": 26,
       "goal_market_quotes": 41,
       "distinct_modelled_events_with_prices": 9,
       "declared_model_scope_priced_events": 9,
       "model_readiness_status": "FRESH",
-      "verified_ready_events": 30,
+      "verified_ready_events": 34,
       "discovery_only_credits_today": 0,
       "allocation_basis": "ACTUAL_FORECASTS_THEN_UNVERIFIED_SCOPE_THEN_ONE_DISCOVERY_CREDIT",
       "minimum_priced_event_target": 5,
@@ -3450,7 +3513,7 @@
     "allocation": "UNPRICED_MODELLED_EVENTS_THEN_DIVERSITY_4_CREDITS_PER_6H_SLOT",
     "price_lookahead_hours": 48,
     "maximum_daily_credits": 16,
-    "expired_cached_quotes_removed": 16,
+    "expired_cached_quotes_removed": 0,
     "calls_today": 7,
     "credits_today": 9,
     "credits_remaining": 80,
@@ -3461,12 +3524,12 @@
       "basketball",
       "soccer"
     ],
-    "eligible_competitions": 25,
+    "eligible_competitions": 26,
     "goal_market_quotes": 41,
     "distinct_modelled_events_with_prices": 9,
     "declared_model_scope_priced_events": 9,
     "model_readiness_status": "FRESH",
-    "verified_ready_events": 30,
+    "verified_ready_events": 34,
     "discovery_only_credits_today": 0,
     "allocation_basis": "ACTUAL_FORECASTS_THEN_UNVERIFIED_SCOPE_THEN_ONE_DISCOVERY_CREDIT",
     "minimum_priced_event_target": 5,
@@ -3841,6 +3904,55 @@
     }
   },
   "candidates": [
+    {
+      "id": "primeira_liga:401885386",
+      "sport": "primeira_liga",
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "start_utc": "2026-11-30T20:15:00+00:00",
+      "family": "soccer",
+      "competition": "primeira_liga",
+      "event_type": "MATCHUP",
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401885386",
+          "route": "soccer/por.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "primeira_liga:401885391",
+      "sport": "primeira_liga",
+      "home": "Casa Pia",
+      "away": "Braga",
+      "start_utc": "2026-11-30T20:15:00+00:00",
+      "family": "soccer",
+      "competition": "primeira_liga",
+      "event_type": "MATCHUP",
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401885391",
+          "route": "soccer/por.1"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "61b7d270b965f9804d2d2ed500f41214",
+          "sport_key": "soccer_portugal_primeira_liga"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
     {
       "id": "epl:401879221",
       "sport": "epl",
@@ -6508,362 +6620,314 @@
       "reason": "No calibrated model for sport"
     },
     {
-      "id": "espn_golf_wtgl:12130",
-      "sport": "espn_golf_wtgl",
-      "home": "Motor City Golf Club",
-      "away": "New York Golf Club",
-      "start_utc": "2026-12-02T01:00:00+00:00",
-      "family": "golf",
-      "competition": "wtgl",
-      "title": "New York GC vs. Motor City GC",
+      "id": "espn_basketball_womens-college-basketball:401927071",
+      "sport": "espn_basketball_womens-college-basketball",
+      "home": "Michigan Wolverines",
+      "away": "Southern Indiana Screaming Eagles",
+      "start_utc": "2026-12-01T00:00:00+00:00",
+      "family": "basketball",
+      "competition": "womens-college-basketball",
+      "title": "Southern Indiana Screaming Eagles at Michigan Wolverines",
       "event_type": "MATCHUP",
       "paper_execution_enabled": false,
       "sources": [
         {
           "provider": "ESPN",
-          "source_event_id": "12130",
-          "route": "golf/wtgl"
+          "source_event_id": "401927071",
+          "route": "basketball/womens-college-basketball"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_womens-college-basketball:401907168",
+      "sport": "espn_basketball_womens-college-basketball",
+      "home": "West Virginia Mountaineers",
+      "away": "Coppin State Eagles",
+      "start_utc": "2026-12-01T00:00:00+00:00",
+      "family": "basketball",
+      "competition": "womens-college-basketball",
+      "title": "Coppin State Eagles at West Virginia Mountaineers",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401907168",
+          "route": "basketball/womens-college-basketball"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_womens-college-basketball:401918921",
+      "sport": "espn_basketball_womens-college-basketball",
+      "home": "Maryland Terrapins",
+      "away": "Ball State Cardinals",
+      "start_utc": "2026-12-01T23:30:00+00:00",
+      "family": "basketball",
+      "competition": "womens-college-basketball",
+      "title": "Ball State Cardinals at Maryland Terrapins",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401918921",
+          "route": "basketball/womens-college-basketball"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_womens-college-basketball:401919678",
+      "sport": "espn_basketball_womens-college-basketball",
+      "home": "Drake Bulldogs",
+      "away": "Iowa Hawkeyes",
+      "start_utc": "2026-12-02T00:00:00+00:00",
+      "family": "basketball",
+      "competition": "womens-college-basketball",
+      "title": "Iowa Hawkeyes at Drake Bulldogs",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401919678",
+          "route": "basketball/womens-college-basketball"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_womens-college-basketball:401918787",
+      "sport": "espn_basketball_womens-college-basketball",
+      "home": "Nebraska Cornhuskers",
+      "away": "Omaha Mavericks",
+      "start_utc": "2026-12-02T01:00:00+00:00",
+      "family": "basketball",
+      "competition": "womens-college-basketball",
+      "title": "Omaha Mavericks at Nebraska Cornhuskers",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401918787",
+          "route": "basketball/womens-college-basketball"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_hockey_pwhl:401935172",
+      "sport": "espn_hockey_pwhl",
+      "home": "Seattle Torrent",
+      "away": "San Jose Sea Lions",
+      "start_utc": "2026-11-30T21:00:00+00:00",
+      "family": "ice_hockey",
+      "competition": "pwhl",
+      "title": "San Jose Sea Lions at Seattle Torrent",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401935172",
+          "route": "hockey/pwhl"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_bol.1:401930045",
+      "sport": "espn_soccer_bol.1",
+      "home": "Real Oruro",
+      "away": "ABB",
+      "start_utc": "2026-12-01T19:00:00+00:00",
+      "family": "soccer",
+      "competition": "bol.1",
+      "title": "ABB at Real Oruro",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401930045",
+          "route": "soccer/bol.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_bol.1:401930034",
+      "sport": "espn_soccer_bol.1",
+      "home": "Real Tomayapo",
+      "away": "Guabirá",
+      "start_utc": "2026-12-01T21:15:00+00:00",
+      "family": "soccer",
+      "competition": "bol.1",
+      "title": "Guabirá at Real Tomayapo",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401930034",
+          "route": "soccer/bol.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_bol.1:401930044",
+      "sport": "espn_soccer_bol.1",
+      "home": "Real Potosí",
+      "away": "Universitario de Vinto",
+      "start_utc": "2026-12-01T23:30:00+00:00",
+      "family": "soccer",
+      "competition": "bol.1",
+      "title": "Universitario de Vinto at Real Potosí",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401930044",
+          "route": "soccer/bol.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_caf.confed:401912490",
+      "sport": "espn_soccer_caf.confed",
+      "home": "CR Belouizdad",
+      "away": "Douanes",
+      "start_utc": "2026-12-01T19:00:00+00:00",
+      "family": "soccer",
+      "competition": "caf.confed",
+      "title": "Douanes at CR Belouizdad",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401912490",
+          "route": "soccer/caf.confed"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_col.1:401936053",
+      "sport": "espn_soccer_col.1",
+      "home": "Atlético Bucaramanga",
+      "away": "Deportivo Cali",
+      "start_utc": "2026-12-01T23:20:00+00:00",
+      "family": "soccer",
+      "competition": "col.1",
+      "title": "Deportivo Cali at Atlético Bucaramanga",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401936053",
+          "route": "soccer/col.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_soccer_col.1:401936046",
+      "sport": "espn_soccer_col.1",
+      "home": "América de Cali",
+      "away": "Millonarios",
+      "start_utc": "2026-12-02T01:30:00+00:00",
+      "family": "soccer",
+      "competition": "col.1",
+      "title": "Millonarios at América de Cali",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401936046",
+          "route": "soccer/col.1"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_mens-college-basketball:401920687",
+      "sport": "espn_basketball_mens-college-basketball",
+      "home": "UConn Huskies",
+      "away": "Rider Broncs",
+      "start_utc": "2026-11-30T23:30:00+00:00",
+      "family": "basketball",
+      "competition": "mens-college-basketball",
+      "title": "Rider Broncs at UConn Huskies",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401920687",
+          "route": "basketball/mens-college-basketball"
         },
         {
-          "provider": "ESPN",
-          "source_event_id": "12141",
-          "route": "golf/wtgl"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912594",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Kashiwa Reysol",
-      "away": "Cong An Ha Noi",
-      "start_utc": "2026-12-01T10:00:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Cong An Ha Noi at Kashiwa Reysol",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912594",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912583",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Pohang Steelers",
-      "away": "Shanghai Port FC",
-      "start_utc": "2026-12-01T10:00:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Shanghai Port FC at Pohang Steelers",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912583",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912595",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Vissel Kobe",
-      "away": "Newcastle Jets",
-      "start_utc": "2026-12-01T10:00:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Newcastle Jets at Vissel Kobe",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912595",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912593",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Beijing Guoan",
-      "away": "Ratchaburi FC",
-      "start_utc": "2026-12-01T12:15:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Ratchaburi FC at Beijing Guoan",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912593",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912581",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Buriram United",
-      "away": "Kyoto Sanga",
-      "start_utc": "2026-12-01T12:15:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Kyoto Sanga at Buriram United",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912581",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_afc.champions:401912582",
-      "sport": "espn_soccer_afc.champions",
-      "home": "Johor Darul Ta'zim",
-      "away": "Daejeon Hana Citizen FC",
-      "start_utc": "2026-12-01T12:15:00+00:00",
-      "family": "soccer",
-      "competition": "afc.champions",
-      "title": "Daejeon Hana Citizen FC at Johor Darul Ta'zim",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401912582",
-          "route": "soccer/afc.champions"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.m.1:401932617",
-      "sport": "espn_soccer_usa.ncaa.m.1",
-      "home": "Indiana",
-      "away": "Washington",
-      "start_utc": "2026-12-01T00:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.m.1",
-      "title": "Washington at Indiana",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932617",
-          "route": "soccer/usa.ncaa.m.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932680",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Virginia",
-      "away": "Duke",
-      "start_utc": "2026-11-30T21:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Duke at Virginia",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932680",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932686",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Michigan State",
-      "away": "Kansas",
-      "start_utc": "2026-11-30T23:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Kansas at Michigan State",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932686",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932679",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "North Carolina",
-      "away": "Stanford",
-      "start_utc": "2026-11-30T23:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Stanford at North Carolina",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932679",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932685",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Notre Dame",
-      "away": "Utah State",
-      "start_utc": "2026-11-30T23:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Utah State at Notre Dame",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932685",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932684",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Ohio State",
-      "away": "Purdue",
-      "start_utc": "2026-11-30T23:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Purdue at Ohio State",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932684",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932683",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Wake Forest",
-      "away": "Texas Tech",
-      "start_utc": "2026-11-30T23:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Texas Tech at Wake Forest",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932683",
-          "route": "soccer/usa.ncaa.w.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "espn_soccer_usa.ncaa.w.1:401932681",
-      "sport": "espn_soccer_usa.ncaa.w.1",
-      "home": "Vanderbilt",
-      "away": "Florida State",
-      "start_utc": "2026-12-01T00:00:00+00:00",
-      "family": "soccer",
-      "competition": "usa.ncaa.w.1",
-      "title": "Florida State at Vanderbilt",
-      "event_type": "MATCHUP",
-      "paper_execution_enabled": false,
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401932681",
-          "route": "soccer/usa.ncaa.w.1"
+          "provider": "The Odds API",
+          "source_event_id": "48f42ed200daf1ebace7f90ee82b55a0",
+          "sport_key": "basketball_ncaab"
         }
       ],
       "model_version": null,
@@ -6873,7 +6937,7 @@
       "reason": "No calibrated model for sport"
     }
   ],
-  "global_candidates_count": 213,
+  "global_candidates_count": 219,
   "candidate_preview_is_partial": true,
   "model_gate": "NO_TIMED_MARKET_BENCHMARK",
   "integrity": [
