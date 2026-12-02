@@ -30,6 +30,16 @@
   <div class="balance-notes"><p id="balanceOpen">Os saldos de cada carteira são apresentados separadamente.</p><p>Ganhos e perdas são o lucro ou prejuízo líquido das apostas liquidadas, pela data de liquidação em Portugal. As semanas vão de segunda-feira a domingo. Apostas abertas não entram no resultado realizado. Valores arredondados ao cêntimo; podem existir diferenças de 0,01 € entre os totais apresentados.</p><p>* Saldo no início do período, ou na criação da carteira se posterior. O saldo após resultados inclui apenas movimentos confirmados até ao último relatório; as stakes ainda abertas continuam incluídas nesse saldo.</p></div>
 </section>
 
+<section class="card space" id="day-trader" aria-labelledby="dayTraderTitle">
+  <h2 id="dayTraderTitle">Day Trader · operações simuladas</h2>
+  <p class="muted" id="dayTraderStatus" role="status">A carregar os resultados do Day Trader…</p>
+  <h3>Acompanhamento desde 2 de dezembro de 2026</h3>
+  <div class="scroll"><table><thead><tr><th>Banca inicial / limite / custo por lado</th><th>Saldo verificado</th><th>Resultado líquido</th><th>Operações fechadas</th></tr></thead><tbody id="dayTraderLive"></tbody></table></div>
+  <h3>Teste histórico · novembro de 2026</h3>
+  <p class="muted small">Resultados exploratórios condicionais. Houve lacunas nos dados de novembro.</p>
+  <div class="scroll"><table><thead><tr><th>Banca inicial / limite / custo por lado</th><th>Saldo final</th><th>Resultado líquido</th><th>Operações fechadas</th></tr></thead><tbody id="dayTraderBacktest"></tbody></table></div>
+</section>
+<script src="day-trader.js" defer></script>
 <section class="card space"><h2>Como interpretar os resultados</h2><p>Cada estratégia nova começa com <strong style="display:inline;font-size:inherit">1.000 € fictícios</strong>. As carteiras existentes preservam os seus saldos, lucros, perdas e previsões quando entra uma estratégia nova. Os testes históricos com OpenFootball avaliam Brier Score e Log Loss, não lucro retrospetivo: não existem odds históricas cronológicas neste conjunto. Valores mais baixos são melhores. Comparar métodos no mesmo histórico não os valida fora da amostra. A carteira MARKET DAILY REFERENCE usa o favorito do mercado apenas como controlo diário, sem vantagem estimada.</p><p id="status" class="warn" role="status">A procurar relatório...</p></section>
 <section class="card space"><h2>Meta diária de entradas fictícias</h2>
 <p class="muted">Mínimo diário: cinco apostas PAPER por carteira, até ao máximo de dez. As entradas normais mantêm os critérios de validação. Se faltarem entradas para chegar às cinco, o modo de pesquisa diária abre posições de 0,50 € fictícios, identificadas como não validadas. Mantêm-se odds genuínas anteriores ao jogo, pelo menos duas casas e os limites de exposição. Nos testes diários, um modelo só escolhe o seu favorito depois de passar a validação futura contra o mercado; até lá usa-se o favorito do mercado. A escolha contrária e o desvio de probabilidade continuam em comparação sem stake. Mais vitórias não garantem lucro.</p>
