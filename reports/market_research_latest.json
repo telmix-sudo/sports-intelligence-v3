@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-04T09:44:05.860741+00:00",
+  "asof_utc": "2026-12-04T11:17:37.408093+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-04T09:43:20.155957+00:00",
+    "asof_utc": "2026-12-04T11:17:03.795060+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-04",
     "events": [
       {
@@ -1492,11 +1492,20 @@
             "sample_min": 104
           }
         ]
+      },
+      {
+        "id": "eredivisie:401875524",
+        "sport": "eredivisie",
+        "home": "Heerenveen",
+        "away": "SC Cambuur",
+        "start_utc": "2026-12-06T11:15:00+00:00",
+        "status": "INSUFFICIENT_HISTORY",
+        "forecasts": []
       }
     ]
   },
-  "new_forecasts": 54,
-  "new_settlements": 38,
+  "new_forecasts": 0,
+  "new_settlements": 0,
   "forecasts_total": 1436,
   "zero_stake_forecasts": 1274,
   "open_observations": 82,
@@ -1507,62 +1516,44 @@
     "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 18,
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 7,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 7,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 73,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 70,
     "NEEDS_100_DISTINCT_EVENTS": 61,
     "NEEDS_14_DISTINCT_MARKET_DATES": 61,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 64,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 39,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 61,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 36,
     "CALIBRATION_ERROR_OVER_10PP": 51,
     "missing_timestamped_BTTS_odds": 21,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 20,
-    "EDGE_BELOW_4PP": 20,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 38,
+    "EDGE_BELOW_4PP": 19,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 37,
     "NEEDS_TWO_BOOKMAKERS": 29,
     "NEEDS_14_DAY_FORWARD_PERIOD": 2,
     "insufficient_football_home_away_history": 7,
+    "EXPERIMENTAL_EVENT_ALREADY_TRADED": 9,
     "missing_timestamped_ML_odds": 16,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 3,
     "missing_timestamped_OVER_UNDER_2_5_odds": 12
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203&limit=300",
-        "sha256": "c8f7142ede9bad1861cbb2e2e9babdfd1f3791081622a1457e329af05da9e612",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
+        "sha256": "3c50b41049c9c5f8f5a0e34966132400d6ded4048796ea495e6ea074138367f5",
+        "captured_at_utc": "2026-12-04T11:17:03.795060+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202&limit=300",
-        "sha256": "a603e38226261267bd4521f87b4cdaef1d6e8792cfaab5906243958d0fe76335",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
-        "completed_games": 11
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261203&limit=300",
-        "sha256": "ee2f0bbe9f5f12ba480a121a5874fa490df7917ec3b5be3b966b646b036a360c",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
-        "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261202&limit=300",
-        "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
+        "sha256": "0deadec6208c34d19fe468220fa81e7873259fd968b772e127e10e2b50c82707",
+        "captured_at_utc": "2026-12-04T11:17:03.795060+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261203&limit=300",
-        "sha256": "940a05ada1849555d74d3d938befd484650cad8c7a6338f58e0727408608d93a",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
+        "sha256": "99a35364412ea0bd86ff8a6b0796e8725acb144437cd8c09c104698d1d80ed88",
+        "captured_at_utc": "2026-12-04T11:17:03.795060+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261202&limit=300",
-        "sha256": "dd4dbf6ec7b02e3702c52f6d5cf133178065da8930b3d34f3f543d0c2d85c641",
-        "captured_at_utc": "2026-12-04T09:43:20.155957+00:00",
-        "completed_games": 3
       }
     ],
     "games_per_sport": {
@@ -1885,7 +1876,7 @@
   },
   "team_statistics_history": {
     "scoreboard_requests": 0,
-    "summary_requests": 1,
+    "summary_requests": 0,
     "events_with_statistics": 3597,
     "failures": [],
     "missing_stats": 0,
