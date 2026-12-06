@@ -1,124 +1,10 @@
 {
-  "asof_utc": "2026-12-06T17:55:21.589404+00:00",
+  "asof_utc": "2026-12-06T18:17:03.330241+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-06T17:55:08.767013+00:00",
+    "asof_utc": "2026-12-06T18:16:39.606259+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-06",
     "events": [
-      {
-        "id": "primeira_liga:401885381",
-        "sport": "primeira_liga",
-        "home": "Estoril",
-        "away": "Vitória de Guimaraes",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "INSUFFICIENT_HISTORY",
-        "forecasts": []
-      },
-      {
-        "id": "nfl:401873098",
-        "sport": "nfl",
-        "home": "Atlanta Falcons",
-        "away": "Detroit Lions",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 24
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873100",
-        "sport": "nfl",
-        "home": "Chicago Bears",
-        "away": "Jacksonville Jaguars",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 25
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873097",
-        "sport": "nfl",
-        "home": "Cleveland Browns",
-        "away": "Cincinnati Bengals",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 23
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873102",
-        "sport": "nfl",
-        "home": "Tennessee Titans",
-        "away": "Washington Commanders",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 23
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873099",
-        "sport": "nfl",
-        "home": "New Orleans Saints",
-        "away": "Green Bay Packers",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 23
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873095",
-        "sport": "nfl",
-        "home": "New York Giants",
-        "away": "San Francisco 49ers",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 23
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873101",
-        "sport": "nfl",
-        "home": "Tampa Bay Buccaneers",
-        "away": "Los Angeles Chargers",
-        "start_utc": "2026-12-06T18:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 23
-          }
-        ]
-      },
       {
         "id": "serie_a:401874995",
         "sport": "serie_a",
@@ -682,27 +568,27 @@
       }
     ]
   },
-  "new_forecasts": 5,
-  "new_settlements": 40,
+  "new_forecasts": 0,
+  "new_settlements": 0,
   "forecasts_total": 1585,
   "zero_stake_forecasts": 1413,
   "open_observations": 50,
   "settlements_total": 1525,
-  "candidate_markets": 46,
+  "candidate_markets": 39,
   "closing_line_values_available": 13,
   "blocks": {
-    "NEEDS_50_HOLDOUT_FORECASTS": 6,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 19,
-    "NEEDS_100_DISTINCT_EVENTS": 6,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 19,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 19,
-    "CALIBRATION_ERROR_OVER_10PP": 6,
     "missing_timestamped_OVER_UNDER_2_5_odds": 4,
     "missing_timestamped_BTTS_odds": 4,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 4,
     "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 13,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 16,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 16,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 16,
     "EDGE_BELOW_4PP": 5,
     "CONSERVATIVE_EV_BELOW_1_PERCENT": 5,
+    "NEEDS_50_HOLDOUT_FORECASTS": 3,
+    "NEEDS_100_DISTINCT_EVENTS": 3,
+    "CALIBRATION_ERROR_OVER_10PP": 3,
     "missing_timestamped_ML_odds": 5,
     "insufficient_football_home_away_history": 2
   },
@@ -712,20 +598,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205&limit=300",
-        "sha256": "f2a4c8e9c1f77d5113a7350939a63b1770d491ff50139386fd03c76afbacff26",
-        "captured_at_utc": "2026-12-06T17:55:08.767013+00:00",
+        "sha256": "f7a6940b5f1439328cbad30e8281a585bdb5aae9de4986139f011b3c66598088",
+        "captured_at_utc": "2026-12-06T18:16:39.606259+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261205&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-06T17:55:08.767013+00:00",
+        "captured_at_utc": "2026-12-06T18:16:39.606259+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261205&limit=300",
-        "sha256": "42c5c768aaff29caed462c8972738533c2009f9e4c17b1124f9cd588711aad41",
-        "captured_at_utc": "2026-12-06T17:55:08.767013+00:00",
+        "sha256": "331c1aebe0177042f68b8d538db3431991d6a574dfb89dc0afac6debfff21904",
+        "captured_at_utc": "2026-12-06T18:16:39.606259+00:00",
         "completed_games": 5
       }
     ],
