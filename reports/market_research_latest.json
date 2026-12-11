@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-11T03:33:37.156873+00:00",
+  "asof_utc": "2026-12-11T04:47:29.325112+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-11T03:33:00.192759+00:00",
+    "asof_utc": "2026-12-11T04:46:44.600367+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-11",
     "events": [
       {
@@ -1241,25 +1241,26 @@
       }
     ]
   },
-  "new_forecasts": 19,
-  "new_settlements": 22,
+  "new_forecasts": 0,
+  "new_settlements": 6,
   "forecasts_total": 1705,
   "zero_stake_forecasts": 1508,
-  "open_observations": 39,
-  "settlements_total": 1659,
+  "open_observations": 34,
+  "settlements_total": 1665,
   "candidate_markets": 97,
   "closing_line_values_available": 14,
   "blocks": {
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 4,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 4,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 27,
-    "NEEDS_100_DISTINCT_EVENTS": 19,
-    "NEEDS_14_DISTINCT_MARKET_DATES": 19,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 24,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 13,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 22,
+    "NEEDS_100_DISTINCT_EVENTS": 18,
+    "NEEDS_14_DISTINCT_MARKET_DATES": 18,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 19,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 9,
     "CALIBRATION_ERROR_OVER_10PP": 14,
-    "EDGE_BELOW_4PP": 19,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 24,
+    "EDGE_BELOW_4PP": 17,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 21,
+    "EXPERIMENTAL_EVENT_ALREADY_TRADED": 21,
     "NEEDS_14_DAY_FORWARD_PERIOD": 7,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 17,
     "NEEDS_TWO_BOOKMAKERS": 12,
@@ -1267,48 +1268,30 @@
     "insufficient_football_home_away_history": 8,
     "missing_timestamped_OVER_UNDER_2_5_odds": 16,
     "missing_timestamped_BTTS_odds": 16,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 5,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 1,
     "missing_timestamped_ML_odds": 21
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=300",
-        "sha256": "3463232bb433b57567f879f43613705610fd77079f70e720d0dcec5a96425116",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
-        "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261209&limit=300",
-        "sha256": "400e79b62731813b12d2c1ecb29ab04e74cb89b7600fa9f0ddcd195a96e191e1",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
+        "sha256": "5dec971c68291431c199f00f5cd85f636b25ff5325f7af6f0206e35df218a61b",
+        "captured_at_utc": "2026-12-11T04:46:44.600367+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261210&limit=300",
-        "sha256": "247733626a11afca2a3d567feb0defe84de564040806b6db254c139586635dde",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
-        "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261209&limit=300",
-        "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
+        "sha256": "821d92fa235243487cddeebdf54dc08a2280b5a7250c02dd947965116ac94010",
+        "captured_at_utc": "2026-12-11T04:46:44.600367+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261210&limit=300",
-        "sha256": "b883bf622e4020a49850195ca4ef362a811895251b2362214ba3ee741acbbb02",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
+        "sha256": "df18a6178ec2cd74067369309de0f81fba532a409802a4c2d46c84433b36e743",
+        "captured_at_utc": "2026-12-11T04:46:44.600367+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261209&limit=300",
-        "sha256": "59344bcb86c1628a08a57f71cde284ed1de8feaa365a2a91bd18634993ade049",
-        "captured_at_utc": "2026-12-11T03:33:00.192759+00:00",
-        "completed_games": 3
       }
     ],
     "games_per_sport": {
@@ -1630,8 +1613,8 @@
     }
   },
   "team_statistics_history": {
-    "scoreboard_requests": 3,
-    "summary_requests": 10,
+    "scoreboard_requests": 0,
+    "summary_requests": 0,
     "events_with_statistics": 3656,
     "failures": [],
     "missing_stats": 0,
@@ -5647,11 +5630,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 979.155,
-    "pnl_eur": -20.845,
+    "bankroll_eur": 979.5,
+    "pnl_eur": -20.5,
     "positions": 197,
-    "open_exposure_eur": 3.5,
-    "open": 7,
+    "open_exposure_eur": 3.0,
+    "open": 6,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
