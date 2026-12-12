@@ -6,7 +6,7 @@ on:
     types: [completed]
     branches: [main]
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "53 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -21,11 +21,10 @@ permissions:
 
 concurrency:
   group: v3-health-audit
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   inspect:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -41,4 +40,29 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m sports_intelligence.runtime_freshness --recover
       - name: Audit last report, balances and overdue official results
+        if: always()
         run: python scripts/check_v3_health.py
+      - name: Verify published freshness independently of recovery request
+        if: always()
+        env:
+          PYTHONPATH: src
+        run: |
+          git pull --ff-only origin main
+          python - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from pathlib import Path
+          from sports_intelligence.runtime_freshness import freshness
+          status = freshness(Path("."), dt.datetime.now(dt.timezone.utc))
+          print(json.dumps(status, allow_nan=False))
+          unhealthy = status["needs_scanner"] or status["needs_laboratory"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\n## Published data freshness\n\n")
+              out.write("Status: **" + ("DEGRADED" if unhealthy else "FRESH") + "**\n\n")
+              for name, info in status["components"].items():
+                  out.write(f"- {name}: {info['status']} (age: {info['age_minutes']} min)\n")
+          if unhealthy:
+              print("::error::Published PAPER data are not fresh; recovery is not yet verified")
+              raise SystemExit(1)
+          PY
