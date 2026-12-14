@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-14T07:58:40.756340+00:00",
+  "asof_utc": "2026-12-14T09:11:31.784871+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-14T07:58:18.101913+00:00",
+    "asof_utc": "2026-12-14T09:10:56.416461+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-14",
     "events": [
       {
@@ -31,11 +31,6 @@
           {
             "family": "MULTIMARKET-1.0.0-goal-lines",
             "market": "STAT_60e66ba79f025235",
-            "sample_min": 77
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goal-lines",
-            "market": "STAT_73b60a83f156bee9",
             "sample_min": 77
           },
           {
@@ -664,72 +659,54 @@
       }
     ]
   },
-  "new_forecasts": 39,
-  "new_settlements": 43,
+  "new_forecasts": 0,
+  "new_settlements": 0,
   "forecasts_total": 1924,
   "zero_stake_forecasts": 1712,
   "open_observations": 45,
   "settlements_total": 1874,
-  "candidate_markets": 60,
+  "candidate_markets": 59,
   "closing_line_values_available": 20,
   "blocks": {
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 7,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 7,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 45,
-    "NEEDS_100_DISTINCT_EVENTS": 29,
-    "NEEDS_14_DISTINCT_MARKET_DATES": 28,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 45,
-    "CALIBRATION_ERROR_OVER_10PP": 19,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 33,
-    "NEEDS_TWO_BOOKMAKERS": 4,
-    "EDGE_BELOW_4PP": 19,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 24,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 39,
+    "NEEDS_100_DISTINCT_EVENTS": 28,
+    "NEEDS_14_DISTINCT_MARKET_DATES": 27,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 39,
+    "CALIBRATION_ERROR_OVER_10PP": 18,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 28,
+    "EDGE_BELOW_4PP": 18,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 23,
+    "NEEDS_TWO_BOOKMAKERS": 3,
     "insufficient_football_home_away_history": 2,
-    "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 2,
+    "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 1,
     "missing_timestamped_BTTS_odds": 1,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 1,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 16,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 11,
     "missing_timestamped_ML_odds": 13
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=300",
-        "sha256": "1fbbcb808f9dca02b948dced260c232bed10b324790a5b91125d5a4fded6f577",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
+        "sha256": "bedec01e4f575b71502245e8c0aa4ec45444650949c7f9dd6989414b3fcb2104",
+        "captured_at_utc": "2026-12-14T09:10:56.416461+00:00",
         "completed_games": 4
       },
       {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=300",
-        "sha256": "451925d2828ee2c9235747e9dd9c04949d619fed92a06e73b8b0ad3377803147",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
-        "completed_games": 8
-      },
-      {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=300",
-        "sha256": "0e3813dc59801cdb9da930923162319b0256eee9e0548cf3c228d7b7e0ed645f",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
+        "sha256": "97da6e3fa6592b138fb29204210a626c5692f4784c3ed79dce96605de4dd50c1",
+        "captured_at_utc": "2026-12-14T09:10:56.416461+00:00",
         "completed_games": 12
       },
       {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261212&limit=300",
-        "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
-        "completed_games": 0
-      },
-      {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261213&limit=300",
-        "sha256": "d169924b7825a359eee0f8bf32d035a610d529a0956351fff7816c6e5f92d50a",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
+        "sha256": "5f0a6cd2eb209c2359230016178ea241d5570f271bde3b3ade90c8c8c7028e7f",
+        "captured_at_utc": "2026-12-14T09:10:56.416461+00:00",
         "completed_games": 2
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261212&limit=300",
-        "sha256": "9bf5aaacebfa1006d6d6ed3f8a54cfda8885478540896dfbaa74cab2da294b68",
-        "captured_at_utc": "2026-12-14T07:58:18.101913+00:00",
-        "completed_games": 13
       }
     ],
     "games_per_sport": {
@@ -1052,7 +1029,7 @@
   },
   "team_statistics_history": {
     "scoreboard_requests": 0,
-    "summary_requests": 19,
+    "summary_requests": 0,
     "events_with_statistics": 3700,
     "failures": [],
     "missing_stats": 0,
@@ -1165,23 +1142,6 @@
         "brier": 0.296943806855843,
         "log_loss": 0.46025832123979293,
         "ece": 0.05821074570858748
-      },
-      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
-    },
-    "serie_a|STAT_73b60a83f156bee9": {
-      "n": 1212,
-      "brier": 0.3888550085017872,
-      "log_loss": 0.5731443250756572,
-      "uniform_brier": 0.5,
-      "uniform_log_loss": 0.6931471805599453,
-      "market_brier": null,
-      "roi": null,
-      "holdout": {
-        "from": "2025-11-01",
-        "n": 259,
-        "brier": 0.40405318675216034,
-        "log_loss": 0.588215937653087,
-        "ece": 0.0655193333822807
       },
       "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
     },
@@ -1569,15 +1529,6 @@
           "settlement_block": null,
           "provider_market_key": "spreads"
         },
-        "STAT_73b60a83f156bee9": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": 0.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
         "STAT_da016301f271bb98": {
           "kind": "TOTAL",
           "metric": "goals",
@@ -1738,15 +1689,6 @@
           "team": null,
           "period": "FULL_TIME",
           "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
-        "STAT_600b9748de573be1": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": -1.25,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT",
           "provider_market_key": "spreads"
         }
       }
