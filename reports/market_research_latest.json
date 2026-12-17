@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-17T02:29:41.329306+00:00",
+  "asof_utc": "2026-12-17T03:33:33.695132+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-17T02:29:27.339700+00:00",
+    "asof_utc": "2026-12-17T03:33:14.786653+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-17",
     "events": [
       {
@@ -73,36 +73,6 @@
         "start_utc": "2026-12-18T20:00:00+00:00",
         "status": "INSUFFICIENT_HISTORY",
         "forecasts": []
-      },
-      {
-        "id": "nba:401910129",
-        "sport": "nba",
-        "home": "Minnesota Timberwolves",
-        "away": "Los Angeles Lakers",
-        "start_utc": "2026-12-17T02:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 116
-          }
-        ]
-      },
-      {
-        "id": "nhl:401892945",
-        "sport": "nhl",
-        "home": "Vegas Golden Knights",
-        "away": "San Jose Sharks",
-        "start_utc": "2026-12-17T03:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nhl",
-            "market": "ML",
-            "sample_min": 112
-          }
-        ]
       },
       {
         "id": "nba:401910130",
@@ -616,75 +586,72 @@
             "sample_min": 120
           }
         ]
+      },
+      {
+        "id": "nhl:401892960",
+        "sport": "nhl",
+        "home": "Vegas Golden Knights",
+        "away": "New York Islanders",
+        "start_utc": "2026-12-19T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nhl",
+            "market": "ML",
+            "sample_min": 108
+          }
+        ]
       }
     ]
   },
-  "new_forecasts": 11,
-  "new_settlements": 5,
+  "new_forecasts": 0,
+  "new_settlements": 9,
   "forecasts_total": 1987,
   "zero_stake_forecasts": 1760,
-  "open_observations": 32,
-  "settlements_total": 1947,
-  "candidate_markets": 45,
+  "open_observations": 25,
+  "settlements_total": 1956,
+  "candidate_markets": 44,
   "closing_line_values_available": 20,
   "blocks": {
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 20,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 14,
     "NEEDS_100_DISTINCT_EVENTS": 8,
     "NEEDS_14_DISTINCT_MARKET_DATES": 8,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 20,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 17,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 14,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 11,
     "CALIBRATION_ERROR_OVER_10PP": 9,
     "NEEDS_TWO_BOOKMAKERS": 6,
-    "EDGE_BELOW_4PP": 8,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 9,
+    "EDGE_BELOW_4PP": 6,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 7,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 2,
     "insufficient_goals_history": 2,
     "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 1,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 12,
-    "missing_timestamped_ML_odds": 20,
+    "missing_timestamped_ML_odds": 21,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 6,
     "insufficient_football_home_away_history": 1,
     "missing_timestamped_OVER_UNDER_2_5_odds": 1,
     "missing_timestamped_BTTS_odds": 1
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=300",
-        "sha256": "8308c0c177250a10a297519b69bcbd70a142d97e9f65b9a0ad97121a863cd1dd",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
+        "sha256": "ad4a43625e0b0a9b0365ec202bb0087bb441c81f04cd76f7a5aa4b8538c19e01",
+        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215&limit=300",
-        "sha256": "45c778501b1274c22c0046a120f800385fa997884d6a8f05ccaf71c08a46962b",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
-        "completed_games": 2
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261216&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
-        "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261215&limit=300",
-        "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
+        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=300",
-        "sha256": "68068ccefe9b37e6a3b6fb1dd848821aeb994f8aab34fe25b1cfd79c3b359cad",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
+        "sha256": "0e8438ab8dfff9d804db5c5bd0713095f1e80d77efc1483ed7cd17884d53baec",
+        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261215&limit=300",
-        "sha256": "05f6dbcc50af25e5b7fa35a24b20a763f7702f854368a5f949e60715d41fd2e8",
-        "captured_at_utc": "2026-12-17T02:29:27.339700+00:00",
-        "completed_games": 11
       }
     ],
     "games_per_sport": {
@@ -4699,11 +4666,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 978.6,
-    "pnl_eur": -21.4,
+    "bankroll_eur": 978.445,
+    "pnl_eur": -21.555,
     "positions": 227,
-    "open_exposure_eur": 4.0,
-    "open": 8,
+    "open_exposure_eur": 3.0,
+    "open": 6,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
