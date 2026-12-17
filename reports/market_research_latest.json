@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-17T03:33:33.695132+00:00",
+  "asof_utc": "2026-12-17T09:55:41.250903+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-17T03:33:14.786653+00:00",
+    "asof_utc": "2026-12-17T09:55:22.100654+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-17",
     "events": [
       {
@@ -26,11 +26,6 @@
           {
             "family": "MULTIMARKET-1.0.0-goals",
             "market": "ASIAN_HOME_MINUS_0_5",
-            "sample_min": 70
-          },
-          {
-            "family": "MULTIMARKET-1.0.0-goal-lines",
-            "market": "STAT_961be547146ff10b",
             "sample_min": 70
           },
           {
@@ -59,20 +54,46 @@
             "sample_min": 70
           },
           {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_da016301f271bb98",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_1cd60dc370eb6569",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_c48c2661010fd72d",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_2e230ad49950dc73",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_c122fd6d54f99fd5",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_b901fb2c5c55b9d9",
+            "sample_min": 70
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goal-lines",
+            "market": "STAT_be845dd6a34c7281",
+            "sample_min": 70
+          },
+          {
             "family": "ELO_STANDARD",
             "market": "1X2",
             "sample_min": 140
           }
         ]
-      },
-      {
-        "id": "championship:401880078",
-        "sport": "championship",
-        "home": "West Bromwich Albion",
-        "away": "Sheffield United",
-        "start_utc": "2026-12-18T20:00:00+00:00",
-        "status": "INSUFFICIENT_HISTORY",
-        "forecasts": []
       },
       {
         "id": "nba:401910130",
@@ -316,6 +337,15 @@
             "sample_min": 156
           }
         ]
+      },
+      {
+        "id": "championship:401880078",
+        "sport": "championship",
+        "home": "West Bromwich Albion",
+        "away": "Sheffield United",
+        "start_utc": "2026-12-18T20:00:00+00:00",
+        "status": "INSUFFICIENT_HISTORY",
+        "forecasts": []
       },
       {
         "id": "nba:401910133",
@@ -604,30 +634,30 @@
       }
     ]
   },
-  "new_forecasts": 0,
-  "new_settlements": 9,
-  "forecasts_total": 1987,
-  "zero_stake_forecasts": 1760,
-  "open_observations": 25,
-  "settlements_total": 1956,
-  "candidate_markets": 44,
+  "new_forecasts": 8,
+  "new_settlements": 7,
+  "forecasts_total": 1995,
+  "zero_stake_forecasts": 1768,
+  "open_observations": 27,
+  "settlements_total": 1963,
+  "candidate_markets": 50,
   "closing_line_values_available": 20,
   "blocks": {
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 14,
-    "NEEDS_100_DISTINCT_EVENTS": 8,
-    "NEEDS_14_DISTINCT_MARKET_DATES": 8,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 14,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 11,
-    "CALIBRATION_ERROR_OVER_10PP": 9,
-    "NEEDS_TWO_BOOKMAKERS": 6,
-    "EDGE_BELOW_4PP": 6,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 7,
-    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 2,
-    "insufficient_goals_history": 2,
     "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 1,
-    "missing_timestamped_ML_odds": 21,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 6,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 21,
+    "NEEDS_100_DISTINCT_EVENTS": 14,
+    "NEEDS_14_DISTINCT_MARKET_DATES": 14,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 21,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 15,
+    "CALIBRATION_ERROR_OVER_10PP": 11,
+    "EDGE_BELOW_4PP": 13,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 15,
+    "NEEDS_TWO_BOOKMAKERS": 3,
+    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 2,
+    "NEEDS_14_DAY_FORWARD_PERIOD": 1,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 7,
     "insufficient_football_home_away_history": 1,
+    "missing_timestamped_ML_odds": 20,
     "missing_timestamped_OVER_UNDER_2_5_odds": 1,
     "missing_timestamped_BTTS_odds": 1
   },
@@ -637,20 +667,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261216&limit=300",
-        "sha256": "ad4a43625e0b0a9b0365ec202bb0087bb441c81f04cd76f7a5aa4b8538c19e01",
-        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
+        "sha256": "cac2e9596cf252e640c7b59e976d49948a4409f9655a3d4d871f5aaadc10e6b3",
+        "captured_at_utc": "2026-12-17T09:55:22.100654+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261216&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
+        "captured_at_utc": "2026-12-17T09:55:22.100654+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=300",
-        "sha256": "0e8438ab8dfff9d804db5c5bd0713095f1e80d77efc1483ed7cd17884d53baec",
-        "captured_at_utc": "2026-12-17T03:33:14.786653+00:00",
+        "sha256": "360de0e7baa01d8ec5e21f60f3eab89a87e1e4750f5f64188eed1e649d09a356",
+        "captured_at_utc": "2026-12-17T09:55:22.100654+00:00",
         "completed_games": 0
       }
     ],
@@ -988,23 +1018,6 @@
     }
   },
   "additional_market_backtests": {
-    "bundesliga|STAT_961be547146ff10b": {
-      "n": 1300,
-      "brier": 0.3504715288281813,
-      "log_loss": 0.5279108066134863,
-      "uniform_brier": 0.5,
-      "uniform_log_loss": 0.6931471805599453,
-      "market_brier": null,
-      "roi": null,
-      "holdout": {
-        "from": "2025-10-26",
-        "n": 256,
-        "brier": 0.3328668911960014,
-        "log_loss": 0.5066763212982998,
-        "ece": 0.04309966996857489
-      },
-      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
-    },
     "bundesliga|STAT_c3bf160eebc9f0a7": {
       "n": 1038,
       "brier": 0.3866116315734244,
@@ -1089,6 +1102,125 @@
         "ece": 0.022284220722157636
       },
       "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_da016301f271bb98": {
+      "n": 1036,
+      "brier": 0.4957748304085211,
+      "log_loss": 0.6895588558164811,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-11-01",
+        "n": 203,
+        "brier": 0.49654631099088986,
+        "log_loss": 0.6896570012000524,
+        "ece": 0.11596977655048842
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_1cd60dc370eb6569": {
+      "n": 1300,
+      "brier": 0.07454956788897273,
+      "log_loss": 0.164907408439439,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-26",
+        "n": 256,
+        "brier": 0.06943994955452108,
+        "log_loss": 0.15535178134247202,
+        "ece": 0.00977596538953763
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_c48c2661010fd72d": {
+      "n": 1213,
+      "brier": 0.07975066484326909,
+      "log_loss": 0.17359247648998782,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-26",
+        "n": 237,
+        "brier": 0.07459272880134003,
+        "log_loss": 0.16300740166706676,
+        "ece": 0.011959976046349356
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_2e230ad49950dc73": {
+      "n": 1158,
+      "brier": 0.2066978658202179,
+      "log_loss": 0.35736783231069386,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-19",
+        "n": 234,
+        "brier": 0.20531674880588344,
+        "log_loss": 0.34520271691649873,
+        "ece": 0.022102983216824884
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_b901fb2c5c55b9d9": {
+      "n": 1300,
+      "brier": 0.017477678037243028,
+      "log_loss": 0.05381986375324726,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-26",
+        "n": 256,
+        "brier": 0.02338659116609713,
+        "log_loss": 0.06198176035704804,
+        "ece": 0.006202721738589132
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_be845dd6a34c7281": {
+      "n": 1300,
+      "brier": 0.0077710749174073335,
+      "log_loss": 0.02607938317005374,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-26",
+        "n": 256,
+        "brier": 0.015522072449999983,
+        "log_loss": 0.04404760957966455,
+        "ece": 0.0012588361005481316
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
+    },
+    "bundesliga|STAT_c122fd6d54f99fd5": {
+      "n": 1012,
+      "brier": 0.3307807394127293,
+      "log_loss": 0.5145658819137234,
+      "uniform_brier": 0.5,
+      "uniform_log_loss": 0.6931471805599453,
+      "market_brier": null,
+      "roi": null,
+      "holdout": {
+        "from": "2025-10-18",
+        "n": 217,
+        "brier": 0.3109280031710804,
+        "log_loss": 0.4932862691275365,
+        "ece": 0.08174616841961416
+      },
+      "scope": "DATE_GROUPED_FIXED_PARAMETERS_SCORE_BACKTEST_NO_HISTORICAL_ODDS"
     }
   },
   "market_catalog": {
@@ -1102,45 +1234,7 @@
       "throw_ins"
     ],
     "priced_specs": {
-      "championship": {
-        "STAT_73b60a83f156bee9": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": 0.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
-        "STAT_2904f94398cc8e45": {
-          "kind": "TOTAL",
-          "metric": "goals",
-          "line": 2.25,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT",
-          "provider_market_key": "totals"
-        },
-        "STAT_60e66ba79f025235": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": -1.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        }
-      },
       "bundesliga": {
-        "STAT_961be547146ff10b": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": -1.5,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
         "STAT_c3bf160eebc9f0a7": {
           "kind": "TOTAL",
           "metric": "goals",
@@ -1148,7 +1242,7 @@
           "team": null,
           "period": "FULL_TIME",
           "settlement_block": null,
-          "provider_market_key": "totals"
+          "provider_market_key": "alternate_totals"
         },
         "STAT_3467965f94bbdcae": {
           "kind": "TOTAL",
@@ -1184,6 +1278,78 @@
           "team": null,
           "period": "FULL_TIME",
           "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_da016301f271bb98": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 3.0,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_1cd60dc370eb6569": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 6.5,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_c48c2661010fd72d": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 6.0,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_2e230ad49950dc73": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 5.0,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_c122fd6d54f99fd5": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 2.0,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_b901fb2c5c55b9d9": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 7.5,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_be845dd6a34c7281": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 8.5,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": null,
+          "provider_market_key": "alternate_totals"
+        },
+        "STAT_2d1014453e700026": {
+          "kind": "TOTAL",
+          "metric": "goals",
+          "line": 3.75,
+          "team": null,
+          "period": "FULL_TIME",
+          "settlement_block": "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT",
           "provider_market_key": "alternate_totals"
         }
       }
@@ -4666,11 +4832,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 978.445,
-    "pnl_eur": -21.555,
+    "bankroll_eur": 977.945,
+    "pnl_eur": -22.055,
     "positions": 227,
-    "open_exposure_eur": 3.0,
-    "open": 6,
+    "open_exposure_eur": 2.5,
+    "open": 5,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
