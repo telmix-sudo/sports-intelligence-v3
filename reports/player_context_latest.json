@@ -1,6 +1,6 @@
 {
   "version": "PLAYER-CONTEXT-1.0",
-  "asof_utc": "2026-12-20T13:23:05.153956+00:00",
+  "asof_utc": "2026-12-20T13:48:34.380718+00:00",
   "source": {
     "requests": 24,
     "catalog_requests": 0,
@@ -16,64 +16,6 @@
     "paid_requests": 0
   },
   "events": [
-    {
-      "event_id": "eredivisie:401875509",
-      "sport": "eredivisie",
-      "home": "Feyenoord Rotterdam",
-      "away": "FC Twente",
-      "start_utc": "2026-12-20T13:30:00+00:00",
-      "context_utc": "2026-12-20T07:06:48.431290+00:00",
-      "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
-      "candidate_probability": null,
-      "influences_daily_selection": false,
-      "teams": {
-        "home": {
-          "id": "142",
-          "name": "Feyenoord Rotterdam",
-          "injury_report": false,
-          "players": {},
-          "starters": [],
-          "lineup_confirmed": false
-        },
-        "away": {
-          "id": "152",
-          "name": "FC Twente",
-          "injury_report": false,
-          "players": {},
-          "starters": [],
-          "lineup_confirmed": false
-        }
-      }
-    },
-    {
-      "event_id": "eredivisie:401875504",
-      "sport": "eredivisie",
-      "home": "SC Cambuur",
-      "away": "FC Groningen",
-      "start_utc": "2026-12-20T13:30:00+00:00",
-      "context_utc": "2026-12-20T07:06:48.764190+00:00",
-      "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
-      "candidate_probability": null,
-      "influences_daily_selection": false,
-      "teams": {
-        "home": {
-          "id": "3736",
-          "name": "SC Cambuur",
-          "injury_report": false,
-          "players": {},
-          "starters": [],
-          "lineup_confirmed": false
-        },
-        "away": {
-          "id": "145",
-          "name": "FC Groningen",
-          "injury_report": false,
-          "players": {},
-          "starters": [],
-          "lineup_confirmed": false
-        }
-      }
-    },
     {
       "event_id": "epl:401878739",
       "sport": "epl",
@@ -130,7 +72,7 @@
       "features": [
         0.0,
         0.0740892456592599,
-        -0.003662332546296443
+        -0.0011338329431217486
       ],
       "details": {
         "home": {
@@ -187,8 +129,8 @@
       "home": "Nottingham Forest",
       "away": "Everton",
       "start_utc": "2026-12-20T14:00:00+00:00",
-      "context_utc": "2026-12-20T06:24:17.433587+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.502027+00:00",
+      "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -197,16 +139,94 @@
           "name": "Nottingham Forest",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "179497",
+            "238990",
+            "343964",
+            "338876",
+            "238886",
+            "275842",
+            "303765",
+            "146679",
+            "213718",
+            "243396",
+            "307114"
+          ],
+          "lineup_confirmed": true
         },
         "away": {
           "id": "368",
           "name": "Everton",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "159443",
+            "311963",
+            "155226",
+            "286965",
+            "262594",
+            "340640",
+            "282978",
+            "368864",
+            "276220",
+            "252389",
+            "301166"
+          ],
+          "lineup_confirmed": true
+        }
+      },
+      "mode": "LINEUP",
+      "features": [
+        0.0,
+        -0.10325706039991756,
+        0.0
+      ],
+      "details": {
+        "home": {
+          "prior_games": 5,
+          "confirmed_lineup": true,
+          "out_minutes_share": 0.0,
+          "history_event_ids": [
+            "epl:401878741",
+            "epl:401878747",
+            "epl:401879220",
+            "epl:401879225",
+            "epl:401879238"
+          ],
+          "history_latest_start_utc": "2026-12-13T14:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-18T14:26:14.964025+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": 0.0,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.0,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {},
+          "players": []
+        },
+        "away": {
+          "prior_games": 5,
+          "confirmed_lineup": true,
+          "out_minutes_share": 0.0,
+          "history_event_ids": [
+            "epl:401878745",
+            "epl:401879212",
+            "epl:401878751",
+            "epl:401879229",
+            "epl:401879237"
+          ],
+          "history_latest_start_utc": "2026-12-13T14:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-18T14:26:14.908705+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": 0.0,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.0,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {},
+          "players": []
         }
       }
     },
@@ -298,8 +318,8 @@
       "home": "Venezia",
       "away": "Monza",
       "start_utc": "2026-12-20T14:00:00+00:00",
-      "context_utc": "2026-12-20T01:00:49.703136+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.589983+00:00",
+      "status": "SCORING_FORM_UNAVAILABLE",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -308,16 +328,40 @@
           "name": "Venezia",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "289560",
+            "186457",
+            "170663",
+            "328300",
+            "263705",
+            "221057",
+            "366972",
+            "181192",
+            "346916",
+            "288472",
+            "388285"
+          ],
+          "lineup_confirmed": true
         },
         "away": {
           "id": "4007",
           "name": "Monza",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "250460",
+            "364223",
+            "301278",
+            "390673",
+            "224455",
+            "362776",
+            "353013",
+            "259871",
+            "234951",
+            "384482",
+            "355359"
+          ],
+          "lineup_confirmed": true
         }
       }
     },
@@ -327,8 +371,8 @@
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "start_utc": "2026-12-20T14:30:00+00:00",
-      "context_utc": "2026-12-20T07:06:48.452701+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.509881+00:00",
+      "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -337,16 +381,92 @@
           "name": "SC Freiburg",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "338852",
+            "171701",
+            "219316",
+            "364596",
+            "170209",
+            "179571",
+            "337079",
+            "303031",
+            "231190",
+            "214203",
+            "238525"
+          ],
+          "lineup_confirmed": true
         },
         "away": {
           "id": "134",
           "name": "VfB Stuttgart",
           "injury_report": false,
           "players": {},
-          "starters": [],
-          "lineup_confirmed": false
+          "starters": [
+            "362585",
+            "216225",
+            "332574",
+            "372026",
+            "308461",
+            "241742",
+            "304019",
+            "290232",
+            "336595",
+            "268951",
+            "269136"
+          ],
+          "lineup_confirmed": true
+        }
+      },
+      "mode": "LINEUP",
+      "features": [
+        0.0,
+        0.22550505050505054,
+        -0.0041100207622355445
+      ],
+      "details": {
+        "home": {
+          "prior_games": 4,
+          "confirmed_lineup": true,
+          "out_minutes_share": 0.0,
+          "history_event_ids": [
+            "bundesliga:401884706",
+            "bundesliga:401884715",
+            "bundesliga:401884724",
+            "bundesliga:401884728"
+          ],
+          "history_latest_start_utc": "2026-12-13T14:30:00+00:00",
+          "history_latest_capture_utc": "2026-12-17T16:57:15.077134+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": 0.0,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.0,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {},
+          "players": []
+        },
+        "away": {
+          "prior_games": 4,
+          "confirmed_lineup": true,
+          "out_minutes_share": 0.0,
+          "history_event_ids": [
+            "bundesliga:401884708",
+            "bundesliga:401884710",
+            "bundesliga:401884726",
+            "bundesliga:401884729"
+          ],
+          "history_latest_start_utc": "2026-12-12T14:30:00+00:00",
+          "history_latest_capture_utc": "2026-12-18T18:57:51.077619+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": 0.0,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.0,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {},
+          "players": []
         }
       }
     },
@@ -530,8 +650,8 @@
       "home": "Alavés",
       "away": "Elche",
       "start_utc": "2026-12-20T17:30:00+00:00",
-      "context_utc": "2026-12-20T01:00:49.541033+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.512917+00:00",
+      "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -559,8 +679,8 @@
       "home": "Getafe",
       "away": "Levante",
       "start_utc": "2026-12-20T17:30:00+00:00",
-      "context_utc": "2026-12-20T01:27:44.762519+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.692334+00:00",
+      "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -1122,7 +1242,7 @@
       "home": "Washington Commanders",
       "away": "Atlanta Falcons",
       "start_utc": "2026-12-20T18:00:00+00:00",
-      "context_utc": "2026-12-19T02:42:21.118961+00:00",
+      "context_utc": "2026-12-20T13:48:33.568676+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -1132,33 +1252,33 @@
           "name": "Washington Commanders",
           "injury_report": true,
           "players": {
-            "3929865": {
-              "id": "3929865",
-              "name": "Charles Omenihu",
-              "availability": "OUT",
-              "reported_status": "out",
-              "reported_utc": "2026-12-19T01:22Z"
-            },
             "5081432": {
               "id": "5081432",
               "name": "Antonio Williams",
               "availability": "UNCERTAIN",
               "reported_status": "questionable",
-              "reported_utc": "2026-12-18T21:06Z"
+              "reported_utc": "2026-12-20T12:49Z"
+            },
+            "4361577": {
+              "id": "4361577",
+              "name": "Dyami Brown",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-19T21:58Z"
             },
             "4262199": {
               "id": "4262199",
               "name": "Sam Cosmi",
               "availability": "UNCERTAIN",
               "reported_status": "questionable",
-              "reported_utc": "2026-12-15T01:36Z"
+              "reported_utc": "2026-12-19T02:38Z"
             },
-            "4361577": {
-              "id": "4361577",
-              "name": "Dyami Brown",
+            "3929865": {
+              "id": "3929865",
+              "name": "Charles Omenihu",
               "availability": "OUT",
               "reported_status": "out",
-              "reported_utc": "2026-12-14T20:09Z"
+              "reported_utc": "2026-12-19T01:22Z"
             },
             "4426948": {
               "id": "4426948",
@@ -1197,19 +1317,19 @@
               "reported_status": "questionable",
               "reported_utc": "2026-12-18T22:55Z"
             },
-            "4241474": {
-              "id": "4241474",
-              "name": "Brian Robinson Jr.",
-              "availability": "OUT",
-              "reported_status": "injured reserve",
-              "reported_utc": "2026-12-18T18:34Z"
-            },
             "3128303": {
               "id": "3128303",
               "name": "Josh Woods",
               "availability": "UNCERTAIN",
               "reported_status": "questionable",
               "reported_utc": "2026-12-17T20:18Z"
+            },
+            "4360423": {
+              "id": "4360423",
+              "name": "Michael Penix Jr.",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-10T20:49Z"
             }
           },
           "starters": [],
@@ -1223,7 +1343,7 @@
       "home": "Carolina Panthers",
       "away": "Cincinnati Bengals",
       "start_utc": "2026-12-20T18:00:00+00:00",
-      "context_utc": "2026-12-19T08:01:22.749561+00:00",
+      "context_utc": "2026-12-20T13:48:33.703717+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -1233,6 +1353,27 @@
           "name": "Carolina Panthers",
           "injury_report": true,
           "players": {
+            "4427132": {
+              "id": "4427132",
+              "name": "Ikem Ekwonu",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-20T01:52Z"
+            },
+            "4034948": {
+              "id": "4034948",
+              "name": "Feleipe Franks",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-20T00:55Z"
+            },
+            "4362847": {
+              "id": "4362847",
+              "name": "Jaycee Horn",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-20T00:36Z"
+            },
             "4362647": {
               "id": "4362647",
               "name": "Damien Lewis",
@@ -1240,33 +1381,12 @@
               "reported_status": "questionable",
               "reported_utc": "2026-12-19T02:11Z"
             },
-            "4427132": {
-              "id": "4427132",
-              "name": "Ikem Ekwonu",
-              "availability": "OUT",
-              "reported_status": "out",
-              "reported_utc": "2026-12-19T02:07Z"
-            },
             "4036063": {
               "id": "4036063",
               "name": "Patrick Jones II",
               "availability": "OUT",
               "reported_status": "out",
               "reported_utc": "2026-12-19T01:47Z"
-            },
-            "4362847": {
-              "id": "4362847",
-              "name": "Jaycee Horn",
-              "availability": "OUT",
-              "reported_status": "injured reserve",
-              "reported_utc": "2026-12-18T22:20Z"
-            },
-            "4034948": {
-              "id": "4034948",
-              "name": "Feleipe Franks",
-              "availability": "OUT",
-              "reported_status": "out",
-              "reported_utc": "2026-12-18T22:15Z"
             }
           },
           "starters": [],
@@ -1282,14 +1402,14 @@
               "name": "Samaje Perine",
               "availability": "UNCERTAIN",
               "reported_status": "questionable",
-              "reported_utc": "2026-12-18T17:44Z"
+              "reported_utc": "2026-12-20T13:10Z"
             },
             "3051746": {
               "id": "3051746",
               "name": "Oren Burks",
               "availability": "OUT",
               "reported_status": "injured reserve",
-              "reported_utc": "2026-12-17T00:17Z"
+              "reported_utc": "2026-12-20T01:48Z"
             },
             "4710752": {
               "id": "4710752",
@@ -1503,7 +1623,7 @@
         -0.2,
         0.0,
         0.4673316456133446,
-        0.1785714285714286
+        0.1785714285714285
       ],
       "details": {
         "home": {
@@ -1837,7 +1957,7 @@
       "home": "Santa Clara",
       "away": "Vitória de Guimaraes",
       "start_utc": "2026-12-20T20:30:00+00:00",
-      "context_utc": "2026-12-20T01:00:49.667051+00:00",
+      "context_utc": "2026-12-20T13:48:33.614566+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -2343,9 +2463,12 @@
       "home": "Detroit Red Wings",
       "away": "Tampa Bay Lightning",
       "start_utc": "2026-12-20T22:00:00+00:00",
-      "context_utc": "2026-12-18T23:05:48.071185+00:00",
-      "status": "CONTEXT_STALE",
-      "candidate_probability": null,
+      "context_utc": "2026-12-20T13:48:33.616420+00:00",
+      "status": "SHADOW_MODEL",
+      "candidate_probability": [
+        0.45362448342420825,
+        0.5463755165757918
+      ],
       "influences_daily_selection": false,
       "teams": {
         "home": {
@@ -2353,19 +2476,12 @@
           "name": "Detroit Red Wings",
           "injury_report": true,
           "players": {
-            "2590824": {
-              "id": "2590824",
-              "name": "John Gibson",
-              "availability": "UNCERTAIN",
-              "reported_status": "day-to-day",
-              "reported_utc": "2026-12-18T13:55Z"
-            },
             "5149175": {
               "id": "5149175",
               "name": "Nate Danielson",
               "availability": "UNCERTAIN",
               "reported_status": "day-to-day",
-              "reported_utc": "2026-12-18T02:02Z"
+              "reported_utc": "2026-12-20T12:56Z"
             },
             "3942714": {
               "id": "3942714",
@@ -2373,13 +2489,6 @@
               "availability": "OUT",
               "reported_status": "injured reserve",
               "reported_utc": "2026-12-17T14:30Z"
-            },
-            "4233576": {
-              "id": "4233576",
-              "name": "Michael Rasmussen",
-              "availability": "OUT",
-              "reported_status": "out",
-              "reported_utc": "2026-12-17T13:57Z"
             },
             "3942043": {
               "id": "3942043",
@@ -2397,12 +2506,19 @@
           "name": "Tampa Bay Lightning",
           "injury_report": true,
           "players": {
+            "3094261": {
+              "id": "3094261",
+              "name": "Yanni Gourde",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:18Z"
+            },
             "2976847": {
               "id": "2976847",
               "name": "Andrei Vasilevskiy",
-              "availability": "UNCERTAIN",
-              "reported_status": "day-to-day",
-              "reported_utc": "2026-12-18T13:55Z"
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T17:00Z"
             },
             "5146599": {
               "id": "5146599",
@@ -2424,18 +2540,190 @@
               "availability": "OUT",
               "reported_status": "injured reserve",
               "reported_utc": "2026-11-27T19:34Z"
-            },
-            "5080155": {
-              "id": "5080155",
-              "name": "Conor Geekie",
-              "availability": "OUT",
-              "reported_status": "injured reserve",
-              "reported_utc": "2026-11-24T15:34Z"
             }
           },
           "starters": [],
           "lineup_confirmed": false
         }
+      },
+      "mode": "INJURY_REPORT",
+      "features": [
+        -0.0841176747680806,
+        0.011463021614713565,
+        -0.04166666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0025315205257953055,
+        0.06660982808862437
+      ],
+      "details": {
+        "home": {
+          "prior_games": 10,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.0174417958548647,
+          "history_event_ids": [
+            "nhl:401892916",
+            "nhl:401892905",
+            "nhl:401892859",
+            "nhl:401892845",
+            "nhl:401892831",
+            "nhl:401892812",
+            "nhl:401892802",
+            "nhl:401892789",
+            "nhl:401892762",
+            "nhl:401892739"
+          ],
+          "history_latest_start_utc": "2026-12-13T00:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-15T07:05:44.397848+00:00",
+          "uncertain_minutes_share": 0.011463021614713565,
+          "scoring_form_change": -0.09201444946722637,
+          "unmatched_reported_players": [
+            "3942714"
+          ],
+          "unknown_out_count": 1,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.0,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {
+            "5149175": {
+              "played_games": 3,
+              "wins_when_played": 0,
+              "games_without_recorded_minutes": 7,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "3942043": {
+              "played_games": 4,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 6,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "5149175",
+              "name": "Nate Danielson",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-20T12:56Z",
+              "average_prior_minutes": 3.4383333333333335
+            },
+            {
+              "id": "3942043",
+              "name": "Mason Appleton",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-05T03:26Z",
+              "average_prior_minutes": 5.2316666666666665
+            }
+          ]
+        },
+        "away": {
+          "prior_games": 10,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.1015594706229453,
+          "history_event_ids": [
+            "nhl:401892925",
+            "nhl:401892911",
+            "nhl:401892897",
+            "nhl:401892864",
+            "nhl:401892811",
+            "nhl:401892799",
+            "nhl:401892783",
+            "nhl:401892769",
+            "nhl:401892744",
+            "nhl:401892729"
+          ],
+          "history_latest_start_utc": "2026-12-14T01:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-15T07:05:44.526462+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": -0.09454596999302167,
+          "unmatched_reported_players": [
+            "2976847"
+          ],
+          "unknown_out_count": 1,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.04166666666666667,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {
+            "3094261": {
+              "played_games": 10,
+              "wins_when_played": 4,
+              "games_without_recorded_minutes": 0,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "5146599": {
+              "played_games": 4,
+              "wins_when_played": 1,
+              "games_without_recorded_minutes": 6,
+              "wins_without_recorded_minutes": 3,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4065019": {
+              "played_games": 2,
+              "wins_when_played": 0,
+              "games_without_recorded_minutes": 8,
+              "wins_without_recorded_minutes": 4,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4588205": {
+              "played_games": 4,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 6,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "3094261",
+              "name": "Yanni Gourde",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:18Z",
+              "average_prior_minutes": 14.790000000000001
+            },
+            {
+              "id": "5146599",
+              "name": "Emil Lilleberg",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-07T15:54Z",
+              "average_prior_minutes": 5.9816666666666665
+            },
+            {
+              "id": "4065019",
+              "name": "Brandon Hagel",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-12-05T16:12Z",
+              "average_prior_minutes": 3.9366666666666665
+            },
+            {
+              "id": "4588205",
+              "name": "Pontus Holmberg",
+              "availability": "OUT",
+              "reported_status": "injured reserve",
+              "reported_utc": "2026-11-27T19:34Z",
+              "average_prior_minutes": 5.411666666666667
+            }
+          ]
+        }
+      },
+      "training_events": 73,
+      "base_probability": [
+        0.44186148135195924,
+        0.5581385186480408
+      ],
+      "forward_validation": {
+        "n": 28,
+        "dates": 6,
+        "eligible": false,
+        "market_n": 28,
+        "market_dates": 6
       }
     },
     {
@@ -3665,8 +3953,8 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "start_utc": "2026-12-21T20:00:00+00:00",
-      "context_utc": "2026-12-20T07:06:48.458909+00:00",
-      "status": "CONTEXT_STALE",
+      "context_utc": "2026-12-20T13:48:33.671601+00:00",
+      "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
       "teams": {
@@ -4320,11 +4608,261 @@
       "home": "Minnesota Timberwolves",
       "away": "Phoenix Suns",
       "start_utc": "2026-12-22T01:00:00+00:00",
-      "context_utc": null,
-      "status": "NO_CONTEXT_CAPTURED_YET",
+      "context_utc": "2026-12-20T13:48:33.516413+00:00",
+      "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
       "candidate_probability": null,
       "influences_daily_selection": false,
-      "teams": null
+      "teams": {
+        "home": {
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "injury_report": true,
+          "players": {
+            "4432847": {
+              "id": "4432847",
+              "name": "Terrence Shannon Jr.",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-18T17:57Z"
+            },
+            "5279133": {
+              "id": "5279133",
+              "name": "Joan Beringer",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-16T17:45Z"
+            },
+            "3934673": {
+              "id": "3934673",
+              "name": "Donte DiVincenzo",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-07T20:00Z"
+            },
+            "4594268": {
+              "id": "4594268",
+              "name": "Anthony Edwards",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-10-29T18:33Z"
+            }
+          },
+          "starters": [],
+          "lineup_confirmed": false
+        },
+        "away": {
+          "id": "21",
+          "name": "Phoenix Suns",
+          "injury_report": true,
+          "players": {
+            "3913174": {
+              "id": "3913174",
+              "name": "Luke Kennard",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-20T13:01Z"
+            },
+            "5041953": {
+              "id": "5041953",
+              "name": "Koa Peat",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:57Z"
+            },
+            "4278585": {
+              "id": "4278585",
+              "name": "Collin Gillespie",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:55Z"
+            },
+            "3155526": {
+              "id": "3155526",
+              "name": "Dillon Brooks",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T23:52Z"
+            },
+            "4701232": {
+              "id": "4701232",
+              "name": "Mark Williams",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-09-11T16:03Z"
+            }
+          },
+          "starters": [],
+          "lineup_confirmed": false
+        }
+      },
+      "mode": "INJURY_REPORT",
+      "features": [
+        0.0014574988632773955,
+        -0.12340036563071298,
+        -0.0021472727389442448,
+        -0.16314779270633398,
+        0.1,
+        0.0,
+        0.008214892745701086,
+        0.0
+      ],
+      "details": {
+        "home": {
+          "prior_games": 11,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.17833135626729932,
+          "history_event_ids": [
+            "nba:401910113",
+            "nba:401937100",
+            "nba:401910084",
+            "nba:401910074",
+            "nba:401910060",
+            "nba:401909331",
+            "nba:401909320",
+            "nba:401910040",
+            "nba:401910026",
+            "nba:401910021",
+            "nba:401910003"
+          ],
+          "history_latest_start_utc": "2026-12-15T02:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-16T14:54:03.956399+00:00",
+          "uncertain_minutes_share": 0.0,
+          "scoring_form_change": 0.0010244444444444945,
+          "unmatched_reported_players": [
+            "3934673",
+            "4594268"
+          ],
+          "unknown_out_count": 2,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.1638795986622074,
+          "uncertain_scoring_share": 0.0,
+          "player_results_associations": {
+            "4432847": {
+              "played_games": 10,
+              "wins_when_played": 8,
+              "games_without_recorded_minutes": 1,
+              "wins_without_recorded_minutes": 1,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "5279133": {
+              "played_games": 11,
+              "wins_when_played": 9,
+              "games_without_recorded_minutes": 0,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "4432847",
+              "name": "Terrence Shannon Jr.",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-18T17:57Z",
+              "average_prior_minutes": 27.0
+            },
+            {
+              "id": "5279133",
+              "name": "Joan Beringer",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-16T17:45Z",
+              "average_prior_minutes": 18.1
+            }
+          ]
+        },
+        "away": {
+          "prior_games": 9,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.17687385740402192,
+          "history_event_ids": [
+            "nba:401910112",
+            "nba:401937096",
+            "nba:401910083",
+            "nba:401909332",
+            "nba:401909323",
+            "nba:401910042",
+            "nba:401909311",
+            "nba:401910018",
+            "nba:401910001"
+          ],
+          "history_latest_start_utc": "2026-12-15T02:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-16T03:14:04.958775+00:00",
+          "uncertain_minutes_share": 0.12340036563071298,
+          "scoring_form_change": -0.007190448301256591,
+          "unmatched_reported_players": [
+            "4701232"
+          ],
+          "unknown_out_count": 1,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.16602687140115163,
+          "uncertain_scoring_share": 0.16314779270633398,
+          "player_results_associations": {
+            "3913174": {
+              "played_games": 8,
+              "wins_when_played": 5,
+              "games_without_recorded_minutes": 1,
+              "wins_without_recorded_minutes": 1,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "5041953": {
+              "played_games": 5,
+              "wins_when_played": 4,
+              "games_without_recorded_minutes": 4,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4278585": {
+              "played_games": 9,
+              "wins_when_played": 6,
+              "games_without_recorded_minutes": 0,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "3155526": {
+              "played_games": 9,
+              "wins_when_played": 6,
+              "games_without_recorded_minutes": 0,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "3913174",
+              "name": "Luke Kennard",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-20T13:01Z",
+              "average_prior_minutes": 14.444444444444445
+            },
+            {
+              "id": "5041953",
+              "name": "Koa Peat",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:57Z",
+              "average_prior_minutes": 1.3333333333333333
+            },
+            {
+              "id": "4278585",
+              "name": "Collin Gillespie",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:55Z",
+              "average_prior_minutes": 27.22222222222222
+            },
+            {
+              "id": "3155526",
+              "name": "Dillon Brooks",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T23:52Z",
+              "average_prior_minutes": 30.0
+            }
+          ]
+        }
+      }
     },
     {
       "event_id": "nba:401910165",
@@ -4332,11 +4870,324 @@
       "home": "New Orleans Pelicans",
       "away": "Memphis Grizzlies",
       "start_utc": "2026-12-22T01:00:00+00:00",
-      "context_utc": null,
-      "status": "NO_CONTEXT_CAPTURED_YET",
+      "context_utc": "2026-12-20T13:48:33.675811+00:00",
+      "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
       "candidate_probability": null,
       "influences_daily_selection": false,
-      "teams": null
+      "teams": {
+        "home": {
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "injury_report": true,
+          "players": {
+            "4683634": {
+              "id": "4683634",
+              "name": "Bennedict Mathurin",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:31Z"
+            },
+            "4997538": {
+              "id": "4997538",
+              "name": "Karlo Matkovic",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:25Z"
+            },
+            "4576086": {
+              "id": "4576086",
+              "name": "Bryce McGowens",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T22:23Z"
+            },
+            "4431675": {
+              "id": "4431675",
+              "name": "Trendon Watford",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T22:23Z"
+            },
+            "5170947": {
+              "id": "5170947",
+              "name": "AJ Johnson",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-16T17:28Z"
+            }
+          },
+          "starters": [],
+          "lineup_confirmed": false
+        },
+        "away": {
+          "id": "29",
+          "name": "Memphis Grizzlies",
+          "injury_report": true,
+          "players": {
+            "5231919": {
+              "id": "5231919",
+              "name": "Karim Lopez",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:30Z"
+            },
+            "4593016": {
+              "id": "4593016",
+              "name": "Quinten Post",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:29Z"
+            },
+            "5041935": {
+              "id": "5041935",
+              "name": "Cameron Boozer",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:26Z"
+            },
+            "4596528": {
+              "id": "4596528",
+              "name": "Lawson Lovering",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-15T15:22Z"
+            },
+            "4065733": {
+              "id": "4065733",
+              "name": "Ty Jerome",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-10T19:22Z"
+            }
+          },
+          "starters": [],
+          "lineup_confirmed": false
+        }
+      },
+      "mode": "INJURY_REPORT",
+      "features": [
+        -0.1051562245709806,
+        0.06832473175266143,
+        -0.15761022057869978,
+        0.06430539126880892,
+        0.0,
+        0.0,
+        0.053400011459341035,
+        -0.011904761904761862
+      ],
+      "details": {
+        "home": {
+          "prior_games": 10,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.02529579763361893,
+          "history_event_ids": [
+            "nba:401910114",
+            "nba:401910103",
+            "nba:401937110",
+            "nba:401910081",
+            "nba:401910067",
+            "nba:401909335",
+            "nba:401910042",
+            "nba:401910027",
+            "nba:401909310",
+            "nba:401910013"
+          ],
+          "history_latest_start_utc": "2026-12-15T03:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-16T14:54:04.444861+00:00",
+          "uncertain_minutes_share": 0.08894328845369237,
+          "scoring_form_change": 0.0016561989159427082,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.008028545941123996,
+          "uncertain_scoring_share": 0.0704727921498662,
+          "player_results_associations": {
+            "4683634": {
+              "played_games": 1,
+              "wins_when_played": 1,
+              "games_without_recorded_minutes": 9,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4997538": {
+              "played_games": 5,
+              "wins_when_played": 1,
+              "games_without_recorded_minutes": 5,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4576086": {
+              "played_games": 5,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 5,
+              "wins_without_recorded_minutes": 1,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4431675": {
+              "played_games": 6,
+              "wins_when_played": 3,
+              "games_without_recorded_minutes": 4,
+              "wins_without_recorded_minutes": 0,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "5170947": {
+              "played_games": 1,
+              "wins_when_played": 0,
+              "games_without_recorded_minutes": 9,
+              "wins_without_recorded_minutes": 3,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "4683634",
+              "name": "Bennedict Mathurin",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:31Z",
+              "average_prior_minutes": 0.6
+            },
+            {
+              "id": "4997538",
+              "name": "Karlo Matkovic",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T22:25Z",
+              "average_prior_minutes": 5.6
+            },
+            {
+              "id": "4576086",
+              "name": "Bryce McGowens",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T22:23Z",
+              "average_prior_minutes": 11.1
+            },
+            {
+              "id": "4431675",
+              "name": "Trendon Watford",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-19T22:23Z",
+              "average_prior_minutes": 9.9
+            },
+            {
+              "id": "5170947",
+              "name": "AJ Johnson",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-16T17:28Z",
+              "average_prior_minutes": 0.8
+            }
+          ]
+        },
+        "away": {
+          "prior_games": 11,
+          "confirmed_lineup": false,
+          "out_minutes_share": 0.13045202220459953,
+          "history_event_ids": [
+            "nba:401910110",
+            "nba:401909453",
+            "nba:401910076",
+            "nba:401910069",
+            "nba:401910051",
+            "nba:401909331",
+            "nba:401909321",
+            "nba:401910036",
+            "nba:401910026",
+            "nba:401910019",
+            "nba:401910007"
+          ],
+          "history_latest_start_utc": "2026-12-15T01:00:00+00:00",
+          "history_latest_capture_utc": "2026-12-16T03:14:05.040165+00:00",
+          "uncertain_minutes_share": 0.02061855670103093,
+          "scoring_form_change": -0.051743812543398326,
+          "unmatched_reported_players": [],
+          "unknown_out_count": 0,
+          "unknown_uncertain_count": 0,
+          "out_scoring_share": 0.1656387665198238,
+          "uncertain_scoring_share": 0.006167400881057268,
+          "player_results_associations": {
+            "5231919": {
+              "played_games": 2,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 9,
+              "wins_without_recorded_minutes": 5,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4593016": {
+              "played_games": 6,
+              "wins_when_played": 6,
+              "games_without_recorded_minutes": 5,
+              "wins_without_recorded_minutes": 1,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "5041935": {
+              "played_games": 2,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 9,
+              "wins_without_recorded_minutes": 5,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4596528": {
+              "played_games": 5,
+              "wins_when_played": 2,
+              "games_without_recorded_minutes": 6,
+              "wins_without_recorded_minutes": 5,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            },
+            "4065733": {
+              "played_games": 8,
+              "wins_when_played": 4,
+              "games_without_recorded_minutes": 3,
+              "wins_without_recorded_minutes": 3,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "5231919",
+              "name": "Karim Lopez",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:30Z",
+              "average_prior_minutes": 0.8
+            },
+            {
+              "id": "4593016",
+              "name": "Quinten Post",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:29Z",
+              "average_prior_minutes": 4.9
+            },
+            {
+              "id": "5041935",
+              "name": "Cameron Boozer",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-19T23:26Z",
+              "average_prior_minutes": 5.5
+            },
+            {
+              "id": "4596528",
+              "name": "Lawson Lovering",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-15T15:22Z",
+              "average_prior_minutes": 5.2
+            },
+            {
+              "id": "4065733",
+              "name": "Ty Jerome",
+              "availability": "OUT",
+              "reported_status": "out",
+              "reported_utc": "2026-12-10T19:22Z",
+              "average_prior_minutes": 21.7
+            }
+          ]
+        }
+      }
     },
     {
       "event_id": "nba:401910166",
@@ -4601,15 +5452,16 @@
     }
   ],
   "blocks": {
-    "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT": 22,
-    "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS": 2,
-    "CONTEXT_STALE": 37,
+    "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS": 6,
+    "CONTEXT_STALE": 30,
     "LINEUP_PLAYER_HISTORY_MISSING": 1,
-    "MISSING_LINEUP_OR_AVAILABILITY_REPORT": 4,
-    "NO_CONTEXT_CAPTURED_YET": 5
+    "SCORING_FORM_UNAVAILABLE": 1,
+    "MISSING_LINEUP_OR_AVAILABILITY_REPORT": 7,
+    "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT": 20,
+    "NO_CONTEXT_CAPTURED_YET": 3
   },
   "historical_player_boxscores": 512,
-  "observations": 392,
+  "observations": 393,
   "new_observations": 1,
   "settled_observations": 391,
   "fitted_streams": 1,
