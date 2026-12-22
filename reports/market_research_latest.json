@@ -1,55 +1,10 @@
 {
-  "asof_utc": "2026-12-22T02:25:44.693150+00:00",
+  "asof_utc": "2026-12-22T08:58:03.983003+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-22T02:25:21.587069+00:00",
+    "asof_utc": "2026-12-22T08:57:41.236167+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-22",
     "events": [
-      {
-        "id": "nba:401910167",
-        "sport": "nba",
-        "home": "Los Angeles Lakers",
-        "away": "Indiana Pacers",
-        "start_utc": "2026-12-22T03:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 109
-          }
-        ]
-      },
-      {
-        "id": "nhl:401892982",
-        "sport": "nhl",
-        "home": "Vegas Golden Knights",
-        "away": "Carolina Hurricanes",
-        "start_utc": "2026-12-22T03:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nhl",
-            "market": "ML",
-            "sample_min": 130
-          }
-        ]
-      },
-      {
-        "id": "nba:401910168",
-        "sport": "nba",
-        "home": "LA Clippers",
-        "away": "Denver Nuggets",
-        "start_utc": "2026-12-22T03:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 108
-          }
-        ]
-      },
       {
         "id": "primeira_liga:401885363",
         "sport": "primeira_liga",
@@ -457,25 +412,70 @@
             "sample_min": 109
           }
         ]
+      },
+      {
+        "id": "nba:401910184",
+        "sport": "nba",
+        "home": "Los Angeles Lakers",
+        "away": "Denver Nuggets",
+        "start_utc": "2026-12-24T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 114
+          }
+        ]
+      },
+      {
+        "id": "nba:401910185",
+        "sport": "nba",
+        "home": "Sacramento Kings",
+        "away": "Dallas Mavericks",
+        "start_utc": "2026-12-24T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 108
+          }
+        ]
+      },
+      {
+        "id": "nba:401910186",
+        "sport": "nba",
+        "home": "LA Clippers",
+        "away": "Golden State Warriors",
+        "start_utc": "2026-12-24T03:30:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 108
+          }
+        ]
       }
     ]
   },
-  "new_forecasts": 0,
-  "new_settlements": 0,
-  "forecasts_total": 2256,
-  "zero_stake_forecasts": 2005,
-  "open_observations": 25,
-  "settlements_total": 2223,
+  "new_forecasts": 4,
+  "new_settlements": 18,
+  "forecasts_total": 2260,
+  "zero_stake_forecasts": 2008,
+  "open_observations": 14,
+  "settlements_total": 2241,
   "candidate_markets": 29,
   "closing_line_values_available": 20,
   "blocks": {
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 8,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 8,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 8,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 8,
-    "missing_timestamped_ML_odds": 16,
-    "EDGE_BELOW_4PP": 3,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 4
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 10,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 10,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 10,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 10,
+    "EDGE_BELOW_4PP": 5,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 5,
+    "missing_timestamped_ML_odds": 15
   },
   "history": {
     "requests": 3,
@@ -483,20 +483,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261221&limit=300",
-        "sha256": "fd9283508f226a5f0ddf843bfa7bb5c14149fe9b5813706297d4117feba9b3cc",
-        "captured_at_utc": "2026-12-22T02:25:21.587069+00:00",
+        "sha256": "aa8024490c0adf0d79c7bc0ae467977456dda3ae16dd9fdfc571847c1318a1ff",
+        "captured_at_utc": "2026-12-22T08:57:41.236167+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=300",
-        "sha256": "8139ac7f354b3eb2b1b5c8d5b09db696262dd42adbf651115499069388641aad",
-        "captured_at_utc": "2026-12-22T02:25:21.587069+00:00",
+        "sha256": "c5a6b8edf56552b81acf29b45add9d8f4cfe6774beb233045fe661386933b554",
+        "captured_at_utc": "2026-12-22T08:57:41.236167+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261221&limit=300",
-        "sha256": "e37cd66dd312029107a7e4ddfd8069ad6d278168ae0c9307fced2092a4a3a780",
-        "captured_at_utc": "2026-12-22T02:25:21.587069+00:00",
+        "sha256": "8ff0c4d1ac5037a6c39fdd9bf5bf18c9af1b572ce7c42382c892d27e4333a669",
+        "captured_at_utc": "2026-12-22T08:57:41.236167+00:00",
         "completed_games": 1
       }
     ],
@@ -4316,11 +4316,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 975.555,
-    "pnl_eur": -24.445,
-    "positions": 251,
-    "open_exposure_eur": 4.0,
-    "open": 8,
+    "bankroll_eur": 974.49,
+    "pnl_eur": -25.51,
+    "positions": 252,
+    "open_exposure_eur": 2.5,
+    "open": 5,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
