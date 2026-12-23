@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-23T17:21:45.779325+00:00",
+  "asof_utc": "2026-12-23T18:13:57.824543+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-23T17:21:25.690847+00:00",
+    "asof_utc": "2026-12-23T18:13:35.353670+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-23",
     "events": [
       {
@@ -259,6 +259,21 @@
             "sample_min": 131
           }
         ]
+      },
+      {
+        "id": "nfl:401873141",
+        "sport": "nfl",
+        "home": "Chicago Bears",
+        "away": "Green Bay Packers",
+        "start_utc": "2026-12-25T18:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nfl",
+            "market": "ML",
+            "sample_min": 28
+          }
+        ]
       }
     ]
   },
@@ -268,7 +283,7 @@
   "zero_stake_forecasts": 2023,
   "open_observations": 15,
   "settlements_total": 2261,
-  "candidate_markets": 17,
+  "candidate_markets": 18,
   "closing_line_values_available": 20,
   "blocks": {
     "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 11,
@@ -276,7 +291,7 @@
     "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 11,
     "LOG_LOSS_NOT_BETTER_THAN_MARKET": 11,
     "EDGE_BELOW_4PP": 1,
-    "missing_timestamped_ML_odds": 2,
+    "missing_timestamped_ML_odds": 3,
     "CALIBRATION_ERROR_OVER_10PP": 1
   },
   "history": {
@@ -285,20 +300,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=300",
-        "sha256": "0da7064e339047f459f9b79f62d56118994900409daeebd9dee0b5f8c53ca747",
-        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
+        "sha256": "f38ead4b21b3abc65900e8603f095d8055f544ede1600c0373872a474a698d66",
+        "captured_at_utc": "2026-12-23T18:13:35.353670+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261222&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
+        "captured_at_utc": "2026-12-23T18:13:35.353670+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261222&limit=300",
-        "sha256": "fb5dcda7f28eedeca186f43068bc2e316ddf893a4f61105398c0c9dd5725d319",
-        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
+        "sha256": "43c68678c85b32bd00bdea51fe8b818dd5b3f4be31e759865dae862c1be3470e",
+        "captured_at_utc": "2026-12-23T18:13:35.353670+00:00",
         "completed_games": 0
       }
     ],
