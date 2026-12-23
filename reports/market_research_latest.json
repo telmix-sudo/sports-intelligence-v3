@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-23T10:56:48.862514+00:00",
+  "asof_utc": "2026-12-23T17:21:45.779325+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-23T10:56:29.207367+00:00",
+    "asof_utc": "2026-12-23T17:21:25.690847+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-23",
     "events": [
       {
@@ -244,6 +244,21 @@
             "sample_min": 27
           }
         ]
+      },
+      {
+        "id": "nba:401909097",
+        "sport": "nba",
+        "home": "New York Knicks",
+        "away": "San Antonio Spurs",
+        "start_utc": "2026-12-25T17:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 131
+          }
+        ]
       }
     ]
   },
@@ -253,16 +268,15 @@
   "zero_stake_forecasts": 2023,
   "open_observations": 15,
   "settlements_total": 2261,
-  "candidate_markets": 16,
+  "candidate_markets": 17,
   "closing_line_values_available": 20,
   "blocks": {
     "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 11,
     "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 11,
     "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 11,
     "LOG_LOSS_NOT_BETTER_THAN_MARKET": 11,
-    "EDGE_BELOW_4PP": 3,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 2,
-    "missing_timestamped_ML_odds": 1,
+    "EDGE_BELOW_4PP": 1,
+    "missing_timestamped_ML_odds": 2,
     "CALIBRATION_ERROR_OVER_10PP": 1
   },
   "history": {
@@ -271,20 +285,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=300",
-        "sha256": "2d5401a964aed5271c17ac77ecb0572c943df93c7c386b3166e93778541719bb",
-        "captured_at_utc": "2026-12-23T10:56:29.207367+00:00",
+        "sha256": "0da7064e339047f459f9b79f62d56118994900409daeebd9dee0b5f8c53ca747",
+        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261222&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-23T10:56:29.207367+00:00",
+        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261222&limit=300",
-        "sha256": "44c6c785120f85555808bbebf4f1f52f18194b3474da521d31e9ee6d7d5028ef",
-        "captured_at_utc": "2026-12-23T10:56:29.207367+00:00",
+        "sha256": "fb5dcda7f28eedeca186f43068bc2e316ddf893a4f61105398c0c9dd5725d319",
+        "captured_at_utc": "2026-12-23T17:21:25.690847+00:00",
         "completed_games": 0
       }
     ],
