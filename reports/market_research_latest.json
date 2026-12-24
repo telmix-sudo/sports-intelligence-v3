@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-24T19:16:09.445087+00:00",
+  "asof_utc": "2026-12-24T23:29:14.717049+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-24T19:15:55.869085+00:00",
+    "asof_utc": "2026-12-24T23:28:53.257622+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-24",
     "events": [
       {
@@ -421,6 +421,111 @@
             "sample_min": 111
           }
         ]
+      },
+      {
+        "id": "epl:401878732",
+        "sport": "epl",
+        "home": "Newcastle United",
+        "away": "Manchester City",
+        "start_utc": "2026-12-26T20:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-goals",
+            "market": "OVER_UNDER_2_5",
+            "sample_min": 97
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goals",
+            "market": "BTTS",
+            "sample_min": 97
+          },
+          {
+            "family": "MULTIMARKET-1.0.0-goals",
+            "market": "ASIAN_HOME_MINUS_0_5",
+            "sample_min": 97
+          },
+          {
+            "family": "ELO_STANDARD",
+            "market": "1X2",
+            "sample_min": 195
+          }
+        ]
+      },
+      {
+        "id": "nba:401910188",
+        "sport": "nba",
+        "home": "Atlanta Hawks",
+        "away": "Charlotte Hornets",
+        "start_utc": "2026-12-26T20:30:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 111
+          }
+        ]
+      },
+      {
+        "id": "nfl:401873145",
+        "sport": "nfl",
+        "home": "Indianapolis Colts",
+        "away": "Cincinnati Bengals",
+        "start_utc": "2026-12-26T21:30:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nfl",
+            "market": "ML",
+            "sample_min": 26
+          }
+        ]
+      },
+      {
+        "id": "nba:401910189",
+        "sport": "nba",
+        "home": "Utah Jazz",
+        "away": "Indiana Pacers",
+        "start_utc": "2026-12-26T22:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 110
+          }
+        ]
+      },
+      {
+        "id": "nba:401910190",
+        "sport": "nba",
+        "home": "Brooklyn Nets",
+        "away": "New Orleans Pelicans",
+        "start_utc": "2026-12-26T23:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 110
+          }
+        ]
+      },
+      {
+        "id": "nhl:401892994",
+        "sport": "nhl",
+        "home": "Florida Panthers",
+        "away": "Tampa Bay Lightning",
+        "start_utc": "2026-12-26T23:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nhl",
+            "market": "ML",
+            "sample_min": 112
+          }
+        ]
       }
     ]
   },
@@ -430,7 +535,7 @@
   "zero_stake_forecasts": 2031,
   "open_observations": 9,
   "settlements_total": 2279,
-  "candidate_markets": 25,
+  "candidate_markets": 33,
   "closing_line_values_available": 20,
   "blocks": {
     "insufficient_goals_history": 33,
@@ -442,11 +547,11 @@
     "CALIBRATION_ERROR_OVER_10PP": 2,
     "EDGE_BELOW_4PP": 3,
     "CONSERVATIVE_EV_BELOW_1_PERCENT": 3,
-    "missing_timestamped_OVER_UNDER_2_5_odds": 5,
-    "missing_timestamped_BTTS_odds": 5,
-    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 5,
+    "missing_timestamped_OVER_UNDER_2_5_odds": 6,
+    "missing_timestamped_BTTS_odds": 6,
+    "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 6,
     "insufficient_football_home_away_history": 1,
-    "missing_timestamped_ML_odds": 1
+    "missing_timestamped_ML_odds": 6
   },
   "history": {
     "requests": 3,
@@ -454,20 +559,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=300",
-        "sha256": "9088fd4c2d59c161761e8151e1d2ee160b43351877919163e1f47ec16b5e6ff7",
-        "captured_at_utc": "2026-12-24T19:15:55.869085+00:00",
+        "sha256": "1d583be52881d7e9d6e702dbee7f1977cec1d4f1402c775b998f30131303b54d",
+        "captured_at_utc": "2026-12-24T23:28:53.257622+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261223&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-24T19:15:55.869085+00:00",
+        "captured_at_utc": "2026-12-24T23:28:53.257622+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261223&limit=300",
         "sha256": "84246408531354f13cf794430f17273ca043eda9b5112d7910c8fe4a3e147de8",
-        "captured_at_utc": "2026-12-24T19:15:55.869085+00:00",
+        "captured_at_utc": "2026-12-24T23:28:53.257622+00:00",
         "completed_games": 0
       }
     ],
