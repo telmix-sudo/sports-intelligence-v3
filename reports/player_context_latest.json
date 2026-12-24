@@ -1,14 +1,14 @@
 {
   "version": "PLAYER-CONTEXT-1.0",
-  "asof_utc": "2026-12-24T03:43:11.663037+00:00",
+  "asof_utc": "2026-12-24T11:31:24.576879+00:00",
   "source": {
     "requests": 24,
     "catalog_requests": 0,
     "maximum_requests": 24,
     "parallel_requests": 4,
     "success": {
-      "CONTEXT": 1,
-      "HISTORY": 23
+      "CONTEXT": 9,
+      "HISTORY": 15
     },
     "failures": [],
     "source": "ESPN_PUBLIC_SUMMARY_UNVERSIONED",
@@ -22,7 +22,7 @@
       "home": "Philadelphia Eagles",
       "away": "Houston Texans",
       "start_utc": "2026-12-25T01:15:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.946478+00:00",
+      "context_utc": "2026-12-24T11:31:23.933135+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -123,7 +123,7 @@
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
       "start_utc": "2026-12-25T17:00:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.992643+00:00",
+      "context_utc": "2026-12-24T11:31:23.909382+00:00",
       "status": "SHADOW_MODEL",
       "candidate_probability": [
         0.5197310122975012,
@@ -215,7 +215,7 @@
         -0.1,
         0.0,
         -0.010651809837455839,
-        -0.14285714285714285
+        -0.1428571428571428
       ],
       "details": {
         "home": {
@@ -410,7 +410,7 @@
       "home": "Chicago Bears",
       "away": "Green Bay Packers",
       "start_utc": "2026-12-25T18:00:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.895736+00:00",
+      "context_utc": "2026-12-24T11:31:23.923744+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -511,7 +511,7 @@
       "home": "Boston Celtics",
       "away": "Miami Heat",
       "start_utc": "2026-12-25T19:30:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.845257+00:00",
+      "context_utc": "2026-12-24T11:31:23.882837+00:00",
       "status": "SHADOW_MODEL",
       "candidate_probability": [
         0.6542553669815088,
@@ -553,7 +553,7 @@
         0.0,
         0.0,
         0.060348370736146406,
-        -0.011904761904761918
+        -0.011904761904761973
       ],
       "details": {
         "home": {
@@ -653,7 +653,7 @@
       "home": "Denver Broncos",
       "away": "Buffalo Bills",
       "start_utc": "2026-12-25T21:30:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.923488+00:00",
+      "context_utc": "2026-12-24T11:31:23.875326+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -754,11 +754,11 @@
       "home": "Los Angeles Lakers",
       "away": "Philadelphia 76ers",
       "start_utc": "2026-12-25T22:00:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.904117+00:00",
+      "context_utc": "2026-12-24T11:31:23.941457+00:00",
       "status": "SHADOW_MODEL",
       "candidate_probability": [
-        0.6227402965519611,
-        0.377259703448039
+        0.6141166230499038,
+        0.3858833769500962
       ],
       "influences_daily_selection": false,
       "teams": {
@@ -766,7 +766,15 @@
           "id": "13",
           "name": "Los Angeles Lakers",
           "injury_report": true,
-          "players": {},
+          "players": {
+            "3945274": {
+              "id": "3945274",
+              "name": "Luka Doncic",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-24T05:47Z"
+            }
+          },
           "starters": [],
           "lineup_confirmed": false
         },
@@ -804,9 +812,9 @@
       "mode": "INJURY_REPORT",
       "features": [
         -0.20763723150357996,
-        0.0,
+        0.13015873015873014,
         -0.2915506035283194,
-        0.0,
+        0.25895765472312704,
         -0.1,
         0.0,
         0.11528291607429308,
@@ -833,15 +841,32 @@
           ],
           "history_latest_start_utc": "2026-12-22T03:00:00+00:00",
           "history_latest_capture_utc": "2026-12-23T02:56:41.452462+00:00",
-          "uncertain_minutes_share": 0.0,
+          "uncertain_minutes_share": 0.13015873015873014,
           "scoring_form_change": 0.06507491650675523,
           "unmatched_reported_players": [],
           "unknown_out_count": 0,
           "unknown_uncertain_count": 0,
           "out_scoring_share": 0.0,
-          "uncertain_scoring_share": 0.0,
-          "player_results_associations": {},
-          "players": []
+          "uncertain_scoring_share": 0.25895765472312704,
+          "player_results_associations": {
+            "3945274": {
+              "played_games": 9,
+              "wins_when_played": 7,
+              "games_without_recorded_minutes": 3,
+              "wins_without_recorded_minutes": 2,
+              "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+            }
+          },
+          "players": [
+            {
+              "id": "3945274",
+              "name": "Luka Doncic",
+              "availability": "UNCERTAIN",
+              "reported_status": "day-to-day",
+              "reported_utc": "2026-12-24T05:47Z",
+              "average_prior_minutes": 32.8
+            }
+          ]
         },
         "away": {
           "prior_games": 11,
@@ -926,7 +951,7 @@
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
       "start_utc": "2026-12-26T01:00:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.980304+00:00",
+      "context_utc": "2026-12-24T11:31:23.877782+00:00",
       "status": "SHADOW_MODEL",
       "candidate_probability": [
         0.5102751003209072,
@@ -1025,7 +1050,7 @@
         0.0,
         0.0,
         0.0685780377987385,
-        0.14285714285714282
+        0.14285714285714285
       ],
       "details": {
         "home": {
@@ -1193,7 +1218,7 @@
       "home": "Seattle Seahawks",
       "away": "Los Angeles Rams",
       "start_utc": "2026-12-26T01:15:00+00:00",
-      "context_utc": "2026-12-24T03:18:25.840753+00:00",
+      "context_utc": "2026-12-24T11:31:23.903236+00:00",
       "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
       "candidate_probability": null,
       "influences_daily_selection": false,
@@ -1294,9 +1319,12 @@
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
       "start_utc": "2026-12-26T03:30:00+00:00",
-      "context_utc": "2026-12-24T03:43:10.798882+00:00",
-      "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
-      "candidate_probability": null,
+      "context_utc": "2026-12-24T11:31:23.969764+00:00",
+      "status": "SHADOW_MODEL",
+      "candidate_probability": [
+        0.5264296841472788,
+        0.47357031585272114
+      ],
       "influences_daily_selection": false,
       "teams": {
         "home": {
@@ -1362,7 +1390,7 @@
         0.3,
         0.0,
         -0.014022253178513577,
-        -0.1428571428571429
+        -0.14285714285714288
       ],
       "details": {
         "home": {
@@ -1463,17 +1491,28 @@
             }
           ]
         }
+      },
+      "training_events": 75,
+      "base_probability": [
+        0.5149667703091634,
+        0.4850332296908366
+      ],
+      "forward_validation": {
+        "n": 29,
+        "dates": 6,
+        "eligible": false,
+        "market_n": 29,
+        "market_dates": 6
       }
     }
   ],
   "blocks": {
-    "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT": 4,
-    "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS": 1
+    "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT": 4
   },
   "historical_player_boxscores": 512,
-  "observations": 439,
-  "new_observations": 0,
-  "settled_observations": 432,
+  "observations": 440,
+  "new_observations": 1,
+  "settled_observations": 435,
   "fitted_streams": 1,
   "active_streams": 0,
   "invalid_frozen_rows": 0,
