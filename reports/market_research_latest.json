@@ -1,25 +1,10 @@
 {
-  "asof_utc": "2026-12-24T03:18:30.318124+00:00",
+  "asof_utc": "2026-12-24T03:43:14.574815+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-24T03:18:09.695916+00:00",
+    "asof_utc": "2026-12-24T03:42:58.415567+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-24",
     "events": [
-      {
-        "id": "nba:401910186",
-        "sport": "nba",
-        "home": "LA Clippers",
-        "away": "Golden State Warriors",
-        "start_utc": "2026-12-24T03:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 109
-          }
-        ]
-      },
       {
         "id": "nfl:401873140",
         "sport": "nfl",
@@ -139,66 +124,63 @@
             "sample_min": 30
           }
         ]
+      },
+      {
+        "id": "nba:401909101",
+        "sport": "nba",
+        "home": "Golden State Warriors",
+        "away": "Denver Nuggets",
+        "start_utc": "2026-12-26T03:30:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 113
+          }
+        ]
       }
     ]
   },
-  "new_forecasts": 6,
-  "new_settlements": 9,
+  "new_forecasts": 0,
+  "new_settlements": 4,
   "forecasts_total": 2290,
   "zero_stake_forecasts": 2030,
-  "open_observations": 14,
-  "settlements_total": 2270,
+  "open_observations": 11,
+  "settlements_total": 2274,
   "candidate_markets": 9,
   "closing_line_values_available": 20,
   "blocks": {
-    "missing_timestamped_ML_odds": 1,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 8,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 8,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 8,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 8,
-    "CALIBRATION_ERROR_OVER_10PP": 4,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 5,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 5,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 5,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 5,
+    "CALIBRATION_ERROR_OVER_10PP": 2,
     "EDGE_BELOW_4PP": 2,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 2
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 2,
+    "missing_timestamped_ML_odds": 1
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261223&limit=300",
-        "sha256": "74b33a6519b0a3f1b7b3e5381fce75af1d2fb7df8d8582a552ffcee0cd9035a0",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
+        "sha256": "fb96157805b27a27ddf74f6a70c20236ac9263166f9330a6acdfa205c87e090f",
+        "captured_at_utc": "2026-12-24T03:42:58.415567+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222&limit=300",
-        "sha256": "8727e0df933d4dd3249b338e222e8145ab622520e1b35913b528f8497acc8d5d",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
-        "completed_games": 3
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261223&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
-        "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261222&limit=300",
-        "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
+        "captured_at_utc": "2026-12-24T03:42:58.415567+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261223&limit=300",
         "sha256": "84246408531354f13cf794430f17273ca043eda9b5112d7910c8fe4a3e147de8",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
+        "captured_at_utc": "2026-12-24T03:42:58.415567+00:00",
         "completed_games": 0
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261222&limit=300",
-        "sha256": "5a6d217bcc4fc91966790b3ea0c237f2d62c19df231cb1e92fa86d849507d7c6",
-        "captured_at_utc": "2026-12-24T03:18:09.695916+00:00",
-        "completed_games": 11
       }
     ],
     "games_per_sport": {
@@ -4016,11 +3998,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 975.0,
-    "pnl_eur": -25.0,
+    "bankroll_eur": 975.12,
+    "pnl_eur": -24.88,
     "positions": 260,
-    "open_exposure_eur": 3.0,
-    "open": 6,
+    "open_exposure_eur": 2.5,
+    "open": 5,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
