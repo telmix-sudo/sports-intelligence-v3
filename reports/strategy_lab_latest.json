@@ -1,7 +1,7 @@
 {
   "selection_experiment": {
     "version": "SELECTION-PAIRED-1.1",
-    "asof_utc": "2026-12-25T06:59:50.378395+00:00",
+    "asof_utc": "2026-12-25T13:51:56.209972+00:00",
     "registered_at_utc": "2026-11-11T10:27:49.399561+00:00",
     "mode": "ZERO_STAKE_FIXED_FUTURE_COHORT",
     "automatic_stake_activation": false,
@@ -10,15 +10,15 @@
     "unit_stake_eur": 1.0,
     "minimum_events": 100,
     "minimum_dates": 14,
-    "forecasts_total": 3223,
-    "distinct_events": 838,
+    "forecasts_total": 3225,
+    "distinct_events": 840,
     "settled_total": 3084,
     "voided_total": 62,
-    "pending_total": 77,
-    "new_forecasts": 3,
+    "pending_total": 79,
+    "new_forecasts": 2,
     "new_settlements": 0,
     "rejections": {
-      "ineligible_event_or_quote": 16
+      "ineligible_event_or_quote": 90
     },
     "streams": [
       {
@@ -37716,10 +37716,10 @@
         "market": "ML",
         "market_spec": null,
         "model_code_sha256": "a7cf879193fb59aa28cfb9ea0a76fec675f73e3c9bb7af93c7b62f2b06d412eb",
-        "forecasts": 49,
+        "forecasts": 51,
         "settled": 45,
         "voided": 1,
-        "pending": 3,
+        "pending": 5,
         "dates": 14,
         "cohort_locked": false,
         "remaining_events": 55,
@@ -38159,142 +38159,6 @@
     "latest_choices": [
       {
         "event_id": "epl:401879196",
-        "family": "MULTIMARKET-1.0.0-goals",
-        "sport": "epl",
-        "home": "Ipswich Town",
-        "away": "Brentford",
-        "start_utc": "2026-12-26T15:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.005982+00:00",
-        "market": "OVER_UNDER_2_5",
-        "market_spec": null,
-        "selection_trace": {
-          "rule": "MAX_MODEL_MINUS_NO_VIG_MARKET",
-          "ties": "FIRST_QUOTED_OUTCOME",
-          "selected_index": 1,
-          "arms": {
-            "VALUE_GAP": {
-              "selection_index": 1,
-              "model_probability": 0.44002442189299373,
-              "market_probability": 0.4064645774937709,
-              "odds": 2.4,
-              "edge_pp": 3.355984439922283,
-              "model_expected_unit_pnl": 0.056058612543185005
-            },
-            "MODEL_FAVOURITE": {
-              "selection_index": 0,
-              "model_probability": 0.5599755781070063,
-              "market_probability": 0.593535422506229,
-              "odds": 1.63,
-              "edge_pp": -3.355984439922277,
-              "model_expected_unit_pnl": -0.08723980768557982
-            },
-            "MARKET_FAVOURITE": {
-              "selection_index": 0,
-              "model_probability": 0.5599755781070063,
-              "market_probability": 0.593535422506229,
-              "odds": 1.63,
-              "edge_pp": -3.355984439922277,
-              "model_expected_unit_pnl": -0.08723980768557982
-            },
-            "OPPOSITE_VALUE_GAP": {
-              "selection_index": 0,
-              "model_probability": 0.5599755781070063,
-              "market_probability": 0.593535422506229,
-              "odds": 1.63,
-              "edge_pp": -3.355984439922277,
-              "model_expected_unit_pnl": -0.08723980768557982
-            },
-            "PRICE_ADJUSTED_VALUE": {
-              "selection_index": 1,
-              "model_probability": 0.44002442189299373,
-              "market_probability": 0.4064645774937709,
-              "odds": 2.4,
-              "edge_pp": 3.355984439922283,
-              "model_expected_unit_pnl": 0.056058612543185005,
-              "conservative_ev": -0.0479413874568152,
-              "passes_value_screen": false
-            }
-          },
-          "push_probability": 0.0,
-          "probability_basis": "FULL_OUTCOME_SET",
-          "opposite_available": true,
-          "opposite_is_a_selection_policy_not_a_new_probability_model": true
-        }
-      },
-      {
-        "event_id": "epl:401879196",
-        "family": "MULTIMARKET-1.0.0-goal-lines",
-        "sport": "epl",
-        "home": "Ipswich Town",
-        "away": "Brentford",
-        "start_utc": "2026-12-26T15:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.064365+00:00",
-        "market": "STAT_f01c300951875082",
-        "market_spec": {
-          "kind": "SPREAD",
-          "metric": "goals",
-          "line": 1.0,
-          "team": null,
-          "period": "FULL_TIME",
-          "settlement_block": null,
-          "provider_market_key": "spreads"
-        },
-        "selection_trace": {
-          "rule": "MAX_MODEL_MINUS_NO_VIG_MARKET",
-          "ties": "FIRST_QUOTED_OUTCOME",
-          "selected_index": 1,
-          "arms": {
-            "VALUE_GAP": {
-              "selection_index": 1,
-              "model_probability": 0.4808587340621504,
-              "market_probability": 0.44729937812671405,
-              "odds": 2.16,
-              "edge_pp": 3.3559355935436352,
-              "model_expected_unit_pnl": 0.029321253636169796
-            },
-            "MODEL_FAVOURITE": {
-              "selection_index": 0,
-              "model_probability": 0.5191412659378496,
-              "market_probability": 0.552700621873286,
-              "odds": 1.75,
-              "edge_pp": -3.3559355935436352,
-              "model_expected_unit_pnl": -0.06940850307126624
-            },
-            "MARKET_FAVOURITE": {
-              "selection_index": 0,
-              "model_probability": 0.5191412659378496,
-              "market_probability": 0.552700621873286,
-              "odds": 1.75,
-              "edge_pp": -3.3559355935436352,
-              "model_expected_unit_pnl": -0.06940850307126624
-            },
-            "OPPOSITE_VALUE_GAP": {
-              "selection_index": 0,
-              "model_probability": 0.5191412659378496,
-              "market_probability": 0.552700621873286,
-              "odds": 1.75,
-              "edge_pp": -3.3559355935436352,
-              "model_expected_unit_pnl": -0.06940850307126624
-            },
-            "PRICE_ADJUSTED_VALUE": {
-              "selection_index": 1,
-              "model_probability": 0.4808587340621504,
-              "market_probability": 0.44729937812671405,
-              "odds": 2.16,
-              "edge_pp": 3.3559355935436352,
-              "model_expected_unit_pnl": 0.029321253636169796,
-              "conservative_ev": -0.03840117886354224,
-              "passes_value_screen": false
-            }
-          },
-          "push_probability": 0.24146020945663157,
-          "probability_basis": "CONDITIONAL_ON_NO_PUSH",
-          "opposite_available": true,
-          "opposite_is_a_selection_policy_not_a_new_probability_model": true
-        }
-      },
-      {
-        "event_id": "epl:401879196",
         "family": "MULTIMARKET-1.0.0-goal-lines",
         "sport": "epl",
         "home": "Ipswich Town",
@@ -38364,33 +38228,182 @@
           "opposite_available": true,
           "opposite_is_a_selection_policy_not_a_new_probability_model": true
         }
+      },
+      {
+        "event_id": "nfl:401873145",
+        "family": "MULTIMARKET-1.0.0-nfl",
+        "sport": "nfl",
+        "home": "Indianapolis Colts",
+        "away": "Cincinnati Bengals",
+        "start_utc": "2026-12-26T21:30:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.644878+00:00",
+        "market": "ML",
+        "market_spec": null,
+        "selection_trace": {
+          "rule": "MAX_MODEL_MINUS_NO_VIG_MARKET",
+          "ties": "FIRST_QUOTED_OUTCOME",
+          "selected_index": 0,
+          "arms": {
+            "VALUE_GAP": {
+              "selection_index": 0,
+              "model_probability": 0.44072836485259864,
+              "market_probability": 0.2391515,
+              "odds": 4.5,
+              "edge_pp": 20.157686485259866,
+              "model_expected_unit_pnl": 0.983277641836694
+            },
+            "MODEL_FAVOURITE": {
+              "selection_index": 1,
+              "model_probability": 0.5592716351474014,
+              "market_probability": 0.7608485,
+              "odds": 1.28,
+              "edge_pp": -20.157686485259863,
+              "model_expected_unit_pnl": -0.2841323070113262
+            },
+            "MARKET_FAVOURITE": {
+              "selection_index": 1,
+              "model_probability": 0.5592716351474014,
+              "market_probability": 0.7608485,
+              "odds": 1.28,
+              "edge_pp": -20.157686485259863,
+              "model_expected_unit_pnl": -0.2841323070113262
+            },
+            "OPPOSITE_VALUE_GAP": {
+              "selection_index": 1,
+              "model_probability": 0.5592716351474014,
+              "market_probability": 0.7608485,
+              "odds": 1.28,
+              "edge_pp": -20.157686485259863,
+              "model_expected_unit_pnl": -0.2841323070113262
+            },
+            "PRICE_ADJUSTED_VALUE": {
+              "selection_index": 0,
+              "model_probability": 0.44072836485259864,
+              "market_probability": 0.2391515,
+              "odds": 4.5,
+              "edge_pp": 20.157686485259866,
+              "model_expected_unit_pnl": 0.983277641836694,
+              "conservative_ev": 0.709527641836694,
+              "passes_value_screen": true
+            }
+          },
+          "push_probability": 0.0,
+          "probability_basis": "FULL_OUTCOME_SET",
+          "opposite_available": true,
+          "opposite_is_a_selection_policy_not_a_new_probability_model": true
+        }
+      },
+      {
+        "event_id": "nfl:401873147",
+        "family": "MULTIMARKET-1.0.0-nfl",
+        "sport": "nfl",
+        "home": "Minnesota Vikings",
+        "away": "Washington Commanders",
+        "start_utc": "2026-12-27T01:00:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.697526+00:00",
+        "market": "ML",
+        "market_spec": null,
+        "selection_trace": {
+          "rule": "MAX_MODEL_MINUS_NO_VIG_MARKET",
+          "ties": "FIRST_QUOTED_OUTCOME",
+          "selected_index": 1,
+          "arms": {
+            "VALUE_GAP": {
+              "selection_index": 1,
+              "model_probability": 0.39278034129169237,
+              "market_probability": 0.2614474,
+              "odds": 4.0,
+              "edge_pp": 13.133294129169236,
+              "model_expected_unit_pnl": 0.5711213651667695
+            },
+            "MODEL_FAVOURITE": {
+              "selection_index": 0,
+              "model_probability": 0.6072196587083076,
+              "market_probability": 0.7385526,
+              "odds": 1.32,
+              "edge_pp": -13.133294129169236,
+              "model_expected_unit_pnl": -0.19847005050503386
+            },
+            "MARKET_FAVOURITE": {
+              "selection_index": 0,
+              "model_probability": 0.6072196587083076,
+              "market_probability": 0.7385526,
+              "odds": 1.32,
+              "edge_pp": -13.133294129169236,
+              "model_expected_unit_pnl": -0.19847005050503386
+            },
+            "OPPOSITE_VALUE_GAP": {
+              "selection_index": 0,
+              "model_probability": 0.6072196587083076,
+              "market_probability": 0.7385526,
+              "odds": 1.32,
+              "edge_pp": -13.133294129169236,
+              "model_expected_unit_pnl": -0.19847005050503386
+            },
+            "PRICE_ADJUSTED_VALUE": {
+              "selection_index": 1,
+              "model_probability": 0.39278034129169237,
+              "market_probability": 0.2614474,
+              "odds": 4.0,
+              "edge_pp": 13.133294129169236,
+              "model_expected_unit_pnl": 0.5711213651667695,
+              "conservative_ev": 0.3444546985001027,
+              "passes_value_screen": true
+            }
+          },
+          "push_probability": 0.0,
+          "probability_basis": "FULL_OUTCOME_SET",
+          "opposite_available": true,
+          "opposite_is_a_selection_policy_not_a_new_probability_model": true
+        }
       }
     ],
     "interpretation": "Selection-policy comparison, not inverted probabilities. Returns are theoretical before execution, commission and slippage. Samples across streams may share events; do not sum them as independent proof."
   },
   "value_shortlist": {
-    "asof_utc": "2026-12-25T07:00:35.915866+00:00",
-    "candidates": 11,
+    "asof_utc": "2026-12-25T13:52:45.203160+00:00",
+    "candidates": 17,
     "rows": [
       {
-        "event_id": "epl:401878731",
-        "home": "Tottenham Hotspur",
-        "away": "AFC Bournemouth",
-        "sport": "epl",
-        "family": "ELO_DYNAMIC",
-        "market": "1X2",
+        "event_id": "nfl:401873145",
+        "home": "Indianapolis Colts",
+        "away": "Cincinnati Bengals",
+        "sport": "nfl",
+        "family": "MULTIMARKET-1.0.0-nfl",
+        "market": "ML",
         "market_spec": null,
-        "start_utc": "2026-12-26T15:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.848234+00:00",
-        "selection_index": 2,
-        "model_probability": 0.5130431181586071,
-        "market_probability": 0.3068535,
-        "odds": 3.3,
-        "edge_pp": 20.618961815860715,
-        "model_expected_unit_pnl": 0.6930422899234034,
-        "conservative_ev": 0.5582922899234033,
+        "start_utc": "2026-12-26T21:30:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.644878+00:00",
+        "selection_index": 0,
+        "model_probability": 0.44072836485259864,
+        "market_probability": 0.2391515,
+        "odds": 4.5,
+        "edge_pp": 20.157686485259866,
+        "model_expected_unit_pnl": 0.983277641836694,
+        "conservative_ev": 0.709527641836694,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:12+00:00",
+        "valid_until_utc": "2026-12-25T21:51:24+00:00",
+        "stake_eur": 0
+      },
+      {
+        "event_id": "nba:401909097",
+        "home": "New York Knicks",
+        "away": "San Antonio Spurs",
+        "sport": "nba",
+        "family": "MULTIMARKET-1.0.0-nba",
+        "market": "ML",
+        "market_spec": null,
+        "start_utc": "2026-12-25T17:00:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.615715+00:00",
+        "selection_index": 0,
+        "model_probability": 0.5358830102901069,
+        "market_probability": 0.3549405,
+        "odds": 2.9,
+        "edge_pp": 18.09425102901069,
+        "model_expected_unit_pnl": 0.5540607298413098,
+        "conservative_ev": 0.4453107298413097,
+        "passes_value_screen": true,
+        "valid_until_utc": "2026-12-25T17:00:00+00:00",
         "stake_eur": 0
       },
       {
@@ -38402,58 +38415,121 @@
         "market": "ML",
         "market_spec": null,
         "start_utc": "2026-12-27T00:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.197981+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.689460+00:00",
         "selection_index": 1,
         "model_probability": 0.4145899020742547,
-        "market_probability": 0.2630395,
+        "market_probability": 0.2626157,
         "odds": 3.81,
-        "edge_pp": 15.155040207425474,
+        "edge_pp": 15.197420207425472,
         "model_expected_unit_pnl": 0.5795875269029105,
         "conservative_ev": 0.4078200269029104,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:19+00:00",
+        "valid_until_utc": "2026-12-25T21:51:12+00:00",
         "stake_eur": 0
       },
       {
-        "event_id": "epl:401878737",
-        "home": "Aston Villa",
-        "away": "Leeds United",
-        "sport": "epl",
-        "family": "POISSON_SHRINK",
-        "market": "1X2",
+        "event_id": "nfl:401873147",
+        "home": "Minnesota Vikings",
+        "away": "Washington Commanders",
+        "sport": "nfl",
+        "family": "MULTIMARKET-1.0.0-nfl",
+        "market": "ML",
         "market_spec": null,
-        "start_utc": "2026-12-26T12:30:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.910737+00:00",
+        "start_utc": "2026-12-27T01:00:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.697526+00:00",
+        "selection_index": 1,
+        "model_probability": 0.39278034129169237,
+        "market_probability": 0.2614474,
+        "odds": 4.0,
+        "edge_pp": 13.133294129169236,
+        "model_expected_unit_pnl": 0.5711213651667695,
+        "conservative_ev": 0.3444546985001027,
+        "passes_value_screen": true,
+        "valid_until_utc": "2026-12-25T21:51:24+00:00",
+        "stake_eur": 0
+      },
+      {
+        "event_id": "nba:401909101",
+        "home": "Golden State Warriors",
+        "away": "Denver Nuggets",
+        "sport": "nba",
+        "family": "MULTIMARKET-1.0.0-nba",
+        "market": "ML",
+        "market_spec": null,
+        "start_utc": "2026-12-26T03:30:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.641837+00:00",
         "selection_index": 0,
-        "model_probability": 0.6231714370091923,
-        "market_probability": 0.4390805,
-        "odds": 2.31,
-        "edge_pp": 18.409093700919232,
-        "model_expected_unit_pnl": 0.43952601949123427,
-        "conservative_ev": 0.364258519491234,
+        "model_probability": 0.5118550461749539,
+        "market_probability": 0.3645741,
+        "odds": 2.83,
+        "edge_pp": 14.72809461749539,
+        "model_expected_unit_pnl": 0.4485497806751195,
+        "conservative_ev": 0.3440756140084529,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:55:41+00:00",
+        "valid_until_utc": "2026-12-25T21:51:24+00:00",
         "stake_eur": 0
       },
       {
-        "event_id": "epl:401879197",
-        "home": "Everton",
-        "away": "Sunderland",
-        "sport": "epl",
-        "family": "ELO_STANDARD",
-        "market": "1X2",
+        "event_id": "nba:401909100",
+        "home": "Minnesota Timberwolves",
+        "away": "Oklahoma City Thunder",
+        "sport": "nba",
+        "family": "MULTIMARKET-1.0.0-nba",
+        "market": "ML",
         "market_spec": null,
-        "start_utc": "2026-12-26T15:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.783060+00:00",
-        "selection_index": 2,
-        "model_probability": 0.2984363750004181,
-        "market_probability": 0.2139215,
-        "odds": 4.8,
-        "edge_pp": 8.45148750004181,
-        "model_expected_unit_pnl": 0.4324946000020067,
-        "conservative_ev": 0.17649460000200667,
+        "start_utc": "2026-12-26T01:00:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.634826+00:00",
+        "selection_index": 1,
+        "model_probability": 0.5014454398824313,
+        "market_probability": 0.3635949,
+        "odds": 2.78,
+        "edge_pp": 13.78505398824313,
+        "model_expected_unit_pnl": 0.39401832287315885,
+        "conservative_ev": 0.2925483228731589,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:12+00:00",
+        "valid_until_utc": "2026-12-25T21:51:17+00:00",
+        "stake_eur": 0
+      },
+      {
+        "event_id": "nfl:401873142",
+        "home": "Denver Broncos",
+        "away": "Buffalo Bills",
+        "sport": "nfl",
+        "family": "MULTIMARKET-1.0.0-nfl",
+        "market": "ML",
+        "market_spec": null,
+        "start_utc": "2026-12-25T21:30:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.627818+00:00",
+        "selection_index": 0,
+        "model_probability": 0.5055857301736683,
+        "market_probability": 0.3863939,
+        "odds": 2.62,
+        "edge_pp": 11.919183017366825,
+        "model_expected_unit_pnl": 0.32463461305501085,
+        "conservative_ev": 0.2062979463883441,
+        "passes_value_screen": true,
+        "valid_until_utc": "2026-12-25T21:30:00+00:00",
+        "stake_eur": 0
+      },
+      {
+        "event_id": "nba:401909099",
+        "home": "Los Angeles Lakers",
+        "away": "Philadelphia 76ers",
+        "sport": "nba",
+        "family": "MULTIMARKET-1.0.0-nba",
+        "market": "ML",
+        "market_spec": null,
+        "start_utc": "2026-12-25T22:00:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.630800+00:00",
+        "selection_index": 0,
+        "model_probability": 0.6176857131933622,
+        "market_probability": 0.4915979,
+        "odds": 2.02,
+        "edge_pp": 12.60878131933622,
+        "model_expected_unit_pnl": 0.2477251406505916,
+        "conservative_ev": 0.18678847398392495,
+        "passes_value_screen": true,
+        "valid_until_utc": "2026-12-25T21:50:49+00:00",
         "stake_eur": 0
       },
       {
@@ -38465,7 +38541,7 @@
         "market": "ML",
         "market_spec": null,
         "start_utc": "2026-12-27T01:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.206576+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.704657+00:00",
         "selection_index": 1,
         "model_probability": 0.4644270563970194,
         "market_probability": 0.3723335,
@@ -38474,7 +38550,7 @@
         "model_expected_unit_pnl": 0.2539530522719524,
         "conservative_ev": 0.1572030522719523,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:19+00:00",
+        "valid_until_utc": "2026-12-25T21:50:17+00:00",
         "stake_eur": 0
       },
       {
@@ -38486,16 +38562,16 @@
         "market": "ML",
         "market_spec": null,
         "start_utc": "2026-12-27T00:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.195135+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.686393+00:00",
         "selection_index": 1,
         "model_probability": 0.445802599547649,
-        "market_probability": 0.3729353,
+        "market_probability": 0.3725019,
         "odds": 2.68,
-        "edge_pp": 7.286729954764898,
+        "edge_pp": 7.330069954764901,
         "model_expected_unit_pnl": 0.19475096678769943,
         "conservative_ev": 0.09916430012103272,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:11+00:00",
+        "valid_until_utc": "2026-12-25T21:50:31+00:00",
         "stake_eur": 0
       },
       {
@@ -38507,7 +38583,7 @@
         "market": "ML",
         "market_spec": null,
         "start_utc": "2026-12-27T00:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.191126+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.682329+00:00",
         "selection_index": 0,
         "model_probability": 0.5208250074945655,
         "market_probability": 0.4403927,
@@ -38516,91 +38592,28 @@
         "model_expected_unit_pnl": 0.1666480167878268,
         "conservative_ev": 0.09496801678782685,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:19+00:00",
+        "valid_until_utc": "2026-12-25T21:51:00+00:00",
         "stake_eur": 0
       },
       {
-        "event_id": "epl:401878732",
-        "home": "Newcastle United",
-        "away": "Manchester City",
-        "sport": "epl",
-        "family": "ELO_DYNAMIC",
-        "market": "1X2",
-        "market_spec": null,
-        "start_utc": "2026-12-26T20:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.848515+00:00",
-        "selection_index": 2,
-        "model_probability": 0.5943073455471999,
-        "market_probability": 0.5123041,
-        "odds": 1.92,
-        "edge_pp": 8.200324554719984,
-        "model_expected_unit_pnl": 0.14107010345062365,
-        "conservative_ev": 0.08347010345062378,
-        "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:04+00:00",
-        "stake_eur": 0
-      },
-      {
-        "event_id": "nhl:401892994",
-        "home": "Florida Panthers",
-        "away": "Tampa Bay Lightning",
-        "sport": "nhl",
-        "family": "MULTIMARKET-1.0.0-nhl",
+        "event_id": "nfl:401873143",
+        "home": "Seattle Seahawks",
+        "away": "Los Angeles Rams",
+        "sport": "nfl",
+        "family": "MULTIMARKET-1.0.0-nfl",
         "market": "ML",
         "market_spec": null,
-        "start_utc": "2026-12-26T23:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.178670+00:00",
+        "start_utc": "2026-12-26T01:15:00+00:00",
+        "forecast_utc": "2026-12-25T13:52:38.638810+00:00",
         "selection_index": 1,
-        "model_probability": 0.5338514316946144,
-        "market_probability": 0.4732064,
-        "odds": 2.12,
-        "edge_pp": 6.064503169461433,
-        "model_expected_unit_pnl": 0.13176503519258254,
-        "conservative_ev": 0.06604503519258254,
+        "model_probability": 0.4334692443254733,
+        "market_probability": 0.3634521,
+        "odds": 2.78,
+        "edge_pp": 7.001714432547329,
+        "model_expected_unit_pnl": 0.2050444992248157,
+        "conservative_ev": 0.0757744992248155,
         "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:11+00:00",
-        "stake_eur": 0
-      },
-      {
-        "event_id": "nhl:401893000",
-        "home": "Nashville Predators",
-        "away": "Detroit Red Wings",
-        "sport": "nhl",
-        "family": "MULTIMARKET-1.0.0-nhl",
-        "market": "ML",
-        "market_spec": null,
-        "start_utc": "2026-12-27T00:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.200826+00:00",
-        "selection_index": 1,
-        "model_probability": 0.48033071733872623,
-        "market_probability": 0.4228465,
-        "odds": 2.36,
-        "edge_pp": 5.748421733872622,
-        "model_expected_unit_pnl": 0.13358049291939378,
-        "conservative_ev": 0.05570049291939383,
-        "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:11+00:00",
-        "stake_eur": 0
-      },
-      {
-        "event_id": "nhl:401893001",
-        "home": "Minnesota Wild",
-        "away": "Winnipeg Jets",
-        "sport": "nhl",
-        "family": "MULTIMARKET-1.0.0-nhl",
-        "market": "ML",
-        "market_spec": null,
-        "start_utc": "2026-12-27T00:00:00+00:00",
-        "forecast_utc": "2026-12-25T07:00:30.203688+00:00",
-        "selection_index": 1,
-        "model_probability": 0.42313921300085533,
-        "market_probability": 0.3664773,
-        "odds": 2.71,
-        "edge_pp": 5.666191300085533,
-        "model_expected_unit_pnl": 0.14670726723231797,
-        "conservative_ev": 0.04937310056565125,
-        "passes_value_screen": true,
-        "valid_until_utc": "2026-12-25T09:56:11+00:00",
+        "valid_until_utc": "2026-12-25T21:50:47+00:00",
         "stake_eur": 0
       }
     ]
@@ -38877,7 +38890,7 @@
   },
   "player_context": {
     "version": "PLAYER-CONTEXT-1.0",
-    "asof_utc": "2026-12-25T07:00:33.237478+00:00",
+    "asof_utc": "2026-12-25T13:52:42.375151+00:00",
     "source": {
       "requests": 24,
       "catalog_requests": 0,
@@ -38899,9 +38912,12 @@
         "home": "New York Knicks",
         "away": "San Antonio Spurs",
         "start_utc": "2026-12-25T17:00:00+00:00",
-        "context_utc": "2026-12-24T19:16:06.503589+00:00",
-        "status": "CONTEXT_STALE",
-        "candidate_probability": null,
+        "context_utc": "2026-12-25T13:52:40.739825+00:00",
+        "status": "SHADOW_MODEL",
+        "candidate_probability": [
+          0.5212557715171926,
+          0.47874422848280745
+        ],
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -38914,14 +38930,21 @@
                 "name": "Miles McBride",
                 "availability": "OUT",
                 "reported_status": "out",
-                "reported_utc": "2026-12-22T22:23Z"
+                "reported_utc": "2026-12-24T21:52Z"
               },
               "3914044": {
                 "id": "3914044",
                 "name": "Landry Shamet",
                 "availability": "OUT",
                 "reported_status": "out",
-                "reported_utc": "2026-12-22T22:18Z"
+                "reported_utc": "2026-12-24T21:50Z"
+              },
+              "2528426": {
+                "id": "2528426",
+                "name": "Jordan Clarkson",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-24T21:48Z"
               },
               "5289900": {
                 "id": "5289900",
@@ -38929,13 +38952,6 @@
                 "availability": "OUT",
                 "reported_status": "out",
                 "reported_utc": "2026-12-18T22:56Z"
-              },
-              "2528426": {
-                "id": "2528426",
-                "name": "Jordan Clarkson",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-16T23:48Z"
               }
             },
             "starters": [],
@@ -38978,6 +38994,203 @@
             "starters": [],
             "lineup_confirmed": false
           }
+        },
+        "mode": "INJURY_REPORT",
+        "features": [
+          0.06882951406061211,
+          -0.0010877447425670776,
+          0.05048221417135977,
+          0.0,
+          -0.1,
+          0.0,
+          -0.010651809837455839,
+          -0.1428571428571429
+        ],
+        "details": {
+          "home": {
+            "prior_games": 12,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.1910195068089805,
+            "history_event_ids": [
+              "nba:401910160",
+              "nba:401910135",
+              "nba:401910126",
+              "nba:401910111",
+              "nba:401910094",
+              "nba:401937107",
+              "nba:401937099",
+              "nba:401910080",
+              "nba:401910071",
+              "nba:401910056",
+              "nba:401909326",
+              "nba:401909319"
+            ],
+            "history_latest_start_utc": "2026-12-22T00:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-23T23:32:03.200780+00:00",
+            "uncertain_minutes_share": 0.0,
+            "scoring_form_change": -0.059389213775178695,
+            "unmatched_reported_players": [],
+            "unknown_out_count": 0,
+            "unknown_uncertain_count": 0,
+            "out_scoring_share": 0.15612161051766638,
+            "uncertain_scoring_share": 0.0,
+            "player_results_associations": {
+              "4431823": {
+                "played_games": 5,
+                "wins_when_played": 1,
+                "games_without_recorded_minutes": 7,
+                "wins_without_recorded_minutes": 3,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "3914044": {
+                "played_games": 10,
+                "wins_when_played": 4,
+                "games_without_recorded_minutes": 2,
+                "wins_without_recorded_minutes": 0,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "2528426": {
+                "played_games": 1,
+                "wins_when_played": 0,
+                "games_without_recorded_minutes": 11,
+                "wins_without_recorded_minutes": 4,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "5289900": {
+                "played_games": 9,
+                "wins_when_played": 3,
+                "games_without_recorded_minutes": 3,
+                "wins_without_recorded_minutes": 1,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "4431823",
+                "name": "Miles McBride",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-24T21:52Z",
+                "average_prior_minutes": 10.3
+              },
+              {
+                "id": "3914044",
+                "name": "Landry Shamet",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-24T21:50Z",
+                "average_prior_minutes": 31.0
+              },
+              {
+                "id": "2528426",
+                "name": "Jordan Clarkson",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-24T21:48Z",
+                "average_prior_minutes": 0.7
+              },
+              {
+                "id": "5289900",
+                "name": "Mohamed Diawara",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-18T22:56Z",
+                "average_prior_minutes": 9.9
+              }
+            ]
+          },
+          "away": {
+            "prior_games": 13,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.12218999274836839,
+            "history_event_ids": [
+              "nba:401910155",
+              "nba:401910144",
+              "nba:401910123",
+              "nba:401910115",
+              "nba:401910102",
+              "nba:401909456",
+              "nba:401937080",
+              "nba:401909451",
+              "nba:401910088",
+              "nba:401910066",
+              "nba:401909333",
+              "nba:401909325",
+              "nba:401910045"
+            ],
+            "history_latest_start_utc": "2026-12-21T00:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-23T23:32:03.333164+00:00",
+            "uncertain_minutes_share": 0.0010877447425670776,
+            "scoring_form_change": -0.048737403937722856,
+            "unmatched_reported_players": [
+              "5101845"
+            ],
+            "unknown_out_count": 1,
+            "unknown_uncertain_count": 0,
+            "out_scoring_share": 0.1056393963463066,
+            "uncertain_scoring_share": 0.0,
+            "player_results_associations": {
+              "5105337": {
+                "played_games": 2,
+                "wins_when_played": 2,
+                "games_without_recorded_minutes": 11,
+                "wins_without_recorded_minutes": 7,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "4066259": {
+                "played_games": 6,
+                "wins_when_played": 4,
+                "games_without_recorded_minutes": 7,
+                "wins_without_recorded_minutes": 5,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "4395723": {
+                "played_games": 7,
+                "wins_when_played": 5,
+                "games_without_recorded_minutes": 6,
+                "wins_without_recorded_minutes": 4,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "5105337",
+                "name": "Maliq Brown",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-22T16:11Z",
+                "average_prior_minutes": 0.3
+              },
+              {
+                "id": "4066259",
+                "name": "De'Aaron Fox",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-14T17:28Z",
+                "average_prior_minutes": 18.3
+              },
+              {
+                "id": "4395723",
+                "name": "Keldon Johnson",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-10T16:22Z",
+                "average_prior_minutes": 15.4
+              }
+            ]
+          }
+        },
+        "training_events": 89,
+        "base_probability": [
+          0.5358830102901069,
+          0.4641169897098931
+        ],
+        "forward_validation": {
+          "n": 43,
+          "dates": 7,
+          "eligible": false,
+          "market_n": 43,
+          "market_dates": 7
         }
       },
       {
@@ -38986,7 +39199,7 @@
         "home": "Chicago Bears",
         "away": "Green Bay Packers",
         "start_utc": "2026-12-25T18:00:00+00:00",
-        "context_utc": "2026-12-24T23:47:24.224554+00:00",
+        "context_utc": "2026-12-25T13:52:40.556542+00:00",
         "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -39225,9 +39438,12 @@
         "home": "Los Angeles Lakers",
         "away": "Philadelphia 76ers",
         "start_utc": "2026-12-25T22:00:00+00:00",
-        "context_utc": "2026-12-24T19:16:06.429326+00:00",
-        "status": "CONTEXT_STALE",
-        "candidate_probability": null,
+        "context_utc": "2026-12-25T13:52:40.483143+00:00",
+        "status": "SHADOW_MODEL",
+        "candidate_probability": [
+          0.6100599924684962,
+          0.3899400075315037
+        ],
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -39238,9 +39454,9 @@
               "3945274": {
                 "id": "3945274",
                 "name": "Luka Doncic",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-24T05:47Z"
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-25T01:17Z"
               }
             },
             "starters": [],
@@ -39251,12 +39467,19 @@
             "name": "Philadelphia 76ers",
             "injury_report": true,
             "players": {
+              "5105637": {
+                "id": "5105637",
+                "name": "Adem Bona",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-25T01:23Z"
+              },
               "1966": {
                 "id": "1966",
                 "name": "LeBron James",
                 "availability": "UNCERTAIN",
                 "reported_status": "day-to-day",
-                "reported_utc": "2026-12-24T18:41Z"
+                "reported_utc": "2026-12-25T01:07Z"
               },
               "3059318": {
                 "id": "3059318",
@@ -39276,6 +39499,155 @@
             "starters": [],
             "lineup_confirmed": false
           }
+        },
+        "mode": "INJURY_REPORT",
+        "features": [
+          0.03216551207759871,
+          -0.18178202068416865,
+          0.11742078446977677,
+          -0.19870009285051068,
+          -0.1,
+          0.0,
+          0.10513116405245537,
+          -0.017857142857142794
+        ],
+        "details": {
+          "home": {
+            "prior_games": 11,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.11967545638945233,
+            "history_event_ids": [
+              "nba:401910167",
+              "nba:401910148",
+              "nba:401910142",
+              "nba:401910129",
+              "nba:401910114",
+              "nba:401937115",
+              "nba:401937101",
+              "nba:401910081",
+              "nba:401910064",
+              "nba:401910051",
+              "nba:401909333"
+            ],
+            "history_latest_start_utc": "2026-12-22T03:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-23T02:56:41.452462+00:00",
+            "uncertain_minutes_share": 0.0,
+            "scoring_form_change": 0.05492316448491752,
+            "unmatched_reported_players": [],
+            "unknown_out_count": 0,
+            "unknown_uncertain_count": 0,
+            "out_scoring_share": 0.24369747899159663,
+            "uncertain_scoring_share": 0.0,
+            "player_results_associations": {
+              "3945274": {
+                "played_games": 8,
+                "wins_when_played": 6,
+                "games_without_recorded_minutes": 3,
+                "wins_without_recorded_minutes": 2,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "3945274",
+                "name": "Luka Doncic",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-25T01:17Z",
+                "average_prior_minutes": 29.5
+              }
+            ]
+          },
+          "away": {
+            "prior_games": 11,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.08750994431185362,
+            "history_event_ids": [
+              "nba:401910159",
+              "nba:401910131",
+              "nba:401910106",
+              "nba:401910092",
+              "nba:401938680",
+              "nba:401909450",
+              "nba:401910077",
+              "nba:401910069",
+              "nba:401910050",
+              "nba:401909328",
+              "nba:401909317"
+            ],
+            "history_latest_start_utc": "2026-12-22T00:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-23T23:32:03.128565+00:00",
+            "uncertain_minutes_share": 0.18178202068416865,
+            "scoring_form_change": -0.05020799956753785,
+            "unmatched_reported_players": [
+              "4871141"
+            ],
+            "unknown_out_count": 1,
+            "unknown_uncertain_count": 0,
+            "out_scoring_share": 0.12627669452181986,
+            "uncertain_scoring_share": 0.19870009285051068,
+            "player_results_associations": {
+              "5105637": {
+                "played_games": 11,
+                "wins_when_played": 5,
+                "games_without_recorded_minutes": 0,
+                "wins_without_recorded_minutes": 0,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "1966": {
+                "played_games": 9,
+                "wins_when_played": 4,
+                "games_without_recorded_minutes": 2,
+                "wins_without_recorded_minutes": 1,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "3059318": {
+                "played_games": 7,
+                "wins_when_played": 3,
+                "games_without_recorded_minutes": 4,
+                "wins_without_recorded_minutes": 2,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "5105637",
+                "name": "Adem Bona",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-25T01:23Z",
+                "average_prior_minutes": 15.5
+              },
+              {
+                "id": "1966",
+                "name": "LeBron James",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-25T01:07Z",
+                "average_prior_minutes": 30.2
+              },
+              {
+                "id": "3059318",
+                "name": "Joel Embiid",
+                "availability": "OUT",
+                "reported_status": "out",
+                "reported_utc": "2026-12-20T22:08Z",
+                "average_prior_minutes": 22.0
+              }
+            ]
+          }
+        },
+        "training_events": 89,
+        "base_probability": [
+          0.6176857131933622,
+          0.3823142868066378
+        ],
+        "forward_validation": {
+          "n": 43,
+          "dates": 7,
+          "eligible": false,
+          "market_n": 43,
+          "market_dates": 7
         }
       },
       {
@@ -39611,7 +39983,7 @@
         "away": "Leeds United",
         "start_utc": "2026-12-26T12:30:00+00:00",
         "context_utc": "2026-12-25T07:00:32.233966+00:00",
-        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -39755,7 +40127,7 @@
         "home": "Portsmouth",
         "away": "Watford",
         "start_utc": "2026-12-26T15:00:00+00:00",
-        "context_utc": "2026-12-24T23:29:11.034927+00:00",
+        "context_utc": "2026-12-25T13:52:40.632474+00:00",
         "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -39784,7 +40156,7 @@
         "home": "Preston North End",
         "away": "Derby County",
         "start_utc": "2026-12-26T15:00:00+00:00",
-        "context_utc": "2026-12-24T23:29:11.191949+00:00",
+        "context_utc": "2026-12-25T13:52:40.770772+00:00",
         "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -39813,7 +40185,7 @@
         "home": "Queens Park Rangers",
         "away": "Bristol City",
         "start_utc": "2026-12-26T15:00:00+00:00",
-        "context_utc": "2026-12-24T23:29:11.261137+00:00",
+        "context_utc": "2026-12-25T13:52:41.114715+00:00",
         "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -39930,7 +40302,7 @@
         "away": "Sunderland",
         "start_utc": "2026-12-26T15:00:00+00:00",
         "context_utc": "2026-12-25T07:00:32.303444+00:00",
-        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -39959,7 +40331,7 @@
         "away": "Brighton & Hove Albion",
         "start_utc": "2026-12-26T15:00:00+00:00",
         "context_utc": "2026-12-25T07:00:32.441895+00:00",
-        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -39987,8 +40359,8 @@
         "home": "Ipswich Town",
         "away": "Brentford",
         "start_utc": "2026-12-26T15:00:00+00:00",
-        "context_utc": "2026-12-24T23:47:24.047994+00:00",
-        "status": "CONTEXT_STALE",
+        "context_utc": "2026-12-25T13:52:40.560257+00:00",
+        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -40016,8 +40388,8 @@
         "home": "Tottenham Hotspur",
         "away": "AFC Bournemouth",
         "start_utc": "2026-12-26T15:00:00+00:00",
-        "context_utc": "2026-12-24T23:47:24.172205+00:00",
-        "status": "CONTEXT_STALE",
+        "context_utc": "2026-12-25T13:52:40.775717+00:00",
+        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -40045,7 +40417,7 @@
         "home": "Hull City",
         "away": "Liverpool",
         "start_utc": "2026-12-26T17:30:00+00:00",
-        "context_utc": "2026-12-25T06:05:55.413275+00:00",
+        "context_utc": "2026-12-25T13:52:40.943044+00:00",
         "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -40162,7 +40534,7 @@
         "away": "Manchester City",
         "start_utc": "2026-12-26T20:00:00+00:00",
         "context_utc": "2026-12-25T06:05:55.483056+00:00",
-        "status": "MISSING_LINEUP_OR_AVAILABILITY_REPORT",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -40583,7 +40955,7 @@
         "away": "Toronto Raptors",
         "start_utc": "2026-12-27T00:00:00+00:00",
         "context_utc": "2026-12-25T06:05:55.393202+00:00",
-        "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -40675,192 +41047,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          -0.10720192696596753,
-          0.0,
-          -0.19413562977919416,
-          0.0,
-          0.1,
-          0.0,
-          0.07041109189744432,
-          -0.16369047619047628
-        ],
-        "details": {
-          "home": {
-            "prior_games": 12,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.20949074074074076,
-            "history_event_ids": [
-              "nba:401910161",
-              "nba:401910146",
-              "nba:401910137",
-              "nba:401910121",
-              "nba:401910106",
-              "nba:401910092",
-              "nba:401937108",
-              "nba:401937098",
-              "nba:401910079",
-              "nba:401910055",
-              "nba:401910046",
-              "nba:401909314"
-            ],
-            "history_latest_start_utc": "2026-12-22T00:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-23T23:32:03.270876+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.0925116745194201,
-            "unmatched_reported_players": [
-              "4432573",
-              "5214637"
-            ],
-            "unknown_out_count": 2,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.21782178217821782,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "5239561": {
-                "played_games": 7,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4566434": {
-                "played_games": 7,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4348700": {
-                "played_games": 11,
-                "wins_when_played": 7,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "5239561",
-                "name": "Jase Richardson",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T17:24Z",
-                "average_prior_minutes": 3.2
-              },
-              {
-                "id": "4566434",
-                "name": "Franz Wagner",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T16:18Z",
-                "average_prior_minutes": 23.5
-              },
-              {
-                "id": "4348700",
-                "name": "Goga Bitadze",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-20T20:01Z",
-                "average_prior_minutes": 27.6
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.3166926677067083,
-            "history_event_ids": [
-              "nba:401910150",
-              "nba:401910139",
-              "nba:401910123",
-              "nba:401910104",
-              "nba:401910099",
-              "nba:401937112",
-              "nba:401937104",
-              "nba:401910088",
-              "nba:401910072",
-              "nba:401910057",
-              "nba:401909329"
-            ],
-            "history_latest_start_utc": "2026-12-20T20:30:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T02:25:41.949643+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.022100582621975784,
-            "unmatched_reported_players": [
-              "6450"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.411957411957412,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "4431893": {
-                "played_games": 9,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 2,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "3134908": {
-                "played_games": 10,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4431684": {
-                "played_games": 3,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 5,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4433134": {
-                "played_games": 8,
-                "wins_when_played": 4,
-                "games_without_recorded_minutes": 3,
-                "wins_without_recorded_minutes": 2,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4431893",
-                "name": "Jamison Battle",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T23:40Z",
-                "average_prior_minutes": 21.5
-              },
-              {
-                "id": "3134908",
-                "name": "Jakob Poeltl",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T23:39Z",
-                "average_prior_minutes": 28.4
-              },
-              {
-                "id": "4431684",
-                "name": "Trayce Jackson-Davis",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-21T21:33Z",
-                "average_prior_minutes": 2.6
-              },
-              {
-                "id": "4433134",
-                "name": "Scottie Barnes",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-20T19:05Z",
-                "average_prior_minutes": 28.7
-              }
-            ]
-          }
         }
       },
       {
@@ -40870,11 +41056,8 @@
         "away": "New York Islanders",
         "start_utc": "2026-12-27T00:00:00+00:00",
         "context_utc": "2026-12-25T06:05:55.434675+00:00",
-        "status": "SHADOW_MODEL",
-        "candidate_probability": [
-          0.5075394687128231,
-          0.492460531287177
-        ],
+        "status": "CONTEXT_STALE",
+        "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -40958,202 +41141,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          -0.005238540191315394,
-          0.052658756030773246,
-          -0.17391304347826086,
-          0.0,
-          -0.1,
-          -0.1,
-          -0.49491093147863696,
-          -0.2321428571428571
-        ],
-        "details": {
-          "home": {
-            "prior_games": 12,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.0953657582474899,
-            "history_event_ids": [
-              "nhl:401892970",
-              "nhl:401892961",
-              "nhl:401892946",
-              "nhl:401892931",
-              "nhl:401892922",
-              "nhl:401892897",
-              "nhl:401892883",
-              "nhl:401892859",
-              "nhl:401892835",
-              "nhl:401892824",
-              "nhl:401892795",
-              "nhl:401892781"
-            ],
-            "history_latest_start_utc": "2026-12-20T18:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T22:00:14.270023+00:00",
-            "uncertain_minutes_share": 0.052658756030773246,
-            "scoring_form_change": -0.3993086875444566,
-            "unmatched_reported_players": [],
-            "unknown_out_count": 0,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.0,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "3941946": {
-                "played_games": 9,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 3,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "2968818": {
-                "played_games": 7,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "3042021": {
-                "played_games": 7,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "3041994": {
-                "played_games": 3,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 9,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "3941946",
-                "name": "Will Borgen",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-23T12:24Z",
-                "average_prior_minutes": 16.826666666666668
-              },
-              {
-                "id": "2968818",
-                "name": "Hampus Lindholm",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-17T19:34Z",
-                "average_prior_minutes": 13.755
-              },
-              {
-                "id": "3042021",
-                "name": "Nikita Zadorov",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-12T22:18Z",
-                "average_prior_minutes": 12.305000000000001
-              },
-              {
-                "id": "3041994",
-                "name": "Elias Lindholm",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-01T19:48Z",
-                "average_prior_minutes": 4.413333333333333
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.10060429843880529,
-            "history_event_ids": [
-              "nhl:401892960",
-              "nhl:401892943",
-              "nhl:401892940",
-              "nhl:401892907",
-              "nhl:401892877",
-              "nhl:401892855",
-              "nhl:401892847",
-              "nhl:401892833",
-              "nhl:401892818",
-              "nhl:401892807",
-              "nhl:401892785"
-            ],
-            "history_latest_start_utc": "2026-12-19T03:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T17:15:43.069493+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.09560224393418038,
-            "unmatched_reported_players": [
-              "3151981",
-              "3042019"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 1,
-            "out_scoring_share": 0.17391304347826086,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "3042002": {
-                "played_games": 11,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4419646": {
-                "played_games": 7,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 4,
-                "wins_without_recorded_minutes": 2,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "3042086": {
-                "played_games": 3,
-                "wins_when_played": 2,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "3042002",
-                "name": "Bo Horvat",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-21T16:36Z",
-                "average_prior_minutes": 20.43
-              },
-              {
-                "id": "4419646",
-                "name": "Mitchell Chaffee",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-21T00:03Z",
-                "average_prior_minutes": 7.665000000000001
-              },
-              {
-                "id": "3042086",
-                "name": "Anthony Duclair",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-11-30T00:38Z",
-                "average_prior_minutes": 2.815
-              }
-            ]
-          }
-        },
-        "training_events": 92,
-        "base_probability": [
-          0.5250998064150996,
-          0.47490019358490043
-        ],
-        "forward_validation": {
-          "n": 47,
-          "dates": 10,
-          "eligible": false,
-          "market_n": 47,
-          "market_dates": 10
         }
       },
       {
@@ -41163,11 +41150,8 @@
         "away": "New Jersey Devils",
         "start_utc": "2026-12-27T00:00:00+00:00",
         "context_utc": "2026-12-25T06:05:55.549401+00:00",
-        "status": "SHADOW_MODEL",
-        "candidate_probability": [
-          0.5097573110502798,
-          0.49024268894972023
-        ],
+        "status": "CONTEXT_STALE",
+        "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -41237,173 +41221,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          0.034112747162161,
-          0.04906164814426505,
-          0.10526315789473684,
-          0.0,
-          -0.1,
-          0.1,
-          0.13170514972835023,
-          0.005952380952380931
-        ],
-        "details": {
-          "home": {
-            "prior_games": 12,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.0764835395261061,
-            "history_event_ids": [
-              "nhl:401892972",
-              "nhl:401892954",
-              "nhl:401892932",
-              "nhl:401892926",
-              "nhl:401892913",
-              "nhl:401892894",
-              "nhl:401892876",
-              "nhl:401892857",
-              "nhl:401892850",
-              "nhl:401892836",
-              "nhl:401892808",
-              "nhl:401892782"
-            ],
-            "history_latest_start_utc": "2026-12-20T23:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T16:50:22.324148+00:00",
-            "uncertain_minutes_share": 0.04906164814426505,
-            "scoring_form_change": 0.04944263149584116,
-            "unmatched_reported_players": [
-              "4233889"
-            ],
-            "unknown_out_count": 0,
-            "unknown_uncertain_count": 1,
-            "out_scoring_share": 0.10526315789473684,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "5080176": {
-                "played_games": 12,
-                "wins_when_played": 8,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "2593315": {
-                "played_games": 11,
-                "wins_when_played": 7,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4378656": {
-                "played_games": 4,
-                "wins_when_played": 2,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 6,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5080160": {
-                "played_games": 1,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 11,
-                "wins_without_recorded_minutes": 7,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "5080176",
-                "name": "Jiri Kulich",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-23T12:24Z",
-                "average_prior_minutes": 15.598333333333334
-              },
-              {
-                "id": "2593315",
-                "name": "Jason Zucker",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-20T19:35Z",
-                "average_prior_minutes": 13.308333333333334
-              },
-              {
-                "id": "4378656",
-                "name": "Mattias Samuelsson",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-18T16:21Z",
-                "average_prior_minutes": 9.559999999999999
-              },
-              {
-                "id": "5080160",
-                "name": "Noah Ostlund",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-18T16:20Z",
-                "average_prior_minutes": 1.4483333333333333
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.04237079236394511,
-            "history_event_ids": [
-              "nhl:401892974",
-              "nhl:401892961",
-              "nhl:401892948",
-              "nhl:401892934",
-              "nhl:401892879",
-              "nhl:401892862",
-              "nhl:401892844",
-              "nhl:401892832",
-              "nhl:401892813",
-              "nhl:401892796",
-              "nhl:401892788"
-            ],
-            "history_latest_start_utc": "2026-12-21T00:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T22:28:22.549783+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": -0.08226251823250907,
-            "unmatched_reported_players": [
-              "4587933"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.0,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "3025535": {
-                "played_games": 6,
-                "wins_when_played": 6,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "3025535",
-                "name": "Brett Pesce",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-11T22:30Z",
-                "average_prior_minutes": 12.891666666666666
-              }
-            ]
-          }
-        },
-        "training_events": 92,
-        "base_probability": [
-          0.5208250074945655,
-          0.4791749925054345
-        ],
-        "forward_validation": {
-          "n": 47,
-          "dates": 10,
-          "eligible": false,
-          "market_n": 47,
-          "market_dates": 10
         }
       },
       {
@@ -41413,11 +41230,8 @@
         "away": "Toronto Maple Leafs",
         "start_utc": "2026-12-27T00:00:00+00:00",
         "context_utc": "2026-12-25T07:00:32.451460+00:00",
-        "status": "SHADOW_MODEL",
-        "candidate_probability": [
-          0.5690979889509421,
-          0.43090201104905795
-        ],
+        "status": "CONTEXT_STALE",
+        "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -41487,144 +41301,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          0.012136274316867738,
-          0.01736638641831797,
-          0.0,
-          0.0,
-          -0.4,
-          0.0,
-          0.7337329176991426,
-          0.25595238095238093
-        ],
-        "details": {
-          "home": {
-            "prior_games": 12,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.014722500067584007,
-            "history_event_ids": [
-              "nhl:401892967",
-              "nhl:401892954",
-              "nhl:401892928",
-              "nhl:401892910",
-              "nhl:401892895",
-              "nhl:401892881",
-              "nhl:401892873",
-              "nhl:401892860",
-              "nhl:401892840",
-              "nhl:401892830",
-              "nhl:401892810",
-              "nhl:401892792"
-            ],
-            "history_latest_start_utc": "2026-12-20T00:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T22:28:22.505376+00:00",
-            "uncertain_minutes_share": 0.01736638641831797,
-            "scoring_form_change": 0.3952320957518012,
-            "unmatched_reported_players": [],
-            "unknown_out_count": 0,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.0,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "5216860": {
-                "played_games": 3,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 9,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4697399": {
-                "played_games": 3,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 9,
-                "wins_without_recorded_minutes": 4,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "5216860",
-                "name": "Ivan Demidov",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-23T12:24Z",
-                "average_prior_minutes": 5.3533333333333335
-              },
-              {
-                "id": "4697399",
-                "name": "Kaiden Guhle",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-17T17:46Z",
-                "average_prior_minutes": 4.538333333333333
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.0025862257507162697,
-            "history_event_ids": [
-              "nhl:401892978",
-              "nhl:401892964",
-              "nhl:401892948",
-              "nhl:401892939",
-              "nhl:401892924",
-              "nhl:401892914",
-              "nhl:401892892",
-              "nhl:401892866",
-              "nhl:401892843",
-              "nhl:401892828",
-              "nhl:401892795"
-            ],
-            "history_latest_start_utc": "2026-12-21T19:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T16:50:22.308036+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": -0.33850082194734143,
-            "unmatched_reported_players": [
-              "3042110",
-              "4419778",
-              "3042014",
-              "3151038"
-            ],
-            "unknown_out_count": 4,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.0,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "5592": {
-                "played_games": 1,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 10,
-                "wins_without_recorded_minutes": 2,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "5592",
-                "name": "Chris Tanev",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-19T15:17Z",
-                "average_prior_minutes": 0.7883333333333333
-              }
-            ]
-          }
-        },
-        "training_events": 92,
-        "base_probability": [
-          0.554197400452351,
-          0.445802599547649
-        ],
-        "forward_validation": {
-          "n": 47,
-          "dates": 10,
-          "eligible": false,
-          "market_n": 47,
-          "market_dates": 10
         }
       },
       {
@@ -41634,11 +41310,8 @@
         "away": "Pittsburgh Penguins",
         "start_utc": "2026-12-27T00:00:00+00:00",
         "context_utc": "2026-12-25T07:00:32.502742+00:00",
-        "status": "SHADOW_MODEL",
-        "candidate_probability": [
-          0.5989542337624238,
-          0.4010457662375762
-        ],
+        "status": "CONTEXT_STALE",
+        "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
           "home": {
@@ -41693,17 +41366,71 @@
             "starters": [],
             "lineup_confirmed": false
           }
+        }
+      },
+      {
+        "event_id": "nhl:401893000",
+        "sport": "nhl",
+        "home": "Nashville Predators",
+        "away": "Detroit Red Wings",
+        "start_utc": "2026-12-27T00:00:00+00:00",
+        "context_utc": "2026-12-25T13:52:40.606511+00:00",
+        "status": "SHADOW_MODEL",
+        "candidate_probability": [
+          0.5142873005257997,
+          0.4857126994742002
+        ],
+        "influences_daily_selection": false,
+        "teams": {
+          "home": {
+            "id": "27",
+            "name": "Nashville Predators",
+            "injury_report": true,
+            "players": {},
+            "starters": [],
+            "lineup_confirmed": false
+          },
+          "away": {
+            "id": "5",
+            "name": "Detroit Red Wings",
+            "injury_report": true,
+            "players": {
+              "5246": {
+                "id": "5246",
+                "name": "Ben Chiarot",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-23T12:24Z"
+              },
+              "3942714": {
+                "id": "3942714",
+                "name": "Sam Montembeault",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-17T14:30Z"
+              },
+              "3942043": {
+                "id": "3942043",
+                "name": "Mason Appleton",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-05T03:26Z"
+              }
+            },
+            "starters": [],
+            "lineup_confirmed": false
+          }
         },
         "mode": "INJURY_REPORT",
         "features": [
-          -0.0968342941705659,
-          -0.12712861378601809,
-          -0.11764705882352942,
-          -0.17647058823529413,
+          -0.01245458431288737,
+          -0.06292477025005343,
+          0.0,
+          0.0,
           -0.1,
           0.0,
-          0.23634575141067105,
-          -0.44642857142857134
+          -0.010459264553510206,
+          -0.011904761904761862
         ],
         "details": {
           "home": {
@@ -41711,22 +41438,22 @@
             "confirmed_lineup": false,
             "out_minutes_share": 0.0,
             "history_event_ids": [
-              "nhl:401892982",
-              "nhl:401892959",
-              "nhl:401892936",
-              "nhl:401892922",
-              "nhl:401892907",
-              "nhl:401892885",
-              "nhl:401892866",
-              "nhl:401892848",
-              "nhl:401892826",
-              "nhl:401892816",
-              "nhl:401892783"
+              "nhl:401892974",
+              "nhl:401892955",
+              "nhl:401892938",
+              "nhl:401892903",
+              "nhl:401892872",
+              "nhl:401892861",
+              "nhl:401892849",
+              "nhl:401892825",
+              "nhl:401892812",
+              "nhl:401892797",
+              "nhl:401892790"
             ],
-            "history_latest_start_utc": "2026-12-22T03:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-23T02:24:34.142181+00:00",
+            "history_latest_start_utc": "2026-12-21T00:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-22T22:00:14.433684+00:00",
             "uncertain_minutes_share": 0.0,
-            "scoring_form_change": -0.00520707037861623,
+            "scoring_form_change": 0.02713501121520001,
             "unmatched_reported_players": [],
             "unknown_out_count": 0,
             "unknown_uncertain_count": 0,
@@ -41736,103 +41463,74 @@
             "players": []
           },
           "away": {
-            "prior_games": 11,
+            "prior_games": 12,
             "confirmed_lineup": false,
-            "out_minutes_share": 0.0968342941705659,
+            "out_minutes_share": 0.01245458431288737,
             "history_event_ids": [
-              "nhl:401892957",
-              "nhl:401892949",
-              "nhl:401892911",
-              "nhl:401892898",
-              "nhl:401892884",
-              "nhl:401892871",
-              "nhl:401892862",
-              "nhl:401892841",
-              "nhl:401892827",
-              "nhl:401892808",
-              "nhl:401892786"
+              "nhl:401892971",
+              "nhl:401892956",
+              "nhl:401892950",
+              "nhl:401892933",
+              "nhl:401892916",
+              "nhl:401892905",
+              "nhl:401892859",
+              "nhl:401892845",
+              "nhl:401892831",
+              "nhl:401892812",
+              "nhl:401892802",
+              "nhl:401892789"
             ],
-            "history_latest_start_utc": "2026-12-19T00:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T16:50:22.324148+00:00",
-            "uncertain_minutes_share": 0.12712861378601809,
-            "scoring_form_change": -0.24155282178928728,
+            "history_latest_start_utc": "2026-12-20T22:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-22T22:00:14.481621+00:00",
+            "uncertain_minutes_share": 0.06292477025005343,
+            "scoring_form_change": 0.03759427576871022,
             "unmatched_reported_players": [
-              "5080169"
+              "3942714"
             ],
             "unknown_out_count": 1,
             "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.11764705882352942,
-            "uncertain_scoring_share": 0.17647058823529413,
+            "out_scoring_share": 0.0,
+            "uncertain_scoring_share": 0.0,
             "player_results_associations": {
-              "3124": {
-                "played_games": 10,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4063401": {
+              "5246": {
                 "played_games": 11,
-                "wins_when_played": 6,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "2562629": {
-                "played_games": 10,
-                "wins_when_played": 5,
+                "wins_when_played": 4,
                 "games_without_recorded_minutes": 1,
                 "wins_without_recorded_minutes": 1,
                 "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
               },
-              "4316983": {
-                "played_games": 9,
-                "wins_when_played": 5,
-                "games_without_recorded_minutes": 2,
-                "wins_without_recorded_minutes": 1,
+              "3942043": {
+                "played_games": 3,
+                "wins_when_played": 2,
+                "games_without_recorded_minutes": 9,
+                "wins_without_recorded_minutes": 3,
                 "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
               }
             },
             "players": [
               {
-                "id": "3124",
-                "name": "Evgeni Malkin",
+                "id": "5246",
+                "name": "Ben Chiarot",
                 "availability": "UNCERTAIN",
                 "reported_status": "day-to-day",
                 "reported_utc": "2026-12-23T12:24Z",
-                "average_prior_minutes": 18.155
+                "average_prior_minutes": 19.628333333333334
               },
               {
-                "id": "4063401",
-                "name": "Samuel Girard",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-23T12:24Z",
-                "average_prior_minutes": 21.648333333333333
-              },
-              {
-                "id": "2562629",
-                "name": "Rickard Rakell",
+                "id": "3942043",
+                "name": "Mason Appleton",
                 "availability": "OUT",
                 "reported_status": "injured reserve",
-                "reported_utc": "2026-12-18T18:29Z",
-                "average_prior_minutes": 18.016666666666666
-              },
-              {
-                "id": "4316983",
-                "name": "Blake Lizotte",
-                "availability": "OUT",
-                "reported_status": "injured reserve",
-                "reported_utc": "2026-12-18T18:28Z",
-                "average_prior_minutes": 12.301666666666666
+                "reported_utc": "2026-12-05T03:26Z",
+                "average_prior_minutes": 3.8850000000000002
               }
             ]
           }
         },
         "training_events": 92,
         "base_probability": [
-          0.5854100979257453,
-          0.4145899020742547
+          0.5196692826612738,
+          0.48033071733872623
         ],
         "forward_validation": {
           "n": 47,
@@ -41843,28 +41541,218 @@
         }
       },
       {
-        "event_id": "nhl:401893000",
-        "sport": "nhl",
-        "home": "Nashville Predators",
-        "away": "Detroit Red Wings",
-        "start_utc": "2026-12-27T00:00:00+00:00",
-        "context_utc": null,
-        "status": "NO_CONTEXT_CAPTURED_YET",
-        "candidate_probability": null,
-        "influences_daily_selection": false,
-        "teams": null
-      },
-      {
         "event_id": "nhl:401893001",
         "sport": "nhl",
         "home": "Minnesota Wild",
         "away": "Winnipeg Jets",
         "start_utc": "2026-12-27T00:00:00+00:00",
-        "context_utc": null,
-        "status": "NO_CONTEXT_CAPTURED_YET",
-        "candidate_probability": null,
+        "context_utc": "2026-12-25T13:52:41.072199+00:00",
+        "status": "SHADOW_MODEL",
+        "candidate_probability": [
+          0.5700616699517893,
+          0.42993833004821064
+        ],
         "influences_daily_selection": false,
-        "teams": null
+        "teams": {
+          "home": {
+            "id": "30",
+            "name": "Minnesota Wild",
+            "injury_report": true,
+            "players": {
+              "3904188": {
+                "id": "3904188",
+                "name": "Yakov Trenin",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-12T20:33Z"
+              }
+            },
+            "starters": [],
+            "lineup_confirmed": false
+          },
+          "away": {
+            "id": "28",
+            "name": "Winnipeg Jets",
+            "injury_report": true,
+            "players": {
+              "4697683": {
+                "id": "4697683",
+                "name": "Nico Daws",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-23T12:24Z"
+              },
+              "5080223": {
+                "id": "5080223",
+                "name": "Elias Salomonsson",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-23T12:24Z"
+              },
+              "4697648": {
+                "id": "4697648",
+                "name": "Tyrel Bauer",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-22T18:40Z"
+              },
+              "2590861": {
+                "id": "2590861",
+                "name": "Dylan DeMelo",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-10T16:38Z"
+              },
+              "5828": {
+                "id": "5828",
+                "name": "Nick Bjugstad",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-10-23T16:48Z"
+              }
+            },
+            "starters": [],
+            "lineup_confirmed": false
+          }
+        },
+        "mode": "INJURY_REPORT",
+        "features": [
+          0.008718811785205506,
+          -0.061099088990409015,
+          0.0,
+          0.0,
+          -0.2,
+          -0.1,
+          0.015202422051065145,
+          0.13095238095238104
+        ],
+        "details": {
+          "home": {
+            "prior_games": 11,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.019036462929978553,
+            "history_event_ids": [
+              "nhl:401892967",
+              "nhl:401892958",
+              "nhl:401892939",
+              "nhl:401892912",
+              "nhl:401892900",
+              "nhl:401892868",
+              "nhl:401892854",
+              "nhl:401892823",
+              "nhl:401892803",
+              "nhl:401892791",
+              "nhl:401892779"
+            ],
+            "history_latest_start_utc": "2026-12-20T00:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-22T02:25:42.207904+00:00",
+            "uncertain_minutes_share": 0.0,
+            "scoring_form_change": -0.107716443881675,
+            "unmatched_reported_players": [],
+            "unknown_out_count": 0,
+            "unknown_uncertain_count": 0,
+            "out_scoring_share": 0.0,
+            "uncertain_scoring_share": 0.0,
+            "player_results_associations": {
+              "3904188": {
+                "played_games": 5,
+                "wins_when_played": 2,
+                "games_without_recorded_minutes": 6,
+                "wins_without_recorded_minutes": 4,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "3904188",
+                "name": "Yakov Trenin",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-12T20:33Z",
+                "average_prior_minutes": 5.931666666666667
+              }
+            ]
+          },
+          "away": {
+            "prior_games": 13,
+            "confirmed_lineup": false,
+            "out_minutes_share": 0.010317651144773047,
+            "history_event_ids": [
+              "nhl:401892973",
+              "nhl:401892968",
+              "nhl:401892937",
+              "nhl:401892912",
+              "nhl:401892901",
+              "nhl:401892887",
+              "nhl:401892875",
+              "nhl:401892867",
+              "nhl:401892842",
+              "nhl:401892829",
+              "nhl:401892813",
+              "nhl:401892807",
+              "nhl:401892781"
+            ],
+            "history_latest_start_utc": "2026-12-20T22:00:00+00:00",
+            "history_latest_capture_utc": "2026-12-22T22:00:14.412434+00:00",
+            "uncertain_minutes_share": 0.061099088990409015,
+            "scoring_form_change": -0.12291886593274015,
+            "unmatched_reported_players": [
+              "4697683",
+              "2590861",
+              "5828"
+            ],
+            "unknown_out_count": 2,
+            "unknown_uncertain_count": 1,
+            "out_scoring_share": 0.0,
+            "uncertain_scoring_share": 0.0,
+            "player_results_associations": {
+              "5080223": {
+                "played_games": 13,
+                "wins_when_played": 6,
+                "games_without_recorded_minutes": 0,
+                "wins_without_recorded_minutes": 0,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              },
+              "4697648": {
+                "played_games": 7,
+                "wins_when_played": 4,
+                "games_without_recorded_minutes": 6,
+                "wins_without_recorded_minutes": 2,
+                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
+              }
+            },
+            "players": [
+              {
+                "id": "5080223",
+                "name": "Elias Salomonsson",
+                "availability": "UNCERTAIN",
+                "reported_status": "day-to-day",
+                "reported_utc": "2026-12-23T12:24Z",
+                "average_prior_minutes": 19.058333333333334
+              },
+              {
+                "id": "4697648",
+                "name": "Tyrel Bauer",
+                "availability": "OUT",
+                "reported_status": "injured reserve",
+                "reported_utc": "2026-12-22T18:40Z",
+                "average_prior_minutes": 3.218333333333333
+              }
+            ]
+          }
+        },
+        "training_events": 92,
+        "base_probability": [
+          0.5768607869991447,
+          0.42313921300085533
+        ],
+        "forward_validation": {
+          "n": 47,
+          "dates": 10,
+          "eligible": false,
+          "market_n": 47,
+          "market_dates": 10
+        }
       },
       {
         "event_id": "nfl:401873147",
@@ -41872,7 +41760,7 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "start_utc": "2026-12-27T01:00:00+00:00",
-        "context_utc": "2026-12-25T06:05:55.347526+00:00",
+        "context_utc": "2026-12-25T13:52:40.801291+00:00",
         "status": "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT",
         "candidate_probability": null,
         "influences_daily_selection": false,
@@ -41974,7 +41862,7 @@
         "away": "Detroit Pistons",
         "start_utc": "2026-12-27T01:00:00+00:00",
         "context_utc": "2026-12-25T06:05:55.490318+00:00",
-        "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -42045,148 +41933,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          0.2256820286920558,
-          0.0,
-          0.182520478061016,
-          0.0,
-          -0.1,
-          0.0,
-          0.04227228938034788,
-          0.4285714285714285
-        ],
-        "details": {
-          "home": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.23200643345396058,
-            "history_event_ids": [
-              "nba:401910147",
-              "nba:401910144",
-              "nba:401910124",
-              "nba:401910108",
-              "nba:401910101",
-              "nba:401937108",
-              "nba:401937105",
-              "nba:401910087",
-              "nba:401910071",
-              "nba:401910048",
-              "nba:401909318"
-            ],
-            "history_latest_start_utc": "2026-12-20T01:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-22T22:28:22.516614+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.03094604230232556,
-            "unmatched_reported_players": [
-              "5095151"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.19147084421235858,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "4431687": {
-                "played_games": 11,
-                "wins_when_played": 7,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5242496": {
-                "played_games": 9,
-                "wins_when_played": 6,
-                "games_without_recorded_minutes": 2,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4397189": {
-                "played_games": 9,
-                "wins_when_played": 6,
-                "games_without_recorded_minutes": 2,
-                "wins_without_recorded_minutes": 1,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4431687",
-                "name": "Patrick Williams",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T23:20Z",
-                "average_prior_minutes": 20.2
-              },
-              {
-                "id": "5242496",
-                "name": "Noa Essengue",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T23:19Z",
-                "average_prior_minutes": 14.1
-              },
-              {
-                "id": "4397189",
-                "name": "Jalen Smith",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-22T19:51Z",
-                "average_prior_minutes": 23.4
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 13,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.006324404761904761,
-            "history_event_ids": [
-              "nba:401910170",
-              "nba:401910156",
-              "nba:401910138",
-              "nba:401910119",
-              "nba:401910105",
-              "nba:401910100",
-              "nba:401938680",
-              "nba:401909452",
-              "nba:401910076",
-              "nba:401910062",
-              "nba:401910055",
-              "nba:401909327",
-              "nba:401909314"
-            ],
-            "history_latest_start_utc": "2026-12-23T01:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-24T03:18:26.279982+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": -0.011326247078022322,
-            "unmatched_reported_players": [
-              "4432166",
-              "2990962"
-            ],
-            "unknown_out_count": 2,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.008950366151342556,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "4433621": {
-                "played_games": 1,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 12,
-                "wins_without_recorded_minutes": 7,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4433621",
-                "name": "Jalen Duren",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T18:36Z",
-                "average_prior_minutes": 1.7
-              }
-            ]
-          }
         }
       },
       {
@@ -42196,7 +41942,7 @@
         "away": "Phoenix Suns",
         "start_utc": "2026-12-27T01:00:00+00:00",
         "context_utc": "2026-12-25T07:00:32.164000+00:00",
-        "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -42281,177 +42027,6 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          -0.04859331753088009,
-          0.0,
-          -0.10595300772593141,
-          0.0,
-          0.1,
-          0.0,
-          0.0015427134199379466,
-          -0.15773809523809523
-        ],
-        "details": {
-          "home": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.15749296906388108,
-            "history_event_ids": [
-              "nba:401910171",
-              "nba:401910147",
-              "nba:401910131",
-              "nba:401910122",
-              "nba:401910109",
-              "nba:401938765",
-              "nba:401909451",
-              "nba:401910079",
-              "nba:401910065",
-              "nba:401909332",
-              "nba:401909316"
-            ],
-            "history_latest_start_utc": "2026-12-23T03:30:00+00:00",
-            "history_latest_capture_utc": "2026-12-24T03:18:26.063161+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.02228736214982896,
-            "unmatched_reported_players": [
-              "5148538",
-              "5106040"
-            ],
-            "unknown_out_count": 2,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.14179104477611942,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "4278594": {
-                "played_games": 11,
-                "wins_when_played": 7,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5105806": {
-                "played_games": 1,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 10,
-                "wins_without_recorded_minutes": 7,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "6442": {
-                "played_games": 6,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 5,
-                "wins_without_recorded_minutes": 4,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4278594",
-                "name": "Naji Marshall",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-24T02:48Z",
-                "average_prior_minutes": 20.2
-              },
-              {
-                "id": "5105806",
-                "name": "Jett Howard",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T21:07Z",
-                "average_prior_minutes": 0.5
-              },
-              {
-                "id": "6442",
-                "name": "Kyrie Irving",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-21T17:13Z",
-                "average_prior_minutes": 18.5
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 12,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.20608628659476116,
-            "history_event_ids": [
-              "nba:401910164",
-              "nba:401910151",
-              "nba:401910141",
-              "nba:401910119",
-              "nba:401910112",
-              "nba:401910095",
-              "nba:401937113",
-              "nba:401937096",
-              "nba:401910083",
-              "nba:401910053",
-              "nba:401909332",
-              "nba:401909323"
-            ],
-            "history_latest_start_utc": "2026-12-22T01:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-23T23:32:03.408213+00:00",
-            "uncertain_minutes_share": 0.0,
-            "scoring_form_change": 0.020744648729891013,
-            "unmatched_reported_players": [
-              "4701232"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.24774405250205084,
-            "uncertain_scoring_share": 0.0,
-            "player_results_associations": {
-              "3155526": {
-                "played_games": 10,
-                "wins_when_played": 4,
-                "games_without_recorded_minutes": 2,
-                "wins_without_recorded_minutes": 2,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5041953": {
-                "played_games": 4,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 5,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4278585": {
-                "played_games": 8,
-                "wins_when_played": 2,
-                "games_without_recorded_minutes": 4,
-                "wins_without_recorded_minutes": 4,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "3155526",
-                "name": "Dillon Brooks",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-24T00:34Z",
-                "average_prior_minutes": 28.9
-              },
-              {
-                "id": "5041953",
-                "name": "Koa Peat",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-24T00:29Z",
-                "average_prior_minutes": 1.9
-              },
-              {
-                "id": "4278585",
-                "name": "Collin Gillespie",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-24T00:23Z",
-                "average_prior_minutes": 22.7
-              }
-            ]
-          }
         }
       },
       {
@@ -42509,7 +42084,7 @@
         "away": "Memphis Grizzlies",
         "start_utc": "2026-12-27T03:30:00+00:00",
         "context_utc": "2026-12-25T07:00:32.318281+00:00",
-        "status": "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS",
+        "status": "CONTEXT_STALE",
         "candidate_probability": null,
         "influences_daily_selection": false,
         "teams": {
@@ -42601,208 +42176,20 @@
             "starters": [],
             "lineup_confirmed": false
           }
-        },
-        "mode": "INJURY_REPORT",
-        "features": [
-          0.06026081089010149,
-          0.09786011852373408,
-          0.07101383306202119,
-          0.1339585085289738,
-          0.1,
-          0.0,
-          -0.02699174399058757,
-          -0.014880952380952328
-        ],
-        "details": {
-          "home": {
-            "prior_games": 11,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.13653846153846153,
-            "history_event_ids": [
-              "nba:401910168",
-              "nba:401910158",
-              "nba:401910134",
-              "nba:401910118",
-              "nba:401910102",
-              "nba:401937117",
-              "nba:401937100",
-              "nba:401910084",
-              "nba:401910059",
-              "nba:401909335",
-              "nba:401909321"
-            ],
-            "history_latest_start_utc": "2026-12-22T03:30:00+00:00",
-            "history_latest_capture_utc": "2026-12-23T02:24:34.116279+00:00",
-            "uncertain_minutes_share": 0.1176923076923077,
-            "scoring_form_change": -0.030909627281235807,
-            "unmatched_reported_players": [
-              "6580",
-              "4396818"
-            ],
-            "unknown_out_count": 2,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.15682819383259913,
-            "uncertain_scoring_share": 0.14008810572687225,
-            "player_results_associations": {
-              "4396907": {
-                "played_games": 10,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5254165": {
-                "played_games": 11,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 0,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4432170": {
-                "played_games": 10,
-                "wins_when_played": 0,
-                "games_without_recorded_minutes": 1,
-                "wins_without_recorded_minutes": 0,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4396907",
-                "name": "Darius Garland",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-24T15:59Z",
-                "average_prior_minutes": 30.6
-              },
-              {
-                "id": "5254165",
-                "name": "Keaton Wagler",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-24T01:47Z",
-                "average_prior_minutes": 22.1
-              },
-              {
-                "id": "4432170",
-                "name": "Isaiah Jackson",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-23T01:07Z",
-                "average_prior_minutes": 13.4
-              }
-            ]
-          },
-          "away": {
-            "prior_games": 13,
-            "confirmed_lineup": false,
-            "out_minutes_share": 0.07627765064836003,
-            "history_event_ids": [
-              "nba:401910165",
-              "nba:401910151",
-              "nba:401910140",
-              "nba:401910125",
-              "nba:401910110",
-              "nba:401910090",
-              "nba:401937080",
-              "nba:401909453",
-              "nba:401910076",
-              "nba:401910069",
-              "nba:401910051",
-              "nba:401909331",
-              "nba:401909321"
-            ],
-            "history_latest_start_utc": "2026-12-22T01:00:00+00:00",
-            "history_latest_capture_utc": "2026-12-23T23:32:03.822921+00:00",
-            "uncertain_minutes_share": 0.01983218916857361,
-            "scoring_form_change": -0.003917883290648239,
-            "unmatched_reported_players": [
-              "5105550"
-            ],
-            "unknown_out_count": 1,
-            "unknown_uncertain_count": 0,
-            "out_scoring_share": 0.08581436077057794,
-            "uncertain_scoring_share": 0.006129597197898423,
-            "player_results_associations": {
-              "4593016": {
-                "played_games": 5,
-                "wins_when_played": 4,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 3,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "5231919": {
-                "played_games": 1,
-                "wins_when_played": 1,
-                "games_without_recorded_minutes": 12,
-                "wins_without_recorded_minutes": 6,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4596528": {
-                "played_games": 5,
-                "wins_when_played": 2,
-                "games_without_recorded_minutes": 8,
-                "wins_without_recorded_minutes": 5,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              },
-              "4065733": {
-                "played_games": 6,
-                "wins_when_played": 3,
-                "games_without_recorded_minutes": 7,
-                "wins_without_recorded_minutes": 4,
-                "role": "DESCRIPTIVE_ASSOCIATION_NOT_CAUSAL_OR_AN_AUTOMATIC_PROBABILITY_ADJUSTMENT"
-              }
-            },
-            "players": [
-              {
-                "id": "4593016",
-                "name": "Quinten Post",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-22T23:08Z",
-                "average_prior_minutes": 3.5
-              },
-              {
-                "id": "5231919",
-                "name": "Karim Lopez",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-21T19:11Z",
-                "average_prior_minutes": 0.4
-              },
-              {
-                "id": "4596528",
-                "name": "Lawson Lovering",
-                "availability": "UNCERTAIN",
-                "reported_status": "day-to-day",
-                "reported_utc": "2026-12-15T15:22Z",
-                "average_prior_minutes": 5.2
-              },
-              {
-                "id": "4065733",
-                "name": "Ty Jerome",
-                "availability": "OUT",
-                "reported_status": "out",
-                "reported_utc": "2026-12-10T19:22Z",
-                "average_prior_minutes": 16.1
-              }
-            ]
-          }
         }
       }
     ],
     "blocks": {
-      "CONTEXT_STALE": 12,
       "PLAYER_FORM_MODEL_NOT_IMPLEMENTED_FOR_SPORT": 17,
-      "MISSING_LINEUP_OR_AVAILABILITY_REPORT": 5,
-      "NEEDS_CURRENT_BASE_MODEL_AND_VERIFIED_ODDS": 4,
-      "NO_CONTEXT_CAPTURED_YET": 6
+      "CONTEXT_STALE": 20,
+      "MISSING_LINEUP_OR_AVAILABILITY_REPORT": 3,
+      "NO_CONTEXT_CAPTURED_YET": 4
     },
     "historical_player_boxscores": 512,
-    "observations": 444,
+    "observations": 446,
     "new_observations": 2,
     "settled_observations": 435,
-    "fitted_streams": 1,
+    "fitted_streams": 2,
     "active_streams": 0,
     "invalid_frozen_rows": 0,
     "minimum_fit_events": 40,
@@ -42816,6 +42203,46 @@
     "feature_definition": "Home-minus-away: missing/uncertain prior minutes, recent scoring per minute, lineup experience and observed game-gap proxy. Separate lineup and injury streams.",
     "probability_policy": "No invented adjustment. Frozen prospective observations train a regularized offset model. Daily selection influence requires paired future improvement against original and market Brier/log loss.",
     "streams": {
+      "PLAYER-CONTEXT-1.0|883a6212449a7a2a1f5739e329052773798756365b7bb96b5178d94e3f2c0d34|a7cf879193fb59aa28cfb9ea0a76fec675f73e3c9bb7af93c7b62f2b06d412eb|nba|ML|INJURY_REPORT|MULTIMARKET-1.0.0-nba": {
+        "training_events": 89,
+        "forward": {
+          "n": 43,
+          "dates": 7,
+          "eligible": false,
+          "market_n": 43,
+          "market_dates": 7
+        },
+        "weights": [
+          [
+            -0.07595781490665614,
+            -0.033791702109843245,
+            -0.07423709919528312,
+            -0.006079251021023783,
+            0.11408014741422909,
+            -0.0024449046198180406,
+            0.0024143176764888923,
+            0.06285763397526076
+          ],
+          [
+            0.07595781490665614,
+            0.033791702109843245,
+            0.07423709919528312,
+            0.006079251021023789,
+            -0.11408014741422907,
+            0.0024449046198180397,
+            -0.0024143176764888923,
+            -0.06285763397526074
+          ]
+        ],
+        "scores": {
+          "base_brier": 0.48585547371866444,
+          "base_log_loss": 0.6772617574336144,
+          "market_brier": 0.45390835361914506,
+          "market_log_loss": 0.64080701712628,
+          "candidate_brier": 0.5039240357318033,
+          "candidate_log_loss": 0.6958381999988148
+        }
+      },
       "PLAYER-CONTEXT-1.0|883a6212449a7a2a1f5739e329052773798756365b7bb96b5178d94e3f2c0d34|a7cf879193fb59aa28cfb9ea0a76fec675f73e3c9bb7af93c7b62f2b06d412eb|nhl|ML|INJURY_REPORT|MULTIMARKET-1.0.0-nhl": {
         "training_events": 92,
         "forward": {
@@ -43627,22 +43054,22 @@
     }
   },
   "runtime_status": {
-    "checked_at_utc": "2026-12-25T06:59:50.378395+00:00",
+    "checked_at_utc": "2026-12-25T13:51:56.209972+00:00",
     "maximum_age_minutes": 90,
     "components": {
       "scanner": {
         "status": "FRESH",
-        "asof_utc": "2026-12-25T06:04:44.702170+00:00",
-        "age_minutes": 55.1
+        "asof_utc": "2026-12-25T13:51:11.754820+00:00",
+        "age_minutes": 0.7
       },
       "calendar": {
         "status": "FRESH",
-        "asof_utc": "2026-12-25T06:04:44.702170+00:00",
-        "age_minutes": 55.1
+        "asof_utc": "2026-12-25T13:51:11.754820+00:00",
+        "age_minutes": 0.7
       },
       "laboratory": {
         "status": "FRESH",
-        "asof_utc": "2026-12-25T06:59:50.378395+00:00",
+        "asof_utc": "2026-12-25T13:51:56.209972+00:00",
         "age_minutes": 0.0
       }
     },
@@ -43651,7 +43078,7 @@
     "scanner_recovery_outcome": "skipped"
   },
   "pricing_readiness": {
-    "asof_utc": "2026-12-25T06:59:50.378395+00:00",
+    "asof_utc": "2026-12-25T13:51:56.209972+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-25",
     "events": [
       {
@@ -53940,13 +53367,13 @@
     "note": "Necessary sample thresholds are not automatic approval. Distinct settled frozen future events with verified market prices only; no historical rows, wallet copies or elapsed-day substitutions."
   },
   "global_discovery": {
-    "asof_utc": "2026-12-25T06:04:44.702170+00:00",
+    "asof_utc": "2026-12-25T13:51:11.754820+00:00",
     "window_hours": 48,
     "modalities_in_catalog": 19,
     "modalities_queried": 18,
     "modalities_with_future_events": 7,
-    "modalities_with_timestamped_odds": 3,
-    "future_events": 149,
+    "modalities_with_timestamped_odds": 2,
+    "future_events": 164,
     "by_modality": {
       "american_football": {
         "catalog_sources": [
@@ -53956,7 +53383,7 @@
         "queries": 7,
         "query_errors": 0,
         "future_events": 11,
-        "events_with_odds": 3,
+        "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
         "model_status": "EXPERIMENTAL_PARTIAL_COMPETITION_COVERAGE"
@@ -53979,7 +53406,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 2,
+        "queries": 7,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -53992,9 +53419,9 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 8,
+        "queries": 15,
         "query_errors": 0,
-        "future_events": 16,
+        "future_events": 17,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -54019,7 +53446,7 @@
         ],
         "queries": 3,
         "query_errors": 0,
-        "future_events": 4,
+        "future_events": 6,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -54042,7 +53469,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 6,
+        "queries": 9,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -54070,7 +53497,7 @@
         "queries": 9,
         "query_errors": 0,
         "future_events": 28,
-        "events_with_odds": 8,
+        "events_with_odds": 1,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
         "model_status": "EXPERIMENTAL_PARTIAL_COMPETITION_COVERAGE"
@@ -54080,7 +53507,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 2,
+        "queries": 1,
         "query_errors": 0,
         "future_events": 1,
         "events_with_odds": 0,
@@ -54093,7 +53520,7 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 4,
+        "queries": 12,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -54106,7 +53533,7 @@
           "ESPN",
           "TheSportsDB free"
         ],
-        "queries": 4,
+        "queries": 5,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -54132,9 +53559,9 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 5,
+        "queries": 4,
         "query_errors": 0,
-        "future_events": 4,
+        "future_events": 6,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -54146,9 +53573,9 @@
           "The Odds API",
           "TheSportsDB free"
         ],
-        "queries": 101,
+        "queries": 79,
         "query_errors": 0,
-        "future_events": 85,
+        "future_events": 95,
         "events_with_odds": 7,
         "events_with_model": 6,
         "status": "FUTURE_EVENTS_FOUND",
@@ -54217,7 +53644,7 @@
         "competitions_catalogued": 360,
         "competitions_queried": 96,
         "competitions_deferred": 264,
-        "requests": 306,
+        "requests": 288,
         "errors": [],
         "queries": [
           {
@@ -54228,13 +53655,13 @@
           },
           {
             "family": "baseball",
-            "competition": "dominican-winter-league",
+            "competition": "lls",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "mens-olympics-basketball",
+            "competition": "nba-summer-california",
             "events": 0,
             "status": "OK"
           },
@@ -54246,44 +53673,44 @@
           },
           {
             "family": "american_football",
-            "competition": "college-football",
-            "events": 5,
+            "competition": "cfl",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "mens-olympics-golf",
+            "competition": "pga",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "ice_hockey",
-            "competition": "womens-college-hockey",
+            "competition": "olympics-womens-ice-hockey",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "lacrosse",
-            "competition": "pll",
-            "events": 0,
+            "competition": "nll",
+            "events": 1,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "wec",
+            "competition": "banzay",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "motorsport",
-            "competition": "nascar-truck",
+            "competition": "irl",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "rugby_union",
-            "competition": "2009",
-            "events": 0,
+            "competition": "270557",
+            "events": 3,
             "status": "OK"
           },
           {
@@ -54294,8 +53721,8 @@
           },
           {
             "family": "soccer",
-            "competition": "eng.2",
-            "events": 12,
+            "competition": "eng.1",
+            "events": 7,
             "status": "OK"
           },
           {
@@ -54317,482 +53744,482 @@
             "status": "OK"
           },
           {
-            "family": "mma",
-            "competition": "xfc",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "236461",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.central.american.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "242041",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.champions",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "rugby_union",
-            "competition": "244293",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.champions_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.confederations_playoff",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.gold",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.gold_qual",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.leagues.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.nations.league",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.u23",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.w.champions_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.w.gold",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "concacaf.womens.championship",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "conmebol.america",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "conmebol.america.femenina",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "conmebol.libertadores",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "conmebol.recopa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "conmebol.sudamericana",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "crc.1",
-            "events": 1,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "den.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "ecu.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.3",
-            "events": 12,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.4",
-            "events": 12,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.5",
-            "events": 12,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.charity",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.fa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.fa_qual",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.league_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.trophy",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.w.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.w.fa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.w.league_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "eng.w.promotion.relegation",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.2",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.copa_de_la_reina",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.copa_del_rey",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.joan_gamper",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.super_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "esp.w.1",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.concacaf.olympicsq",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.conmebol.olympicsq",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.cwc",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.friendly",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.friendly.w",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.friendly_u21",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.intercontinental.cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.intercontinental_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.olympics",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.shebelieves",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.w.champions_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.w.concacaf.olympicsq",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.w.olympics",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.wcq.ply",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.world",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.world.u17",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.world.u20",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.afc",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.caf",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.concacaf",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.conmebol",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.ofc",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.worldq.uefa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.wwc",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.wwcq.ply",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.wworld.u17",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fifa.wworldq.uefa",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fra.1.promotion.relegation",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fra.2",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fra.coupe_de_france",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "soccer",
-            "competition": "fra.super_cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
             "family": "baseball",
-            "competition": "caribbean-series",
+            "competition": "mexican-winter-league",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "mens-college-basketball",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "american_football",
-            "competition": "xfl",
+            "competition": "nba-summer-golden-state",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "liv",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "ice_hockey",
-            "competition": "hockey-world-cup",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "lacrosse",
-            "competition": "womens-college-lacrosse",
+            "competition": "tgl",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "bang-fighting",
+            "competition": "barracao",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "270559",
+            "events": 1,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "esp.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "baseball",
+            "competition": "olympics-baseball",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "nba-summer-las-vegas",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "golf",
+            "competition": "womens-olympics-golf",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "battlezone",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "270563",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "fra.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "baseball",
+            "competition": "puerto-rican-winter-league",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "nba-summer-orlando",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "golf",
+            "competition": "wtgl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "bellator",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "ger.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "baseball",
+            "competition": "venezuelan-winter-league",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "nba-summer-sacramento",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "benevides",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "ita.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "baseball",
+            "competition": "world-baseball-classic",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "nba-summer-utah",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "big-fight",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.asian.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "nbl",
+            "events": 3,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "blackout",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.champions",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "wnba",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "bosnia",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.champions_qual",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "boxe",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "brazilian-freestyle",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.cup_qual",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.cupq",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.saff.championship",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "afc.w.asian.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "aff.championship",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.2",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.3",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.copa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.copa_de_la_superliga",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.supercopa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.supercopa.internacional",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "arg.trofeo_de_la_campeones",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "aus.1",
+            "events": 3,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "aus.w.1",
+            "events": 2,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "aut.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bel.1",
+            "events": 6,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "bel.promotion.relegation",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.euroq",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.nations",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.super_cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.w.europa",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.w.nations",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.wchampions",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.wchampions_qual",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uefa.weuro",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uru.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "uru.2",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.ncaa.m.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.ncaa.w.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.nwsl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.nwsl.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.open",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.usl.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.usl.l1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.usl.l1.cup",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "usa.w.usl.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "soccer",
+            "competition": "ven.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "baseball",
+            "competition": "mlb",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "basketball",
+            "competition": "fiba",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "american_football",
+            "competition": "ufl",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "golf",
+            "competition": "eur",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "ice_hockey",
+            "competition": "mens-college-hockey",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "mma",
+            "competition": "absolute",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "motorsport",
+            "competition": "nascar-premier",
             "events": 0,
             "status": "OK"
           }
@@ -54905,13 +54332,13 @@
           {
             "family": "cricket",
             "competition": "Big Bash",
-            "events": 2,
+            "events": 3,
             "status": "OK"
           },
           {
             "family": "cricket",
             "competition": "International Twenty20",
-            "events": 0,
+            "events": 1,
             "status": "OK"
           },
           {
@@ -55007,7 +54434,7 @@
           {
             "family": "soccer",
             "competition": "A-League",
-            "events": 1,
+            "events": 3,
             "status": "OK"
           },
           {
@@ -55019,7 +54446,7 @@
           {
             "family": "soccer",
             "competition": "Belgium First Div",
-            "events": 5,
+            "events": 6,
             "status": "OK"
           },
           {
@@ -55103,7 +54530,7 @@
           {
             "family": "soccer",
             "competition": "Serie B - Italy",
-            "events": 1,
+            "events": 2,
             "status": "OK"
           },
           {
@@ -55139,7 +54566,7 @@
           {
             "family": "soccer",
             "competition": "Premiership - Scotland",
-            "events": 5,
+            "events": 6,
             "status": "OK"
           },
           {
@@ -56493,7 +55920,7 @@
           "soccer",
           "motorsport"
         ],
-        "requests": 6,
+        "requests": 7,
         "queries": [
           {
             "family": "soccer",
@@ -56545,32 +55972,33 @@
     "odds_allocation": {
       "configured": true,
       "status": "OK",
-      "calls_this_run": 0,
+      "calls_this_run": 3,
       "errors": [],
       "cached_sports": [
         "epl",
-        "nfl",
         "nhl"
       ],
-      "quotes_matched": 18,
+      "quotes_matched": 8,
       "allocation": "UNPRICED_MODELLED_EVENTS_THEN_DIVERSITY_4_CREDITS_PER_6H_SLOT",
       "price_lookahead_hours": 48,
       "maximum_daily_credits": 16,
-      "expired_cached_quotes_removed": 79,
-      "calls_today": 5,
-      "credits_today": 9,
-      "credits_remaining": 149,
+      "expired_cached_quotes_removed": 0,
+      "calls_today": 8,
+      "credits_today": 12,
+      "credits_remaining": 146,
       "max_credits_per_day": 16,
       "priced_families_today": [
         "ice_hockey",
-        "soccer"
+        "soccer",
+        "basketball",
+        "american_football"
       ],
-      "eligible_competitions": 17,
+      "eligible_competitions": 18,
       "goal_market_quotes": 72,
-      "distinct_modelled_events_with_prices": 9,
-      "declared_model_scope_priced_events": 16,
+      "distinct_modelled_events_with_prices": 6,
+      "declared_model_scope_priced_events": 6,
       "model_readiness_status": "FRESH",
-      "verified_ready_events": 21,
+      "verified_ready_events": 35,
       "discovery_only_credits_today": 0,
       "allocation_basis": "ACTUAL_FORECASTS_THEN_UNVERIFIED_SCOPE_THEN_ONE_DISCOVERY_CREDIT",
       "minimum_priced_event_target": 5,
@@ -57309,8 +56737,8 @@
     },
     "modalities_with_model_forecasts": 1
   },
-  "asof_utc": "2026-12-25T07:00:35.915866+00:00",
-  "analysis_started_utc": "2026-12-25T06:59:50.378395+00:00",
+  "asof_utc": "2026-12-25T13:52:45.203160+00:00",
+  "analysis_started_utc": "2026-12-25T13:51:56.209972+00:00",
   "experiment": "PARALLEL_INDEPENDENT_PAPER_ACCOUNTS_V3",
   "daily_paper_minimum": {
     "policy": "DAILY-PAPER-MINIMUM-1.1",
@@ -57695,7 +57123,7 @@
     "not_a_value_signal": true,
     "status": "PARTIAL",
     "reason": "Maximum exposure (2% of virtual bank) or 1 EUR minimum stake reached",
-    "eligible_events": 10,
+    "eligible_events": 12,
     "distinct_event_ids_today": [
       "epl:401879197",
       "nhl:401892994"
@@ -57705,8 +57133,8 @@
     "version": "MARKET_PRICE_ALL_OUTCOMES-1.0",
     "mode": "ZERO_STAKE_UNIT_REPLAY",
     "local_date": "2026-12-25",
-    "new_entries": 0,
-    "opened_today": 9,
+    "new_entries": 1,
+    "opened_today": 10,
     "coverage_target": 5,
     "daily_cap": 10,
     "scanner_fresh": true,
@@ -57718,27 +57146,63 @@
       },
       "epl": {
         "discovered": 8,
-        "positive_or_break_even": 6,
-        "missing_eligible_quote": 1,
+        "missing_eligible_quote": 7,
         "unsupported_settlement": 1
       },
       "nfl": {
         "discovered": 5,
-        "missing_eligible_quote": 5
+        "positive_or_break_even": 5
       },
       "nba": {
         "discovered": 13,
-        "missing_eligible_quote": 13
+        "positive_or_break_even": 4,
+        "negative_expected_return": 1,
+        "missing_eligible_quote": 8
       },
       "nhl": {
         "discovered": 11,
-        "positive_or_break_even": 3,
-        "negative_expected_return": 5,
-        "missing_eligible_quote": 3
+        "negative_expected_return": 9,
+        "positive_or_break_even": 2
+      },
+      "espn_lacrosse_nll": {
+        "discovered": 1,
+        "unsupported_settlement": 1
+      },
+      "espn_rugby_270557": {
+        "discovered": 3,
+        "unsupported_settlement": 3
+      },
+      "espn_rugby_270559": {
+        "discovered": 1,
+        "unsupported_settlement": 1
+      },
+      "espn_basketball_nbl": {
+        "discovered": 3,
+        "unsupported_settlement": 3
+      },
+      "espn_soccer_aus.1": {
+        "discovered": 3,
+        "unsupported_settlement": 3
+      },
+      "espn_soccer_aus.w.1": {
+        "discovered": 2,
+        "unsupported_settlement": 2
+      },
+      "espn_soccer_bel.1": {
+        "discovered": 6,
+        "unsupported_settlement": 6
       },
       "espn_football_college-football": {
         "discovered": 5,
         "unsupported_settlement": 5
+      },
+      "espn_hockey_pwhl": {
+        "discovered": 3,
+        "unsupported_settlement": 3
+      },
+      "espn_rugby_267979": {
+        "discovered": 2,
+        "unsupported_settlement": 2
       },
       "espn_soccer_crc.1": {
         "discovered": 1,
@@ -57756,26 +57220,6 @@
         "discovered": 12,
         "unsupported_settlement": 12
       },
-      "espn_basketball_nbl": {
-        "discovered": 2,
-        "unsupported_settlement": 2
-      },
-      "espn_hockey_pwhl": {
-        "discovered": 3,
-        "unsupported_settlement": 3
-      },
-      "espn_lacrosse_nll": {
-        "discovered": 1,
-        "unsupported_settlement": 1
-      },
-      "espn_rugby_267979": {
-        "discovered": 2,
-        "unsupported_settlement": 2
-      },
-      "espn_rugby_270557": {
-        "discovered": 2,
-        "unsupported_settlement": 2
-      },
       "espn_soccer_ita.2": {
         "discovered": 1,
         "unsupported_settlement": 1
@@ -57788,14 +57232,6 @@
         "discovered": 3,
         "unsupported_settlement": 3
       },
-      "espn_soccer_aus.1": {
-        "discovered": 1,
-        "unsupported_settlement": 1
-      },
-      "espn_soccer_bel.1": {
-        "discovered": 5,
-        "unsupported_settlement": 5
-      },
       "americanfootball_nfl_super_bowl_winner": {
         "discovered": 1,
         "unsupported_settlement": 1
@@ -57805,8 +57241,12 @@
         "unsupported_settlement": 1
       },
       "cricket_big_bash": {
-        "discovered": 2,
-        "unsupported_settlement": 2
+        "discovered": 3,
+        "unsupported_settlement": 3
+      },
+      "cricket_international_t20": {
+        "discovered": 1,
+        "unsupported_settlement": 1
       },
       "cricket_test_match": {
         "discovered": 2,
@@ -57821,12 +57261,12 @@
         "unsupported_settlement": 6
       },
       "soccer_australia_aleague": {
-        "discovered": 1,
-        "unsupported_settlement": 1
+        "discovered": 3,
+        "unsupported_settlement": 3
       },
       "soccer_belgium_first_div": {
-        "discovered": 4,
-        "unsupported_settlement": 4
+        "discovered": 5,
+        "unsupported_settlement": 5
       },
       "soccer_england_league1": {
         "discovered": 3,
@@ -57837,12 +57277,12 @@
         "unsupported_settlement": 1
       },
       "soccer_italy_serie_b": {
-        "discovered": 1,
-        "unsupported_settlement": 1
-      },
-      "soccer_spl": {
         "discovered": 2,
         "unsupported_settlement": 2
+      },
+      "soccer_spl": {
+        "discovered": 3,
+        "unsupported_settlement": 3
       }
     },
     "settled": 235,
@@ -61499,6 +60939,7 @@
     },
     "validated_streams": 0,
     "deferred_evaluations": {
+      "MULTIMARKET-1.0.0-nfl|nfl|ML": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_60e66ba79f025235": 6,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_c3bf160eebc9f0a7": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_da016301f271bb98": 8,
@@ -61508,7 +60949,7 @@
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_78cca34d2a598cc7": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_73b60a83f156bee9": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_c122fd6d54f99fd5": 4,
-      "MULTIMARKET-1.0.0-nhl|nhl|ML": 16,
+      "MULTIMARKET-1.0.0-nhl|nhl|ML": 22,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_6735dcb261466588": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_952a66564a42804e": 4,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_b69a0aef44fb922f": 4,
@@ -61527,7 +60968,7 @@
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_2e230ad49950dc73": 2,
       "MULTIMARKET-1.0.0-goal-lines|epl|STAT_329a302abf4b38c7": 4,
       "ELO_DYNAMIC|epl|1X2": 1,
-      "ELO_POISSON_BLEND|epl|1X2": 4,
+      "ELO_POISSON_BLEND|epl|1X2": 1,
       "CONSENSUS_SHRUNK|epl|1X2": 1,
       "DISAGREEMENT_VETO|epl|1X2": 1
     },
@@ -67646,10 +67087,10 @@
     "caveat": "Score history measures probabilities, not bookmaker profit. Chronological holdout reuse is exploratory; promotion also requires frozen prequential shadow results."
   },
   "market_research": {
-    "asof_utc": "2026-12-25T07:00:35.915866+00:00",
+    "asof_utc": "2026-12-25T13:52:45.203160+00:00",
     "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
     "pricing_readiness": {
-      "asof_utc": "2026-12-25T06:59:50.378395+00:00",
+      "asof_utc": "2026-12-25T13:51:56.209972+00:00",
       "training_cutoff_exclusive_utc_date": "2026-12-25",
       "events": [
         {
@@ -68591,34 +68032,34 @@
         }
       ]
     },
-    "new_forecasts": 4,
+    "new_forecasts": 5,
     "new_settlements": 0,
-    "forecasts_total": 2356,
-    "zero_stake_forecasts": 2089,
-    "open_observations": 66,
+    "forecasts_total": 2361,
+    "zero_stake_forecasts": 2094,
+    "open_observations": 71,
     "settlements_total": 2280,
     "candidate_markets": 88,
     "closing_line_values_available": 20,
     "blocks": {
       "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 13,
-      "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 53,
+      "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 63,
       "NEEDS_100_DISTINCT_EVENTS": 50,
       "NEEDS_14_DISTINCT_MARKET_DATES": 50,
-      "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 53,
-      "LOG_LOSS_NOT_BETTER_THAN_MARKET": 35,
-      "CALIBRATION_ERROR_OVER_10PP": 42,
-      "CONSERVATIVE_EV_BELOW_1_PERCENT": 27,
+      "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 63,
+      "LOG_LOSS_NOT_BETTER_THAN_MARKET": 45,
+      "CALIBRATION_ERROR_OVER_10PP": 45,
+      "CONSERVATIVE_EV_BELOW_1_PERCENT": 30,
       "NEEDS_TWO_BOOKMAKERS": 16,
-      "EDGE_BELOW_4PP": 14,
+      "EDGE_BELOW_4PP": 17,
       "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 1,
       "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 1,
       "missing_timestamped_BTTS_odds": 5,
       "EXPERIMENTAL_EVENT_ALREADY_TRADED": 18,
       "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 3,
       "insufficient_football_home_away_history": 1,
-      "missing_timestamped_ML_odds": 21,
+      "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 13,
       "missing_timestamped_OVER_UNDER_2_5_odds": 1,
-      "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 3
+      "missing_timestamped_ML_odds": 8
     },
     "history": {
       "requests": 3,
@@ -68627,19 +68068,19 @@
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261224&limit=300",
           "sha256": "1c8d20dfbbfc53d43ac5408cd4a3a54017811700315e8852d59ba71acaf6a41b",
-          "captured_at_utc": "2026-12-25T06:59:50.378395+00:00",
+          "captured_at_utc": "2026-12-25T13:51:56.209972+00:00",
           "completed_games": 0
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261224&limit=300",
-          "sha256": "273b59d8eae0f7f02016b60bb31f34bde428538250c3a6b257ecc6702348f800",
-          "captured_at_utc": "2026-12-25T06:59:50.378395+00:00",
+          "sha256": "fe83d1a6b6758a524b67be354653a68ff422faac0b10e4ff0c8cece995266f16",
+          "captured_at_utc": "2026-12-25T13:51:56.209972+00:00",
           "completed_games": 0
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261224&limit=300",
           "sha256": "84246408531354f13cf794430f17273ca043eda9b5112d7910c8fe4a3e147de8",
-          "captured_at_utc": "2026-12-25T06:59:50.378395+00:00",
+          "captured_at_utc": "2026-12-25T13:51:56.209972+00:00",
           "completed_games": 0
         }
       ],
@@ -73589,7 +73030,7 @@
     "paper_only": true
   },
   "market_activity": {
-    "asof_utc": "2026-12-25T06:59:50.378395+00:00",
+    "asof_utc": "2026-12-25T13:51:56.209972+00:00",
     "by_market": {
       "1X2": {
         "label": "Resultado 1X2",
@@ -73609,8 +73050,8 @@
         "papers_settled": 2227,
         "papers_voided": 0,
         "papers_today": 31,
-        "observations": 828,
-        "priced_event_count": 8,
+        "observations": 833,
+        "priced_event_count": 21,
         "status": "PAPER_RECORDED"
       },
       "GOALS_TOTAL": {
@@ -73722,7 +73163,7 @@
       "remaining_to_minimum": 0,
       "new_entries": 0,
       "eligible": 0,
-      "status": "AWAITING_MARKET_VALIDATION"
+      "status": "NO_ELIGIBLE_QUOTE"
     },
     "FREQ_BALANCED_3_5": {
       "daily_target": [
@@ -73734,7 +73175,7 @@
       "remaining_to_minimum": 0,
       "new_entries": 0,
       "eligible": 0,
-      "status": "AWAITING_MARKET_VALIDATION"
+      "status": "NO_ELIGIBLE_QUOTE"
     },
     "FREQ_BROAD_5_10": {
       "daily_target": [
@@ -73746,7 +73187,7 @@
       "remaining_to_minimum": 0,
       "new_entries": 0,
       "eligible": 0,
-      "status": "AWAITING_MARKET_VALIDATION"
+      "status": "NO_ELIGIBLE_QUOTE"
     }
   },
   "daily_target_policy": "Each account fills to five daily PAPER positions using explicitly unvalidated EUR 0.50 research entries when ordinary validated entries are insufficient. Ordinary value admission, real quote/future-event requirements and exposure caps remain unchanged. Maximum ten per account; no real bets.",
