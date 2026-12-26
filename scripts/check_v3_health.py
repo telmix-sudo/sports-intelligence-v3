@@ -91,16 +91,48 @@ def check(root: Path, now: dt.datetime) -> tuple[bool, list[str], list[str]]:
     return not errors,errors,warnings
 
 
-if __name__=="__main__":
-    root=Path(__file__).resolve().parents[1]
-    ok,errors,warnings=check(root,dt.datetime.now(dt.timezone.utc))
-    for item in warnings:print("::warning::"+item)
-    for item in errors:print("::error::"+item)
-    summary=os.environ.get("GITHUB_STEP_SUMMARY")
+def audit_published(root, now, lab_conclusion='', recovery_outcome='success'):
+    from sports_intelligence.runtime_freshness import freshness
+
+    status = freshness(root, now)
+    _, errors, warnings = check(root, now)
+    if lab_conclusion and lab_conclusion != 'success':
+        errors.append('Upstream strategy lab did not succeed: ' + lab_conclusion)
+    if recovery_outcome != 'success':
+        errors.append('Recovery step did not complete successfully')
+    for name, info in status['components'].items():
+        if info['status'] != 'FRESH':
+            errors.append(f"{name}: {info['status']} (age {info['age_minutes']} min, "
+                          f"limit {status['maximum_age_minutes']} min)")
+    return status, errors, warnings
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--published', action='store_true')
+    root = Path(__file__).resolve().parents[1]
+    now = dt.datetime.now(dt.timezone.utc)
+    details = []
+    if parser.parse_args().published:
+        status, errors, warnings = audit_published(
+            root, now, os.getenv('LAB_CONCLUSION', ''), os.getenv('RECOVERY_OUTCOME', 'success'))
+        print(json.dumps(status, allow_nan=False))
+        for name, info in status['components'].items():
+            details.append(f"{name}: {info['status']} (age {info['age_minutes']} min)")
+    else:
+        _, errors, warnings = check(root, now)
+    state = 'FAILED' if errors else 'DEGRADED' if warnings else 'OPERATIONAL'
+    print('PAPER audit: ' + state)
+    for item in warnings:
+        print("::warning::" + item)
+    for item in errors:
+        print("::error::" + item)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
-        with open(summary,"a",encoding="utf8") as fp:
+        with open(summary, "a", encoding="utf8") as fp:
             fp.write("## V3 paper health check\n\n")
-            fp.write("Status: **"+("PASS" if ok else "FAIL")+"**\n\n")
-            for line in warnings+errors:
-                fp.write("- "+line+"\n")
-    raise SystemExit(0 if ok else 1)
+            fp.write("Status: **" + state + "**\n\n")
+            for line in details + warnings + errors:
+                fp.write("- " + line + "\n")
+    raise SystemExit(1 if errors else 0)
