@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-26T20:29:25.837247+00:00",
+  "asof_utc": "2026-12-26T21:53:25.160779+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-26T20:29:01.456032+00:00",
+    "asof_utc": "2026-12-26T21:52:58.414679+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-26",
     "events": [
       {
@@ -101,36 +101,6 @@
             "family": "ELO_STANDARD",
             "market": "1X2",
             "sample_min": 195
-          }
-        ]
-      },
-      {
-        "id": "nba:401910188",
-        "sport": "nba",
-        "home": "Atlanta Hawks",
-        "away": "Charlotte Hornets",
-        "start_utc": "2026-12-26T20:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 112
-          }
-        ]
-      },
-      {
-        "id": "nfl:401873145",
-        "sport": "nfl",
-        "home": "Indianapolis Colts",
-        "away": "Cincinnati Bengals",
-        "start_utc": "2026-12-26T21:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nfl",
-            "market": "ML",
-            "sample_min": 26
           }
         ]
       },
@@ -865,31 +835,40 @@
             "sample_min": 124
           }
         ]
+      },
+      {
+        "id": "primeira_liga:401885352",
+        "sport": "primeira_liga",
+        "home": "FC Porto",
+        "away": "C.D. Nacional",
+        "start_utc": "2026-12-28T20:45:00+00:00",
+        "status": "INSUFFICIENT_HISTORY",
+        "forecasts": []
       }
     ]
   },
   "new_forecasts": 0,
-  "new_settlements": 0,
+  "new_settlements": 1,
   "forecasts_total": 2403,
   "zero_stake_forecasts": 2131,
-  "open_observations": 52,
-  "settlements_total": 2341,
-  "candidate_markets": 61,
+  "open_observations": 51,
+  "settlements_total": 2342,
+  "candidate_markets": 59,
   "closing_line_values_available": 20,
   "blocks": {
     "insufficient_football_home_away_history": 1,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 34,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 33,
     "NEEDS_100_DISTINCT_EVENTS": 9,
     "NEEDS_14_DISTINCT_MARKET_DATES": 9,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 34,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 32,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 33,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 31,
     "CALIBRATION_ERROR_OVER_10PP": 15,
     "EDGE_BELOW_4PP": 13,
     "CONSERVATIVE_EV_BELOW_1_PERCENT": 12,
     "missing_timestamped_BTTS_odds": 2,
     "NEEDS_TWO_BOOKMAKERS": 2,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 1,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 25,
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 24,
     "missing_timestamped_ML_odds": 14
   },
   "history": {
@@ -899,19 +878,19 @@
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261225&limit=300",
         "sha256": "57c697e043b68247de4f49d041d8d119c7d681778f930b48a7484bcce881d5b9",
-        "captured_at_utc": "2026-12-26T20:29:01.456032+00:00",
+        "captured_at_utc": "2026-12-26T21:52:58.414679+00:00",
         "completed_games": 3
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=300",
-        "sha256": "20f60cdfe6d6d0e717953f51dfb1aa921a92e35f8b432ace496ca6b40a536a34",
-        "captured_at_utc": "2026-12-26T20:29:01.456032+00:00",
+        "sha256": "5e52d7fdbc053fa18661c56c0b243a0030501eac93929555a2776f01783dcfe7",
+        "captured_at_utc": "2026-12-26T21:52:58.414679+00:00",
         "completed_games": 2
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261225&limit=300",
         "sha256": "84246408531354f13cf794430f17273ca043eda9b5112d7910c8fe4a3e147de8",
-        "captured_at_utc": "2026-12-26T20:29:01.456032+00:00",
+        "captured_at_utc": "2026-12-26T21:52:58.414679+00:00",
         "completed_games": 0
       }
     ],
