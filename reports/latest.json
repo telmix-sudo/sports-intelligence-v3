@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T12:29:56.231464+00:00",
+  "generated_at_utc": "2026-12-28T19:04:38.857956+00:00",
   "v1_audit": {
     "rows": 5,
     "wins": 4,
@@ -18,18 +18,18 @@
   "v3_papers_with_stake": 0,
   "strategy_lab_snapshot": {
     "status": "AVAILABLE",
-    "asof_utc": "2026-12-28T08:10:43.672073+00:00",
+    "asof_utc": "2026-12-28T12:30:29.661762+00:00",
     "open_papers_by_strategy": {
       "ELO_STANDARD": 5,
       "ELO_DYNAMIC": 4,
-      "POISSON_SHRINK": 4,
+      "POISSON_SHRINK": 5,
       "DIXON_COLES_LOW": 4,
       "ELO_POISSON_BLEND": 4,
       "CONSENSUS_SHRUNK": 4,
       "DISAGREEMENT_VETO": 4,
-      "MARKET_ANCHORED": 3,
+      "MARKET_ANCHORED": 4,
       "MARKET_DAILY_REFERENCE": 7,
-      "FREQ_SELECTIVE_1_3": 3,
+      "FREQ_SELECTIVE_1_3": 4,
       "FREQ_BALANCED_3_5": 3,
       "FREQ_BROAD_5_10": 4
     },
@@ -53,9 +53,9 @@
   "observations_settled": 60,
   "observations_new_this_run": 0,
   "observations_settled_this_run": 0,
-  "prospective_event_count": 229,
+  "prospective_event_count": 221,
   "market_coverage": {
-    "with_complete_odds": 12,
+    "with_complete_odds": 1,
     "with_model": 2
   },
   "football_elo": {
@@ -153,249 +153,250 @@
   },
   "event_sources": {
     "sources_checked": 48,
-    "sources_ok": 48,
-    "sources_failed": 0,
-    "errors": [],
+    "sources_ok": 47,
+    "sources_failed": 1,
+    "errors": [
+      {
+        "sport": "ligue_1",
+        "date": "2026-12-29",
+        "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
+      }
+    ],
     "provenance": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261227&limit=300",
         "sha256": "7e6fc9eb865a3ace779081780c1e04813d551def923fa3af6e0a44e0f1a28cae",
-        "fetched_at_utc": "2026-12-28T12:29:56.891387+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:39.895567+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261228&limit=300",
-        "sha256": "7b2d9c2cab9fdc70e5a91d1697ed175549220045568b07e81284c554f59c5f7d",
-        "fetched_at_utc": "2026-12-28T12:29:56.940118+00:00"
+        "sha256": "b8dd393e0d01f24a119cdb7654b675d82bc9ecae8773ec9213669a31c5845498",
+        "fetched_at_utc": "2026-12-28T19:04:40.193315+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229&limit=300",
-        "sha256": "5dbbc223739176b51a56d1895019789d4e85ab20e594f34bb63f39643ee1f071",
-        "fetched_at_utc": "2026-12-28T12:29:56.992400+00:00"
+        "sha256": "8245d7c958a7954af04cbe919727f1c3c030521c0b5928c8815588bd77120110",
+        "fetched_at_utc": "2026-12-28T19:04:40.369597+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261230&limit=300",
         "sha256": "e46147868a08fac71c22d1ddf40d0fa529cc11e08f94b731489522bb119f3961",
-        "fetched_at_utc": "2026-12-28T12:29:57.065144+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:40.538990+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261227&limit=300",
         "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
-        "fetched_at_utc": "2026-12-28T12:29:57.091361+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:40.637209+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261228&limit=300",
         "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
-        "fetched_at_utc": "2026-12-28T12:29:57.117306+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:40.728183+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261229&limit=300",
-        "sha256": "1e5354dcb16ce209fb95373e23b88ec3d8f9d27036bcdd1e708fb67d3e15b4ac",
-        "fetched_at_utc": "2026-12-28T12:29:57.174062+00:00"
+        "sha256": "e4cceb2cd5e834ea070f9c32dcf6013b66cb8224b868327a4422cbd2282fe6e7",
+        "fetched_at_utc": "2026-12-28T19:04:40.836839+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261230&limit=300",
         "sha256": "04bdac72afe249f91b9c7c4ba3122822406ebdfcce64d499379b7118ea752c40",
-        "fetched_at_utc": "2026-12-28T12:29:57.233175+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:40.948456+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261227&limit=300",
         "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
-        "fetched_at_utc": "2026-12-28T12:29:57.279607+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.079503+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261228&limit=300",
         "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
-        "fetched_at_utc": "2026-12-28T12:29:57.316192+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.156189+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261229&limit=300",
         "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
-        "fetched_at_utc": "2026-12-28T12:29:57.388073+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.251573+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261230&limit=300",
         "sha256": "1412df6347d157a265e26b71df855ff11ba35b36863dbd50bc55391d825a253c",
-        "fetched_at_utc": "2026-12-28T12:29:57.462229+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.447178+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=300",
         "sha256": "f8bca5c647aed1b5239ca848e3627882aee15326000a2ce2bf520a12faf8d4d6",
-        "fetched_at_utc": "2026-12-28T12:29:57.488389+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.528199+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261228&limit=300",
         "sha256": "707e19744ba71aa76a7c04aaa79d93a2ffe8cd7c4337a8cdefa0268aa72c397b",
-        "fetched_at_utc": "2026-12-28T12:29:57.520016+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.581406+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229&limit=300",
-        "sha256": "619d5dd9248562e99dd94f12bd38dc6bdceb3dbeadcf5aa6bd59218b0f1be806",
-        "fetched_at_utc": "2026-12-28T12:29:57.589168+00:00"
+        "sha256": "0ab9b910c088f29053d918acbf75fe10ace08dfa171c30de28713f0889cb8244",
+        "fetched_at_utc": "2026-12-28T19:04:41.659260+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230&limit=300",
-        "sha256": "384812bc5bd55e2b15fd6026e41ed693ca324cd71d502750a5d98132d957b485",
-        "fetched_at_utc": "2026-12-28T12:29:57.761989+00:00"
+        "sha256": "fc734243a259e3cb67816bbe4e6e3b3fd4e5f04c398aeec9afcb5111ae0838b3",
+        "fetched_at_utc": "2026-12-28T19:04:41.783780+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261227&limit=300",
         "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
-        "fetched_at_utc": "2026-12-28T12:29:57.808453+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.877224+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261228&limit=300",
         "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
-        "fetched_at_utc": "2026-12-28T12:29:57.841725+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:41.951709+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261229&limit=300",
         "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
-        "fetched_at_utc": "2026-12-28T12:29:57.892629+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.032971+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261230&limit=300",
         "sha256": "d0819fdf025df0e65f02983f259d1a80b4944c139d342101278b89a0be10fc69",
-        "fetched_at_utc": "2026-12-28T12:29:57.950159+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.116500+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261227&limit=300",
         "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
-        "fetched_at_utc": "2026-12-28T12:29:57.987566+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.161700+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261228&limit=300",
         "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
-        "fetched_at_utc": "2026-12-28T12:29:58.032731+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.228092+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261229&limit=300",
         "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
-        "fetched_at_utc": "2026-12-28T12:29:58.127594+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.569913+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261230&limit=300",
         "sha256": "2e93c89827090a6748ae7bb8b2fd2ded305670481a9bb233462b34d0d499b879",
-        "fetched_at_utc": "2026-12-28T12:29:58.177631+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.706953+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227&limit=300",
         "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
-        "fetched_at_utc": "2026-12-28T12:29:58.255220+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.803834+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261228&limit=300",
         "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
-        "fetched_at_utc": "2026-12-28T12:29:58.282822+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:42.996821+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261229&limit=300",
         "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
-        "fetched_at_utc": "2026-12-28T12:29:58.328932+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:43.066763+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261230&limit=300",
         "sha256": "2f2ed7a6b614424c866d13f7ec7082f38199d30ae38a671634654d073b2684fd",
-        "fetched_at_utc": "2026-12-28T12:29:58.422748+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:43.140646+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261227&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-12-28T12:29:58.489245+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:43.244460+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261228&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-12-28T12:29:58.549626+00:00"
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261229&limit=300",
-        "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-12-28T12:29:58.626378+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:43.436680+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261230&limit=300",
         "sha256": "40517d657979232c33653a580910bdcee59990751f60f11b0e6d885ecb97210f",
-        "fetched_at_utc": "2026-12-28T12:29:58.695737+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:45.283289+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=300",
-        "sha256": "e8899f95b76e00cc9628ebdd80377ad8a16b49240d621b5b2dc9762ca6b5a024",
-        "fetched_at_utc": "2026-12-28T12:29:58.767736+00:00"
+        "sha256": "8e8402eb628f76edb8a51dcb3aef164afa2689dd278d6071fdeeb9a5098150fe",
+        "fetched_at_utc": "2026-12-28T19:04:45.520341+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261228&limit=300",
-        "sha256": "1776b95b4e33a40dcebd1ba1766f07d9e173c10f9505078490cdee0d0724041a",
-        "fetched_at_utc": "2026-12-28T12:29:58.903581+00:00"
+        "sha256": "eb5fb536d9d0f44e008f8d1732f9cb6249370672bc917a02e2f9b464ad1992b9",
+        "fetched_at_utc": "2026-12-28T19:04:45.579478+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261229&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "fetched_at_utc": "2026-12-28T12:29:58.940875+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:45.775771+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261230&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "fetched_at_utc": "2026-12-28T12:29:58.969289+00:00"
+        "fetched_at_utc": "2026-12-28T19:04:45.852695+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227&limit=300",
-        "sha256": "07d8a7b622de5361c2d14d49226b32049ac1d98a592b86bb412a47a513e20da6",
-        "fetched_at_utc": "2026-12-28T12:29:59.149696+00:00"
+        "sha256": "a644886b4278135b9a0599d6661ebd38d0ae6ff9eb3d7f24ef77d394d2ad88fd",
+        "fetched_at_utc": "2026-12-28T19:04:46.025676+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228&limit=300",
-        "sha256": "62b5ab5a47e0b444048a59c40ee28430e9097ce31bb17e13e21e0b1dc3091edb",
-        "fetched_at_utc": "2026-12-28T12:29:59.183920+00:00"
+        "sha256": "348678c025553ec7b854acc6f10a16811f32bd96a3dc7fde014dfb7a6c376bf6",
+        "fetched_at_utc": "2026-12-28T19:04:46.118206+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261229&limit=300",
-        "sha256": "f515446a25f2ce93b745ea9922637642ae073d35af66d4fa069a05a8edefc73c",
-        "fetched_at_utc": "2026-12-28T12:29:59.222507+00:00"
+        "sha256": "46218249900f6ac8664660d2006cdee0f82a9ee0f81764c15884b90cae4e1489",
+        "fetched_at_utc": "2026-12-28T19:04:46.213242+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=300",
-        "sha256": "f5e4eb4efbf136722c0be8dee53a323bce453116293ba70d8981de0402483931",
-        "fetched_at_utc": "2026-12-28T12:29:59.261934+00:00"
+        "sha256": "f308da366ff017804088663375e928502f5d927fd6f96c8315c794d9bed5c182",
+        "fetched_at_utc": "2026-12-28T19:04:46.298177+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261227&limit=300",
-        "sha256": "8a7a337626e7219a4575448ddaf15b45e7a463c1a4bfc13d92c17190cdd4cf39",
-        "fetched_at_utc": "2026-12-28T12:29:59.319778+00:00"
+        "sha256": "90a094f934a8c69048a0e8152ef57371d54c19e2e6791c25f43903bcc9ebf08e",
+        "fetched_at_utc": "2026-12-28T19:04:46.477934+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261228&limit=300",
-        "sha256": "27cc8706e1d9c52b57ff40dbff396d16aa3401e9b660669da6e8acb6ceb76468",
-        "fetched_at_utc": "2026-12-28T12:29:59.443532+00:00"
+        "sha256": "5b43e9ef7b7a95298c8ce1016ff3bcaa42be7d0fd812d3fd4ed9191150052c82",
+        "fetched_at_utc": "2026-12-28T19:04:46.601680+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261229&limit=300",
-        "sha256": "7fe399556434f6041f242b291e383ce83f9693165216deb0c2b82f34a797b846",
-        "fetched_at_utc": "2026-12-28T12:29:59.507183+00:00"
+        "sha256": "8d2abd5602c1877efa3b02ef6450814c1e60b5de1cbb1a72c1131c789f63f302",
+        "fetched_at_utc": "2026-12-28T19:04:46.780384+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230&limit=300",
-        "sha256": "9db858d3b352f3f6fd094721747cf85eae030ff6fb9448beb845e8e991c8d202",
-        "fetched_at_utc": "2026-12-28T12:29:59.551514+00:00"
+        "sha256": "5b03e24af7ce46107051e7821eb25f6d54ff6e03194c24ac4c398050631cd701",
+        "fetched_at_utc": "2026-12-28T19:04:46.995524+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261227&limit=300",
-        "sha256": "583c34ed0f812c55257d6d093730540c4bb1136df6f6b78000ea9ea4cce23160",
-        "fetched_at_utc": "2026-12-28T12:29:59.601261+00:00"
+        "sha256": "6b1f55d9a4ba9032ff28b12d214e092cf733fb5d4d5c620e3a20c4542b441a9e",
+        "fetched_at_utc": "2026-12-28T19:04:47.051290+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261228&limit=300",
-        "sha256": "583c34ed0f812c55257d6d093730540c4bb1136df6f6b78000ea9ea4cce23160",
-        "fetched_at_utc": "2026-12-28T12:29:59.624726+00:00"
+        "sha256": "6b1f55d9a4ba9032ff28b12d214e092cf733fb5d4d5c620e3a20c4542b441a9e",
+        "fetched_at_utc": "2026-12-28T19:04:47.107257+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261229&limit=300",
-        "sha256": "583c34ed0f812c55257d6d093730540c4bb1136df6f6b78000ea9ea4cce23160",
-        "fetched_at_utc": "2026-12-28T12:29:59.658271+00:00"
+        "sha256": "6b1f55d9a4ba9032ff28b12d214e092cf733fb5d4d5c620e3a20c4542b441a9e",
+        "fetched_at_utc": "2026-12-28T19:04:47.254816+00:00"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261230&limit=300",
-        "sha256": "583c34ed0f812c55257d6d093730540c4bb1136df6f6b78000ea9ea4cce23160",
-        "fetched_at_utc": "2026-12-28T12:29:59.697875+00:00"
+        "sha256": "6b1f55d9a4ba9032ff28b12d214e092cf733fb5d4d5c620e3a20c4542b441a9e",
+        "fetched_at_utc": "2026-12-28T19:04:47.320569+00:00"
       }
     ],
     "by_sport": {
@@ -414,23 +415,23 @@
     }
   },
   "global_discovery": {
-    "asof_utc": "2026-12-28T12:29:56.231464+00:00",
+    "asof_utc": "2026-12-28T19:04:38.857956+00:00",
     "window_hours": 48,
     "modalities_in_catalog": 19,
     "modalities_queried": 18,
-    "modalities_with_future_events": 7,
-    "modalities_with_timestamped_odds": 3,
-    "future_events": 229,
+    "modalities_with_future_events": 6,
+    "modalities_with_timestamped_odds": 1,
+    "future_events": 221,
     "by_modality": {
       "american_football": {
         "catalog_sources": [
           "ESPN",
           "The Odds API"
         ],
-        "queries": 6,
+        "queries": 7,
         "query_errors": 0,
         "future_events": 7,
-        "events_with_odds": 1,
+        "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
         "model_status": "EXPERIMENTAL_PARTIAL_COMPETITION_COVERAGE"
@@ -468,8 +469,8 @@
         ],
         "queries": 9,
         "query_errors": 0,
-        "future_events": 76,
-        "events_with_odds": 4,
+        "future_events": 84,
+        "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
         "model_status": "EXPERIMENTAL_PARTIAL_COMPETITION_COVERAGE"
@@ -493,7 +494,7 @@
         ],
         "queries": 3,
         "query_errors": 0,
-        "future_events": 3,
+        "future_events": 4,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -543,8 +544,8 @@
         ],
         "queries": 10,
         "query_errors": 0,
-        "future_events": 64,
-        "events_with_odds": 7,
+        "future_events": 53,
+        "events_with_odds": 1,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
         "model_status": "EXPERIMENTAL_PARTIAL_COMPETITION_COVERAGE"
@@ -567,9 +568,9 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 7,
+        "queries": 3,
         "query_errors": 0,
-        "future_events": 4,
+        "future_events": 11,
         "events_with_odds": 0,
         "events_with_model": 0,
         "status": "FUTURE_EVENTS_FOUND",
@@ -580,7 +581,7 @@
           "ESPN",
           "TheSportsDB free"
         ],
-        "queries": 5,
+        "queries": 4,
         "query_errors": 0,
         "future_events": 0,
         "events_with_odds": 0,
@@ -606,12 +607,12 @@
           "ESPN",
           "The Odds API"
         ],
-        "queries": 3,
+        "queries": 5,
         "query_errors": 0,
-        "future_events": 1,
+        "future_events": 0,
         "events_with_odds": 0,
         "events_with_model": 0,
-        "status": "FUTURE_EVENTS_FOUND",
+        "status": "QUERIED_NO_FUTURE_EVENTS",
         "model_status": "NO_TRAINED_MODEL"
       },
       "soccer": {
@@ -620,9 +621,9 @@
           "The Odds API",
           "TheSportsDB free"
         ],
-        "queries": 101,
+        "queries": 103,
         "query_errors": 0,
-        "future_events": 74,
+        "future_events": 62,
         "events_with_odds": 0,
         "events_with_model": 2,
         "status": "FUTURE_EVENTS_FOUND",
@@ -691,7 +692,7 @@
         "competitions_catalogued": 360,
         "competitions_queried": 96,
         "competitions_deferred": 264,
-        "requests": 288,
+        "requests": 306,
         "errors": [],
         "queries": [
           {
@@ -702,14 +703,14 @@
           },
           {
             "family": "baseball",
-            "competition": "dominican-winter-league",
+            "competition": "llb",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "mens-olympics-basketball",
-            "events": 0,
+            "competition": "nba-development",
+            "events": 14,
             "status": "OK"
           },
           {
@@ -720,43 +721,43 @@
           },
           {
             "family": "american_football",
-            "competition": "nfl",
-            "events": 1,
+            "competition": "cfl",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "mens-olympics-golf",
+            "competition": "ntw",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "ice_hockey",
-            "competition": "womens-college-hockey",
+            "competition": "olympics-mens-ice-hockey",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "lacrosse",
-            "competition": "mens-college-lacrosse",
+            "competition": "nll",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "bang-fighting",
+            "competition": "barracao",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "motorsport",
-            "competition": "f1",
+            "competition": "irl",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "rugby_union",
-            "competition": "242041",
+            "competition": "164205",
             "events": 0,
             "status": "OK"
           },
@@ -768,505 +769,505 @@
           },
           {
             "family": "soccer",
-            "competition": "eng.2",
-            "events": 12,
+            "competition": "ned.1",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "tennis",
-            "competition": "wta",
+            "competition": "atp",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "volleyball",
-            "competition": "mens-college-volleyball",
+            "competition": "womens-college-volleyball",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "water_polo",
-            "competition": "womens-college-water-polo",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "mma",
-            "competition": "banni-fight",
+            "competition": "mens-college-water-polo",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "rugby_union",
-            "competition": "244293",
+            "competition": "267979",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.central.american.cup",
-            "events": 0,
+            "competition": "por.1",
+            "events": 3,
             "status": "OK"
           },
           {
-            "family": "mma",
-            "competition": "banzay",
+            "family": "rugby_union",
+            "competition": "268565",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.champions",
+            "competition": "fra.w.1",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "rugby_union",
+            "competition": "270555",
             "events": 0,
             "status": "OK"
           },
           {
-            "family": "mma",
-            "competition": "wec",
+            "family": "soccer",
+            "competition": "friendly.emirates_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.champions_cup",
+            "competition": "ger.2",
             "events": 0,
             "status": "OK"
           },
           {
-            "family": "mma",
-            "competition": "xfc",
+            "family": "soccer",
+            "competition": "ger.2.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.confederations_playoff",
+            "competition": "ger.dfb_pokal",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.gold",
+            "competition": "ger.playoff.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.gold_qual",
+            "competition": "ger.super_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.leagues.cup",
+            "competition": "global.arnold.clark_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.nations.league",
+            "competition": "global.club_challenge",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.u23",
+            "competition": "global.finalissima",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.w.champions_cup",
+            "competition": "global.gulf_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.w.gold",
+            "competition": "global.pinatar_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "concacaf.womens.championship",
+            "competition": "global.u20.intercontinental_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "conmebol.america",
+            "competition": "global.w.finalissima",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "conmebol.america.femenina",
+            "competition": "gre.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "conmebol.libertadores",
+            "competition": "gua.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "conmebol.recopa",
+            "competition": "hon.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "conmebol.sudamericana",
+            "competition": "ind.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "crc.1",
+            "competition": "ind.2",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "den.1",
+            "competition": "ita.2",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "ecu.1",
+            "competition": "ita.coppa_italia",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.3",
-            "events": 12,
+            "competition": "ita.super_cup",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.4",
-            "events": 12,
+            "competition": "jpn.1",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.5",
-            "events": 12,
+            "competition": "jpn.world_challenge",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.charity",
+            "competition": "ksa.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.fa",
+            "competition": "ksa.kings.cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.fa_qual",
+            "competition": "mex.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.league_cup",
+            "competition": "mex.2",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.trophy",
+            "competition": "mex.campeon",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.w.1",
+            "competition": "mex.w.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.w.fa",
+            "competition": "ned.2",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.w.league_cup",
+            "competition": "ned.3.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "eng.w.promotion.relegation",
+            "competition": "ned.cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.2",
+            "competition": "ned.playoff.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.copa_de_la_reina",
+            "competition": "ned.supercup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.copa_del_rey",
+            "competition": "ned.w.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.joan_gamper",
+            "competition": "ned.w.knvb_cup",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.super_cup",
+            "competition": "nonfifa",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "esp.w.1",
+            "competition": "nor.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.concacaf.olympicsq",
+            "competition": "nor.1.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.conmebol.olympicsq",
+            "competition": "par.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.cwc",
+            "competition": "par.1.supercopa",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.friendly",
+            "competition": "per.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.friendly.w",
+            "competition": "por.1.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.friendly_u21",
+            "competition": "por.taca.portugal",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.intercontinental.cup",
+            "competition": "rsa.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.intercontinental_cup",
+            "competition": "rus.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.olympics",
+            "competition": "rus.1.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.shebelieves",
+            "competition": "sco.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.w.champions_cup",
+            "competition": "sco.1.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.w.concacaf.olympicsq",
+            "competition": "sco.2",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.w.olympics",
+            "competition": "sco.2.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.wcq.ply",
+            "competition": "sco.challenge",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.world",
+            "competition": "sco.cis",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.world.u17",
+            "competition": "sco.tennents",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.world.u20",
+            "competition": "sco.tennents_qual",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.afc",
+            "competition": "slv.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.caf",
+            "competition": "swe.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.concacaf",
+            "competition": "swe.1.promotion.relegation",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.conmebol",
+            "competition": "tur.1",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.ofc",
+            "competition": "uefa.champions",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.worldq.uefa",
+            "competition": "uefa.champions_qual",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.wwc",
+            "competition": "uefa.euro",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.wwcq.ply",
+            "competition": "uefa.euro.u19",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.wworld.u17",
+            "competition": "uefa.euro_u21",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fifa.wworldq.uefa",
+            "competition": "uefa.euro_u21_qual",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fra.1.promotion.relegation",
+            "competition": "uefa.europa",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fra.2",
+            "competition": "uefa.europa.conf",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fra.coupe_de_france",
+            "competition": "uefa.europa.conf_qual",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "soccer",
-            "competition": "fra.super_cup",
+            "competition": "uefa.europa_qual",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "baseball",
-            "competition": "college-baseball",
+            "competition": "mlb",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "basketball",
-            "competition": "nba",
-            "events": 13,
+            "competition": "fiba",
+            "events": 0,
+            "status": "OK"
+          },
+          {
+            "family": "american_football",
+            "competition": "ufl",
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "golf",
-            "competition": "champions-tour",
+            "competition": "eur",
             "events": 0,
             "status": "OK"
           },
           {
             "family": "ice_hockey",
-            "competition": "nhl",
-            "events": 18,
+            "competition": "mens-college-hockey",
+            "events": 9,
             "status": "OK"
           },
           {
             "family": "mma",
-            "competition": "affliction",
-            "events": 0,
-            "status": "OK"
-          },
-          {
-            "family": "motorsport",
-            "competition": "nascar-truck",
+            "competition": "absolute",
             "events": 0,
             "status": "OK"
           }
@@ -1337,7 +1338,7 @@
           {
             "family": "basketball",
             "competition": "Basketball Euroleague",
-            "events": 5,
+            "events": 8,
             "status": "OK"
           },
           {
@@ -1373,7 +1374,7 @@
           {
             "family": "basketball",
             "competition": "WNCAAB",
-            "events": 5,
+            "events": 10,
             "status": "OK"
           },
           {
@@ -1397,7 +1398,7 @@
           {
             "family": "cricket",
             "competition": "Test Matches",
-            "events": 1,
+            "events": 2,
             "status": "OK"
           },
           {
@@ -1433,7 +1434,7 @@
           {
             "family": "ice_hockey",
             "competition": "Liiga",
-            "events": 7,
+            "events": 3,
             "status": "OK"
           },
           {
@@ -1445,7 +1446,7 @@
           {
             "family": "ice_hockey",
             "competition": "NHL",
-            "events": 7,
+            "events": 18,
             "status": "OK"
           },
           {
@@ -1469,13 +1470,13 @@
           {
             "family": "ice_hockey",
             "competition": "SHL",
-            "events": 6,
+            "events": 0,
             "status": "OK"
           },
           {
             "family": "mma",
             "competition": "MMA",
-            "events": 4,
+            "events": 11,
             "status": "OK"
           },
           {
@@ -1601,7 +1602,7 @@
           {
             "family": "soccer",
             "competition": "Primeira Liga - Portugal",
-            "events": 5,
+            "events": 3,
             "status": "OK"
           },
           {
@@ -2979,7 +2980,7 @@
           "soccer",
           "motorsport"
         ],
-        "requests": 6,
+        "requests": 7,
         "queries": [
           {
             "family": "soccer",
@@ -3031,21 +3032,19 @@
     "odds_allocation": {
       "configured": true,
       "status": "OK",
-      "calls_this_run": 3,
+      "calls_this_run": 4,
       "errors": [],
       "cached_sports": [
-        "nba",
-        "nfl",
         "nhl"
       ],
-      "quotes_matched": 12,
+      "quotes_matched": 1,
       "allocation": "UNPRICED_MODELLED_EVENTS_THEN_DIVERSITY_4_CREDITS_PER_6H_SLOT",
       "price_lookahead_hours": 48,
       "maximum_daily_credits": 16,
-      "expired_cached_quotes_removed": 0,
-      "calls_today": 8,
-      "credits_today": 12,
-      "credits_remaining": 98,
+      "expired_cached_quotes_removed": 18,
+      "calls_today": 12,
+      "credits_today": 16,
+      "credits_remaining": 94,
       "max_credits_per_day": 16,
       "priced_families_today": [
         "soccer",
@@ -3053,10 +3052,10 @@
         "ice_hockey",
         "basketball"
       ],
-      "eligible_competitions": 23,
-      "goal_market_quotes": 23,
-      "distinct_modelled_events_with_prices": 11,
-      "declared_model_scope_priced_events": 11,
+      "eligible_competitions": 22,
+      "goal_market_quotes": 6,
+      "distinct_modelled_events_with_prices": 1,
+      "declared_model_scope_priced_events": 1,
       "model_readiness_status": "FRESH",
       "verified_ready_events": 34,
       "discovery_only_credits_today": 0,
@@ -3834,21 +3833,19 @@
   "odds_sources": {
     "configured": true,
     "status": "OK",
-    "calls_this_run": 3,
+    "calls_this_run": 4,
     "errors": [],
     "cached_sports": [
-      "nba",
-      "nfl",
       "nhl"
     ],
-    "quotes_matched": 12,
+    "quotes_matched": 1,
     "allocation": "UNPRICED_MODELLED_EVENTS_THEN_DIVERSITY_4_CREDITS_PER_6H_SLOT",
     "price_lookahead_hours": 48,
     "maximum_daily_credits": 16,
-    "expired_cached_quotes_removed": 0,
-    "calls_today": 8,
-    "credits_today": 12,
-    "credits_remaining": 98,
+    "expired_cached_quotes_removed": 18,
+    "calls_today": 12,
+    "credits_today": 16,
+    "credits_remaining": 94,
     "max_credits_per_day": 16,
     "priced_families_today": [
       "soccer",
@@ -3856,10 +3853,10 @@
       "ice_hockey",
       "basketball"
     ],
-    "eligible_competitions": 23,
-    "goal_market_quotes": 23,
-    "distinct_modelled_events_with_prices": 11,
-    "declared_model_scope_priced_events": 11,
+    "eligible_competitions": 22,
+    "goal_market_quotes": 6,
+    "distinct_modelled_events_with_prices": 1,
+    "declared_model_scope_priced_events": 1,
     "model_readiness_status": "FRESH",
     "verified_ready_events": 34,
     "discovery_only_credits_today": 0,
@@ -4634,55 +4631,6 @@
   },
   "candidates": [
     {
-      "id": "primeira_liga:401885354",
-      "sport": "primeira_liga",
-      "home": "Maritimo",
-      "away": "Braga",
-      "start_utc": "2026-12-28T18:00:00+00:00",
-      "family": "soccer",
-      "competition": "primeira_liga",
-      "event_type": "MATCHUP",
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401885354",
-          "route": "soccer/por.1"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
-      "id": "primeira_liga:401885355",
-      "sport": "primeira_liga",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "start_utc": "2026-12-28T18:45:00+00:00",
-      "family": "soccer",
-      "competition": "primeira_liga",
-      "event_type": "MATCHUP",
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401885355",
-          "route": "soccer/por.1"
-        },
-        {
-          "provider": "The Odds API",
-          "source_event_id": "c8d41176481689263151f32863984f04",
-          "sport_key": "soccer_portugal_primeira_liga"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": null,
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
       "id": "primeira_liga:401885352",
       "sport": "primeira_liga",
       "home": "FC Porto",
@@ -5174,273 +5122,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.35,
-          3.75
-        ],
-        "no_vig": [
-          0.7214618,
-          0.2785382
-        ],
-        "bookmakers": [
-          "betfair_ex_eu",
-          "betfair_ex_eu"
-        ],
-        "best_book_updates": [
-          "2026-12-28T12:29:52+00:00",
-          "2026-12-28T12:29:52+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 20,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "coolbet",
-            "decimal": [
-              1.33,
-              3.5
-            ],
-            "no_vig": [
-              0.7246376811594202,
-              0.27536231884057966
-            ],
-            "updated_utc": "2026-12-28T12:29:55+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.31,
-              3.45
-            ],
-            "no_vig": [
-              0.7247899159663865,
-              0.27521008403361347
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "betclic_fr",
-            "decimal": [
-              1.3,
-              3.15
-            ],
-            "no_vig": [
-              0.7078651685393258,
-              0.29213483146067415
-            ],
-            "updated_utc": "2026-12-28T12:29:51+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.33,
-              3.45
-            ],
-            "no_vig": [
-              0.7217573221757322,
-              0.2782426778242678
-            ],
-            "updated_utc": "2026-12-28T12:29:24+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.32,
-              3.5
-            ],
-            "no_vig": [
-              0.7261410788381742,
-              0.2738589211618257
-            ],
-            "updated_utc": "2026-12-28T12:29:58+00:00"
-          },
-          {
-            "bookmaker": "unibet_se",
-            "decimal": [
-              1.34,
-              3.5
-            ],
-            "no_vig": [
-              0.7231404958677686,
-              0.2768595041322314
-            ],
-            "updated_utc": "2026-12-28T12:29:29+00:00"
-          },
-          {
-            "bookmaker": "unibet_nl",
-            "decimal": [
-              1.34,
-              3.5
-            ],
-            "no_vig": [
-              0.7231404958677686,
-              0.2768595041322314
-            ],
-            "updated_utc": "2026-12-28T12:29:28+00:00"
-          },
-          {
-            "bookmaker": "leovegas_se",
-            "decimal": [
-              1.33,
-              3.45
-            ],
-            "no_vig": [
-              0.7217573221757322,
-              0.2782426778242678
-            ],
-            "updated_utc": "2026-12-28T12:29:46+00:00"
-          },
-          {
-            "bookmaker": "pmu_fr",
-            "decimal": [
-              1.25,
-              3.2
-            ],
-            "no_vig": [
-              0.7191011235955056,
-              0.28089887640449435
-            ],
-            "updated_utc": "2026-12-28T12:30:06+00:00"
-          },
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.33,
-              3.3
-            ],
-            "no_vig": [
-              0.712742980561555,
-              0.28725701943844495
-            ],
-            "updated_utc": "2026-12-28T12:30:06+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.31,
-              3.45
-            ],
-            "no_vig": [
-              0.7247899159663865,
-              0.27521008403361347
-            ],
-            "updated_utc": "2026-12-28T12:30:00+00:00"
-          },
-          {
-            "bookmaker": "marathonbet",
-            "decimal": [
-              1.32,
-              3.4
-            ],
-            "no_vig": [
-              0.7203389830508474,
-              0.2796610169491525
-            ],
-            "updated_utc": "2026-12-28T12:29:04+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.33,
-              3.3
-            ],
-            "no_vig": [
-              0.712742980561555,
-              0.28725701943844495
-            ],
-            "updated_utc": "2026-12-28T12:29:05+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.3,
-              3.51
-            ],
-            "no_vig": [
-              0.7297297297297297,
-              0.2702702702702703
-            ],
-            "updated_utc": "2026-12-28T12:29:14+00:00"
-          },
-          {
-            "bookmaker": "tipico_de",
-            "decimal": [
-              1.32,
-              3.3
-            ],
-            "no_vig": [
-              0.7142857142857143,
-              0.28571428571428575
-            ],
-            "updated_utc": "2026-12-28T12:29:28+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.34,
-              3.45
-            ],
-            "no_vig": [
-              0.7202505219206681,
-              0.279749478079332
-            ],
-            "updated_utc": "2026-12-28T12:27:53+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.31,
-              3.55
-            ],
-            "no_vig": [
-              0.7304526748971193,
-              0.26954732510288065
-            ],
-            "updated_utc": "2026-12-28T12:29:28+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.34,
-              3.48
-            ],
-            "no_vig": [
-              0.7219917012448133,
-              0.27800829875518673
-            ],
-            "updated_utc": "2026-12-28T12:29:52+00:00"
-          },
-          {
-            "bookmaker": "codere_it",
-            "decimal": [
-              1.32,
-              3.3
-            ],
-            "no_vig": [
-              0.7142857142857143,
-              0.28571428571428575
-            ],
-            "updated_utc": "2026-12-28T12:29:52+00:00"
-          },
-          {
-            "bookmaker": "betfair_ex_eu",
-            "decimal": [
-              1.35,
-              3.75
-            ],
-            "no_vig": [
-              0.7352941176470589,
-              0.2647058823529412
-            ],
-            "updated_utc": "2026-12-28T12:29:52+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -5467,333 +5149,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.59,
-          2.7
-        ],
-        "no_vig": [
-          0.6235854,
-          0.3764146
-        ],
-        "bookmakers": [
-          "everygame",
-          "matchbook"
-        ],
-        "best_book_updates": [
-          "2026-12-28T12:27:47+00:00",
-          "2026-12-28T12:29:53+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 25,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.54,
-              2.61
-            ],
-            "no_vig": [
-              0.6289156626506023,
-              0.37108433734939755
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "codere_it",
-            "decimal": [
-              1.51,
-              2.45
-            ],
-            "no_vig": [
-              0.6186868686868687,
-              0.38131313131313127
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.5,
-              2.6
-            ],
-            "no_vig": [
-              0.6341463414634148,
-              0.3658536585365854
-            ],
-            "updated_utc": "2026-12-28T12:29:09+00:00"
-          },
-          {
-            "bookmaker": "unibet_fr",
-            "decimal": [
-              1.5,
-              2.4
-            ],
-            "no_vig": [
-              0.6153846153846154,
-              0.38461538461538464
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "winamax_de",
-            "decimal": [
-              1.54,
-              2.5
-            ],
-            "no_vig": [
-              0.6188118811881189,
-              0.38118811881188125
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.5,
-              2.6
-            ],
-            "no_vig": [
-              0.6341463414634148,
-              0.3658536585365854
-            ],
-            "updated_utc": "2026-12-28T12:29:54+00:00"
-          },
-          {
-            "bookmaker": "winamax_fr",
-            "decimal": [
-              1.52,
-              2.45
-            ],
-            "no_vig": [
-              0.6171284634760705,
-              0.3828715365239294
-            ],
-            "updated_utc": "2026-12-28T12:30:10+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.55,
-              2.47
-            ],
-            "no_vig": [
-              0.6144278606965174,
-              0.3855721393034826
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "coolbet",
-            "decimal": [
-              1.53,
-              2.58
-            ],
-            "no_vig": [
-              0.6277372262773723,
-              0.3722627737226277
-            ],
-            "updated_utc": "2026-12-28T12:29:40+00:00"
-          },
-          {
-            "bookmaker": "betclic_fr",
-            "decimal": [
-              1.51,
-              2.52
-            ],
-            "no_vig": [
-              0.6253101736972705,
-              0.3746898263027295
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "onexbet",
-            "decimal": [
-              1.55,
-              2.56
-            ],
-            "no_vig": [
-              0.6228710462287105,
-              0.3771289537712896
-            ],
-            "updated_utc": "2026-12-28T12:30:03+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.58,
-              2.7
-            ],
-            "no_vig": [
-              0.6308411214953271,
-              0.3691588785046729
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.53,
-              2.45
-            ],
-            "no_vig": [
-              0.6155778894472362,
-              0.3844221105527638
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "unibet_se",
-            "decimal": [
-              1.56,
-              2.55
-            ],
-            "no_vig": [
-              0.6204379562043796,
-              0.37956204379562053
-            ],
-            "updated_utc": "2026-12-28T12:29:42+00:00"
-          },
-          {
-            "bookmaker": "pmu_fr",
-            "decimal": [
-              1.51,
-              2.43
-            ],
-            "no_vig": [
-              0.6167512690355331,
-              0.383248730964467
-            ],
-            "updated_utc": "2026-12-28T12:29:36+00:00"
-          },
-          {
-            "bookmaker": "leovegas_se",
-            "decimal": [
-              1.51,
-              2.5
-            ],
-            "no_vig": [
-              0.6234413965087281,
-              0.3765586034912718
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "unibet_nl",
-            "decimal": [
-              1.56,
-              2.55
-            ],
-            "no_vig": [
-              0.6204379562043796,
-              0.37956204379562053
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.54,
-              2.55
-            ],
-            "no_vig": [
-              0.6234718826405868,
-              0.3765281173594133
-            ],
-            "updated_utc": "2026-12-28T12:29:29+00:00"
-          },
-          {
-            "bookmaker": "marathonbet",
-            "decimal": [
-              1.52,
-              2.52
-            ],
-            "no_vig": [
-              0.6237623762376239,
-              0.37623762376237624
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.53,
-              2.45
-            ],
-            "no_vig": [
-              0.6155778894472362,
-              0.3844221105527638
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "betfair_ex_eu",
-            "decimal": [
-              1.57,
-              2.68
-            ],
-            "no_vig": [
-              0.6305882352941177,
-              0.3694117647058824
-            ],
-            "updated_utc": "2026-12-28T12:30:08+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.53,
-              2.64
-            ],
-            "no_vig": [
-              0.6330935251798562,
-              0.3669064748201439
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "tipico_de",
-            "decimal": [
-              1.47,
-              2.6
-            ],
-            "no_vig": [
-              0.6388206388206389,
-              0.3611793611793612
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.59,
-              2.5
-            ],
-            "no_vig": [
-              0.6112469437652811,
-              0.38875305623471884
-            ],
-            "updated_utc": "2026-12-28T12:27:47+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.54,
-              2.6
-            ],
-            "no_vig": [
-              0.6280193236714976,
-              0.3719806763285024
-            ],
-            "updated_utc": "2026-12-28T12:29:22+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -5820,333 +5176,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.28,
-          4.6
-        ],
-        "no_vig": [
-          0.7742636,
-          0.2257364
-        ],
-        "bookmakers": [
-          "matchbook",
-          "unibet_nl"
-        ],
-        "best_book_updates": [
-          "2026-12-28T12:29:53+00:00",
-          "2026-12-28T12:29:10+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 25,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:54+00:00"
-          },
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:09+00:00"
-          },
-          {
-            "bookmaker": "codere_it",
-            "decimal": [
-              1.22,
-              4.0
-            ],
-            "no_vig": [
-              0.7662835249042146,
-              0.23371647509578544
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "unibet_fr",
-            "decimal": [
-              1.21,
-              3.9
-            ],
-            "no_vig": [
-              0.7632093933463796,
-              0.23679060665362037
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "coolbet",
-            "decimal": [
-              1.24,
-              4.3
-            ],
-            "no_vig": [
-              0.7761732851985559,
-              0.223826714801444
-            ],
-            "updated_utc": "2026-12-28T12:29:40+00:00"
-          },
-          {
-            "bookmaker": "betclic_fr",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "onexbet",
-            "decimal": [
-              1.24,
-              4.33
-            ],
-            "no_vig": [
-              0.77737881508079,
-              0.22262118491921004
-            ],
-            "updated_utc": "2026-12-28T12:30:03+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.28,
-              4.5
-            ],
-            "no_vig": [
-              0.7785467128027681,
-              0.2214532871972318
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "winamax_de",
-            "decimal": [
-              1.24,
-              4.2
-            ],
-            "no_vig": [
-              0.7720588235294118,
-              0.22794117647058823
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "winamax_fr",
-            "decimal": [
-              1.22,
-              4.0
-            ],
-            "no_vig": [
-              0.7662835249042146,
-              0.23371647509578544
-            ],
-            "updated_utc": "2026-12-28T12:30:10+00:00"
-          },
-          {
-            "bookmaker": "marathonbet",
-            "decimal": [
-              1.22,
-              4.25
-            ],
-            "no_vig": [
-              0.7769652650822669,
-              0.22303473491773307
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.24,
-              3.7
-            ],
-            "no_vig": [
-              0.7489878542510121,
-              0.2510121457489878
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.24,
-              3.7
-            ],
-            "no_vig": [
-              0.7489878542510121,
-              0.2510121457489878
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.24,
-              4.15
-            ],
-            "no_vig": [
-              0.7699443413729128,
-              0.23005565862708716
-            ],
-            "updated_utc": "2026-12-28T12:29:29+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.25,
-              4.2
-            ],
-            "no_vig": [
-              0.7706422018348623,
-              0.22935779816513757
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "leovegas_se",
-            "decimal": [
-              1.2,
-              4.5
-            ],
-            "no_vig": [
-              0.7894736842105263,
-              0.21052631578947367
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "unibet_nl",
-            "decimal": [
-              1.23,
-              4.6
-            ],
-            "no_vig": [
-              0.7890222984562607,
-              0.2109777015437393
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "unibet_se",
-            "decimal": [
-              1.23,
-              4.6
-            ],
-            "no_vig": [
-              0.7890222984562607,
-              0.2109777015437393
-            ],
-            "updated_utc": "2026-12-28T12:29:42+00:00"
-          },
-          {
-            "bookmaker": "pmu_fr",
-            "decimal": [
-              1.15,
-              4.3
-            ],
-            "no_vig": [
-              0.7889908256880734,
-              0.2110091743119266
-            ],
-            "updated_utc": "2026-12-28T12:29:36+00:00"
-          },
-          {
-            "bookmaker": "tipico_de",
-            "decimal": [
-              1.2,
-              4.4
-            ],
-            "no_vig": [
-              0.7857142857142858,
-              0.2142857142857143
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.25,
-              4.15
-            ],
-            "no_vig": [
-              0.7685185185185186,
-              0.23148148148148148
-            ],
-            "updated_utc": "2026-12-28T12:27:47+00:00"
-          },
-          {
-            "bookmaker": "betfair_ex_eu",
-            "decimal": [
-              1.28,
-              4.4
-            ],
-            "no_vig": [
-              0.7746478873239436,
-              0.22535211267605632
-            ],
-            "updated_utc": "2026-12-28T12:30:08+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.23,
-              4.2
-            ],
-            "no_vig": [
-              0.7734806629834253,
-              0.22651933701657456
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.24,
-              4.38
-            ],
-            "no_vig": [
-              0.7793594306049823,
-              0.2206405693950178
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.24,
-              4.35
-            ],
-            "no_vig": [
-              0.778175313059034,
-              0.22182468694096602
-            ],
-            "updated_utc": "2026-12-28T12:29:22+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -6173,333 +5203,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.3,
-          4.35
-        ],
-        "no_vig": [
-          0.7652387,
-          0.2347613
-        ],
-        "bookmakers": [
-          "matchbook",
-          "unibet_se"
-        ],
-        "best_book_updates": [
-          "2026-12-28T12:29:53+00:00",
-          "2026-12-28T12:29:42+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 25,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:09+00:00"
-          },
-          {
-            "bookmaker": "codere_it",
-            "decimal": [
-              1.23,
-              3.85
-            ],
-            "no_vig": [
-              0.7578740157480315,
-              0.24212598425196846
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "unibet_fr",
-            "decimal": [
-              1.23,
-              3.8
-            ],
-            "no_vig": [
-              0.7554671968190856,
-              0.24453280318091453
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "winamax_de",
-            "decimal": [
-              1.25,
-              4.1
-            ],
-            "no_vig": [
-              0.7663551401869159,
-              0.23364485981308414
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "winamax_fr",
-            "decimal": [
-              1.24,
-              3.9
-            ],
-            "no_vig": [
-              0.7587548638132295,
-              0.24124513618677043
-            ],
-            "updated_utc": "2026-12-28T12:30:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:54+00:00"
-          },
-          {
-            "bookmaker": "betclic_fr",
-            "decimal": [
-              1.23,
-              4.05
-            ],
-            "no_vig": [
-              0.7670454545454546,
-              0.23295454545454547
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "coolbet",
-            "decimal": [
-              1.25,
-              4.2
-            ],
-            "no_vig": [
-              0.7706422018348623,
-              0.22935779816513757
-            ],
-            "updated_utc": "2026-12-28T12:29:40+00:00"
-          },
-          {
-            "bookmaker": "onexbet",
-            "decimal": [
-              1.26,
-              4.12
-            ],
-            "no_vig": [
-              0.7657992565055762,
-              0.2342007434944238
-            ],
-            "updated_utc": "2026-12-28T12:30:03+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.25,
-              4.0
-            ],
-            "no_vig": [
-              0.7619047619047619,
-              0.23809523809523808
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.3,
-              4.2
-            ],
-            "no_vig": [
-              0.7636363636363636,
-              0.23636363636363636
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.25,
-              4.16
-            ],
-            "no_vig": [
-              0.7689463955637708,
-              0.23105360443622916
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.24,
-              3.7
-            ],
-            "no_vig": [
-              0.7489878542510121,
-              0.2510121457489878
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.24,
-              3.7
-            ],
-            "no_vig": [
-              0.7489878542510121,
-              0.2510121457489878
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "marathonbet",
-            "decimal": [
-              1.24,
-              4.05
-            ],
-            "no_vig": [
-              0.7655954631379962,
-              0.23440453686200377
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.24,
-              4.15
-            ],
-            "no_vig": [
-              0.7699443413729128,
-              0.23005565862708716
-            ],
-            "updated_utc": "2026-12-28T12:29:29+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.25,
-              4.15
-            ],
-            "no_vig": [
-              0.7685185185185186,
-              0.23148148148148148
-            ],
-            "updated_utc": "2026-12-28T12:27:47+00:00"
-          },
-          {
-            "bookmaker": "pmu_fr",
-            "decimal": [
-              1.18,
-              4.0
-            ],
-            "no_vig": [
-              0.7722007722007723,
-              0.22779922779922782
-            ],
-            "updated_utc": "2026-12-28T12:29:36+00:00"
-          },
-          {
-            "bookmaker": "leovegas_se",
-            "decimal": [
-              1.22,
-              4.2
-            ],
-            "no_vig": [
-              0.7749077490774907,
-              0.2250922509225092
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "unibet_se",
-            "decimal": [
-              1.25,
-              4.35
-            ],
-            "no_vig": [
-              0.7767857142857143,
-              0.22321428571428575
-            ],
-            "updated_utc": "2026-12-28T12:29:42+00:00"
-          },
-          {
-            "bookmaker": "unibet_nl",
-            "decimal": [
-              1.25,
-              4.35
-            ],
-            "no_vig": [
-              0.7767857142857143,
-              0.22321428571428575
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "tipico_de",
-            "decimal": [
-              1.25,
-              3.8
-            ],
-            "no_vig": [
-              0.7524752475247526,
-              0.24752475247524752
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "betfair_ex_eu",
-            "decimal": [
-              1.3,
-              4.2
-            ],
-            "no_vig": [
-              0.7636363636363636,
-              0.23636363636363636
-            ],
-            "updated_utc": "2026-12-28T12:30:08+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.25,
-              4.2
-            ],
-            "no_vig": [
-              0.7706422018348623,
-              0.22935779816513757
-            ],
-            "updated_utc": "2026-12-28T12:29:22+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.28,
-              3.95
-            ],
-            "no_vig": [
-              0.7552581261950286,
-              0.24474187380497128
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -6526,333 +5230,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.51,
-          2.91
-        ],
-        "no_vig": [
-          0.6486316,
-          0.3513684
-        ],
-        "bookmakers": [
-          "matchbook",
-          "pinnacle"
-        ],
-        "best_book_updates": [
-          "2026-12-28T12:29:53+00:00",
-          "2026-12-28T12:29:53+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 25,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "unibet_fr",
-            "decimal": [
-              1.48,
-              2.6
-            ],
-            "no_vig": [
-              0.6372549019607844,
-              0.3627450980392157
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.44,
-              2.75
-            ],
-            "no_vig": [
-              0.6563245823389022,
-              0.3436754176610979
-            ],
-            "updated_utc": "2026-12-28T12:29:09+00:00"
-          },
-          {
-            "bookmaker": "codere_it",
-            "decimal": [
-              1.47,
-              2.6
-            ],
-            "no_vig": [
-              0.6388206388206389,
-              0.3611793611793612
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.44,
-              2.75
-            ],
-            "no_vig": [
-              0.6563245823389022,
-              0.3436754176610979
-            ],
-            "updated_utc": "2026-12-28T12:29:54+00:00"
-          },
-          {
-            "bookmaker": "betclic_fr",
-            "decimal": [
-              1.46,
-              2.65
-            ],
-            "no_vig": [
-              0.6447688564476886,
-              0.35523114355231145
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "winamax_de",
-            "decimal": [
-              1.49,
-              2.65
-            ],
-            "no_vig": [
-              0.6400966183574879,
-              0.35990338164251207
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "winamax_fr",
-            "decimal": [
-              1.47,
-              2.6
-            ],
-            "no_vig": [
-              0.6388206388206389,
-              0.3611793611793612
-            ],
-            "updated_utc": "2026-12-28T12:30:10+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.49,
-              2.64
-            ],
-            "no_vig": [
-              0.639225181598063,
-              0.36077481840193704
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.46,
-              2.65
-            ],
-            "no_vig": [
-              0.6447688564476886,
-              0.35523114355231145
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.48,
-              2.8
-            ],
-            "no_vig": [
-              0.6542056074766355,
-              0.34579439252336447
-            ],
-            "updated_utc": "2026-12-28T12:29:31+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.46,
-              2.65
-            ],
-            "no_vig": [
-              0.6447688564476886,
-              0.35523114355231145
-            ],
-            "updated_utc": "2026-12-28T12:29:38+00:00"
-          },
-          {
-            "bookmaker": "coolbet",
-            "decimal": [
-              1.48,
-              2.75
-            ],
-            "no_vig": [
-              0.6501182033096927,
-              0.3498817966903074
-            ],
-            "updated_utc": "2026-12-28T12:29:40+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.45,
-              2.8
-            ],
-            "no_vig": [
-              0.6588235294117647,
-              0.34117647058823525
-            ],
-            "updated_utc": "2026-12-28T12:29:29+00:00"
-          },
-          {
-            "bookmaker": "marathonbet",
-            "decimal": [
-              1.48,
-              2.63
-            ],
-            "no_vig": [
-              0.6399026763990268,
-              0.3600973236009733
-            ],
-            "updated_utc": "2026-12-28T12:29:11+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.5,
-              2.7
-            ],
-            "no_vig": [
-              0.6428571428571429,
-              0.35714285714285715
-            ],
-            "updated_utc": "2026-12-28T12:27:47+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.51,
-              2.9
-            ],
-            "no_vig": [
-              0.6575963718820862,
-              0.3424036281179138
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "pmu_fr",
-            "decimal": [
-              1.45,
-              2.63
-            ],
-            "no_vig": [
-              0.6446078431372548,
-              0.35539215686274506
-            ],
-            "updated_utc": "2026-12-28T12:29:36+00:00"
-          },
-          {
-            "bookmaker": "unibet_se",
-            "decimal": [
-              1.5,
-              2.75
-            ],
-            "no_vig": [
-              0.6470588235294118,
-              0.35294117647058826
-            ],
-            "updated_utc": "2026-12-28T12:29:42+00:00"
-          },
-          {
-            "bookmaker": "leovegas_se",
-            "decimal": [
-              1.47,
-              2.65
-            ],
-            "no_vig": [
-              0.6432038834951456,
-              0.3567961165048544
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "unibet_nl",
-            "decimal": [
-              1.5,
-              2.75
-            ],
-            "no_vig": [
-              0.6470588235294118,
-              0.35294117647058826
-            ],
-            "updated_utc": "2026-12-28T12:29:10+00:00"
-          },
-          {
-            "bookmaker": "onexbet",
-            "decimal": [
-              1.51,
-              2.68
-            ],
-            "no_vig": [
-              0.6396181384248211,
-              0.360381861575179
-            ],
-            "updated_utc": "2026-12-28T12:30:04+00:00"
-          },
-          {
-            "bookmaker": "tipico_de",
-            "decimal": [
-              1.4,
-              2.9
-            ],
-            "no_vig": [
-              0.6744186046511629,
-              0.32558139534883723
-            ],
-            "updated_utc": "2026-12-28T12:29:59+00:00"
-          },
-          {
-            "bookmaker": "betfair_ex_eu",
-            "decimal": [
-              1.51,
-              2.9
-            ],
-            "no_vig": [
-              0.6575963718820862,
-              0.3424036281179138
-            ],
-            "updated_utc": "2026-12-28T12:30:08+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.45,
-              2.91
-            ],
-            "no_vig": [
-              0.6674311926605504,
-              0.3325688073394495
-            ],
-            "updated_utc": "2026-12-28T12:29:53+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.48,
-              2.75
-            ],
-            "no_vig": [
-              0.6501182033096927,
-              0.3498817966903074
-            ],
-            "updated_utc": "2026-12-28T12:29:22+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -7055,191 +5433,6 @@
       "reason": "No calibrated model for sport"
     },
     {
-      "id": "nhl:401893012",
-      "sport": "nhl",
-      "home": "Minnesota Wild",
-      "away": "Vegas Golden Knights",
-      "start_utc": "2026-12-28T19:00:00+00:00",
-      "family": "ice_hockey",
-      "competition": "nhl",
-      "event_type": "MATCHUP",
-      "sources": [
-        {
-          "provider": "ESPN",
-          "source_event_id": "401893012",
-          "route": "hockey/nhl"
-        },
-        {
-          "provider": "The Odds API",
-          "source_event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
-          "sport_key": "icehockey_nhl"
-        }
-      ],
-      "model_version": null,
-      "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.73,
-          2.32
-        ],
-        "no_vig": [
-          0.5705985,
-          0.4294015
-        ],
-        "bookmakers": [
-          "matchbook",
-          "pinnacle"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:09:35+00:00",
-          "2026-12-28T08:09:40+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 11,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.67,
-              2.2
-            ],
-            "no_vig": [
-              0.5684754521963824,
-              0.43152454780361754
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.67,
-              2.2
-            ],
-            "no_vig": [
-              0.5684754521963824,
-              0.43152454780361754
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.69,
-              2.18
-            ],
-            "no_vig": [
-              0.5633074935400517,
-              0.4366925064599483
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.67,
-              2.21
-            ],
-            "no_vig": [
-              0.5695876288659795,
-              0.43041237113402064
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.67,
-              2.21
-            ],
-            "no_vig": [
-              0.5695876288659795,
-              0.43041237113402064
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.69,
-              2.27
-            ],
-            "no_vig": [
-              0.5732323232323232,
-              0.42676767676767674
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.69,
-              2.25
-            ],
-            "no_vig": [
-              0.5710659898477157,
-              0.4289340101522842
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.68,
-              2.32
-            ],
-            "no_vig": [
-              0.58,
-              0.42000000000000004
-            ],
-            "updated_utc": "2026-12-28T08:09:40+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.73,
-              2.3
-            ],
-            "no_vig": [
-              0.5707196029776674,
-              0.4292803970223325
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.69,
-              2.25
-            ],
-            "no_vig": [
-              0.5710659898477157,
-              0.4289340101522842
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.69,
-              2.25
-            ],
-            "no_vig": [
-              0.5710659898477157,
-              0.4289340101522842
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
-      "classification": "FIXTURE_ONLY",
-      "reason": "No calibrated model for sport"
-    },
-    {
       "id": "nhl:401893013",
       "sport": "nhl",
       "home": "Buffalo Sabres",
@@ -7262,165 +5455,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.77,
-          2.22
-        ],
-        "no_vig": [
-          0.5548831,
-          0.4451169
-        ],
-        "bookmakers": [
-          "matchbook",
-          "betonlineag"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:09:35+00:00",
-          "2026-12-28T08:08:50+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 11,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.73,
-              2.1
-            ],
-            "no_vig": [
-              0.5483028720626633,
-              0.4516971279373368
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.73,
-              2.1
-            ],
-            "no_vig": [
-              0.5483028720626633,
-              0.4516971279373368
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.73,
-              2.12
-            ],
-            "no_vig": [
-              0.5506493506493506,
-              0.4493506493506493
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.72,
-              2.12
-            ],
-            "no_vig": [
-              0.5520833333333334,
-              0.44791666666666663
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.72,
-              2.12
-            ],
-            "no_vig": [
-              0.5520833333333334,
-              0.44791666666666663
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.72,
-              2.22
-            ],
-            "no_vig": [
-              0.5634517766497462,
-              0.4365482233502538
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.71,
-              2.2
-            ],
-            "no_vig": [
-              0.5626598465473145,
-              0.4373401534526854
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.76,
-              2.19
-            ],
-            "no_vig": [
-              0.5544303797468354,
-              0.44556962025316454
-            ],
-            "updated_utc": "2026-12-28T08:09:40+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.77,
-              2.22
-            ],
-            "no_vig": [
-              0.5563909774436091,
-              0.44360902255639095
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.74,
-              2.15
-            ],
-            "no_vig": [
-              0.5526992287917738,
-              0.44730077120822626
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.71,
-              2.2
-            ],
-            "no_vig": [
-              0.5626598465473145,
-              0.4373401534526854
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -7447,165 +5482,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.62,
-          2.51
-        ],
-        "no_vig": [
-          0.6052083,
-          0.3947917
-        ],
-        "bookmakers": [
-          "matchbook",
-          "pinnacle"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:09:35+00:00",
-          "2026-12-28T08:09:40+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 11,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.57,
-              2.38
-            ],
-            "no_vig": [
-              0.6025316455696202,
-              0.39746835443037976
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.57,
-              2.38
-            ],
-            "no_vig": [
-              0.6025316455696202,
-              0.39746835443037976
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.59,
-              2.37
-            ],
-            "no_vig": [
-              0.5984848484848484,
-              0.40151515151515144
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.57,
-              2.42
-            ],
-            "no_vig": [
-              0.606516290726817,
-              0.39348370927318294
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.57,
-              2.42
-            ],
-            "no_vig": [
-              0.606516290726817,
-              0.39348370927318294
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.61,
-              2.45
-            ],
-            "no_vig": [
-              0.6034482758620691,
-              0.39655172413793105
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.59,
-              2.45
-            ],
-            "no_vig": [
-              0.6064356435643565,
-              0.3935643564356436
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.6,
-              2.51
-            ],
-            "no_vig": [
-              0.6107055961070559,
-              0.38929440389294406
-            ],
-            "updated_utc": "2026-12-28T08:09:40+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.62,
-              2.5
-            ],
-            "no_vig": [
-              0.6067961165048543,
-              0.3932038834951457
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.58,
-              2.47
-            ],
-            "no_vig": [
-              0.6098765432098766,
-              0.3901234567901235
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.61,
-              2.45
-            ],
-            "no_vig": [
-              0.6034482758620691,
-              0.39655172413793105
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -7632,153 +5509,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.67,
-          2.4
-        ],
-        "no_vig": [
-          0.5778382,
-          0.4221618
-        ],
-        "bookmakers": [
-          "sport888",
-          "matchbook"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:09:10+00:00",
-          "2026-12-28T08:09:35+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 10,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.67,
-              2.2
-            ],
-            "no_vig": [
-              0.5684754521963824,
-              0.43152454780361754
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.67,
-              2.2
-            ],
-            "no_vig": [
-              0.5684754521963824,
-              0.43152454780361754
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.66,
-              2.24
-            ],
-            "no_vig": [
-              0.5743589743589743,
-              0.42564102564102557
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.66,
-              2.22
-            ],
-            "no_vig": [
-              0.5721649484536083,
-              0.42783505154639173
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.66,
-              2.22
-            ],
-            "no_vig": [
-              0.5721649484536083,
-              0.42783505154639173
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.67,
-              2.3
-            ],
-            "no_vig": [
-              0.5793450881612091,
-              0.420654911838791
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.66,
-              2.33
-            ],
-            "no_vig": [
-              0.5839598997493733,
-              0.4160401002506265
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.65,
-              2.4
-            ],
-            "no_vig": [
-              0.5925925925925927,
-              0.40740740740740744
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.65,
-              2.35
-            ],
-            "no_vig": [
-              0.5875,
-              0.4125
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.67,
-              2.3
-            ],
-            "no_vig": [
-              0.5793450881612091,
-              0.420654911838791
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -7805,165 +5536,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          1.5,
-          2.9
-        ],
-        "no_vig": [
-          0.6536003,
-          0.3463997
-        ],
-        "bookmakers": [
-          "betonlineag",
-          "matchbook"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:08:50+00:00",
-          "2026-12-28T08:09:35+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 11,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              1.44,
-              2.75
-            ],
-            "no_vig": [
-              0.6563245823389022,
-              0.3436754176610979
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              1.44,
-              2.75
-            ],
-            "no_vig": [
-              0.6563245823389022,
-              0.3436754176610979
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              1.47,
-              2.72
-            ],
-            "no_vig": [
-              0.649164677804296,
-              0.35083532219570407
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              1.46,
-              2.72
-            ],
-            "no_vig": [
-              0.6507177033492824,
-              0.3492822966507177
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              1.46,
-              2.72
-            ],
-            "no_vig": [
-              0.6507177033492824,
-              0.3492822966507177
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              1.5,
-              2.75
-            ],
-            "no_vig": [
-              0.6470588235294118,
-              0.35294117647058826
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              1.45,
-              2.8
-            ],
-            "no_vig": [
-              0.6588235294117647,
-              0.34117647058823525
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              1.48,
-              2.85
-            ],
-            "no_vig": [
-              0.6581986143187067,
-              0.3418013856812933
-            ],
-            "updated_utc": "2026-12-28T08:09:40+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              1.49,
-              2.9
-            ],
-            "no_vig": [
-              0.6605922551252846,
-              0.33940774487471526
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              1.45,
-              2.8
-            ],
-            "no_vig": [
-              0.6588235294117647,
-              0.34117647058823525
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              1.5,
-              2.7
-            ],
-            "no_vig": [
-              0.6428571428571429,
-              0.35714285714285715
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -8012,165 +5585,7 @@
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": {
-        "market": "ML",
-        "decimal": [
-          3.06,
-          1.45
-        ],
-        "no_vig": [
-          0.3254812,
-          0.6745188
-        ],
-        "bookmakers": [
-          "pinnacle",
-          "matchbook"
-        ],
-        "best_book_updates": [
-          "2026-12-28T08:09:40+00:00",
-          "2026-12-28T08:09:35+00:00"
-        ],
-        "provider": "The Odds API v4",
-        "bookmaker_count": 11,
-        "bookmaker_count_is_unique": true,
-        "complete_book_quotes": [
-          {
-            "bookmaker": "sport888",
-            "decimal": [
-              2.9,
-              1.4
-            ],
-            "no_vig": [
-              0.32558139534883723,
-              0.6744186046511629
-            ],
-            "updated_utc": "2026-12-28T08:09:10+00:00"
-          },
-          {
-            "bookmaker": "williamhill",
-            "decimal": [
-              2.9,
-              1.4
-            ],
-            "no_vig": [
-              0.32558139534883723,
-              0.6744186046511629
-            ],
-            "updated_utc": "2026-12-28T08:09:29+00:00"
-          },
-          {
-            "bookmaker": "mybookieag",
-            "decimal": [
-              2.9,
-              1.42
-            ],
-            "no_vig": [
-              0.32870370370370366,
-              0.6712962962962963
-            ],
-            "updated_utc": "2026-12-28T08:08:43+00:00"
-          },
-          {
-            "bookmaker": "gtbets",
-            "decimal": [
-              2.95,
-              1.41
-            ],
-            "no_vig": [
-              0.323394495412844,
-              0.676605504587156
-            ],
-            "updated_utc": "2026-12-28T08:09:48+00:00"
-          },
-          {
-            "bookmaker": "betonlineag",
-            "decimal": [
-              3.0,
-              1.43
-            ],
-            "no_vig": [
-              0.3227990970654627,
-              0.6772009029345373
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "betsson",
-            "decimal": [
-              2.87,
-              1.42
-            ],
-            "no_vig": [
-              0.331002331002331,
-              0.6689976689976691
-            ],
-            "updated_utc": "2026-12-28T08:09:31+00:00"
-          },
-          {
-            "bookmaker": "nordicbet",
-            "decimal": [
-              2.87,
-              1.42
-            ],
-            "no_vig": [
-              0.331002331002331,
-              0.6689976689976691
-            ],
-            "updated_utc": "2026-12-28T08:09:19+00:00"
-          },
-          {
-            "bookmaker": "pinnacle",
-            "decimal": [
-              3.06,
-              1.43
-            ],
-            "no_vig": [
-              0.3184855233853007,
-              0.6815144766146994
-            ],
-            "updated_utc": "2026-12-28T08:09:40+00:00"
-          },
-          {
-            "bookmaker": "betanysports",
-            "decimal": [
-              3.0,
-              1.42
-            ],
-            "no_vig": [
-              0.3212669683257918,
-              0.6787330316742082
-            ],
-            "updated_utc": "2026-12-28T08:08:50+00:00"
-          },
-          {
-            "bookmaker": "matchbook",
-            "decimal": [
-              3.05,
-              1.45
-            ],
-            "no_vig": [
-              0.32222222222222224,
-              0.6777777777777778
-            ],
-            "updated_utc": "2026-12-28T08:09:35+00:00"
-          },
-          {
-            "bookmaker": "everygame",
-            "decimal": [
-              2.9,
-              1.43
-            ],
-            "no_vig": [
-              0.3302540415704388,
-              0.6697459584295612
-            ],
-            "updated_utc": "2026-12-28T08:09:38+00:00"
-          }
-        ],
-        "start_time_tolerance_seconds": 1800,
-        "quote_timestamp_available": true,
-        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
-      },
+      "market": null,
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -8188,6 +5603,11 @@
           "provider": "ESPN",
           "source_event_id": "401893019",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "8956e9f16efb08b6d85b85283cf29ca1",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8210,6 +5630,11 @@
           "provider": "ESPN",
           "source_event_id": "401893020",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "13517b835ce722c42b965a7fad917f75",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8232,6 +5657,11 @@
           "provider": "ESPN",
           "source_event_id": "401893021",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "7403b7533f0b37572dcc9e58e54b7bff",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8254,6 +5684,11 @@
           "provider": "ESPN",
           "source_event_id": "401893022",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "1aeb9d5e195d1cea9881837f6ec2f450",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8276,6 +5711,11 @@
           "provider": "ESPN",
           "source_event_id": "401893023",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "798ea98ccb0a87fbaea66490a44c118d",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8298,11 +5738,90 @@
           "provider": "ESPN",
           "source_event_id": "401893024",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "9f1c73bed52bcba35c3f83212e78f3e5",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
       "model_probabilities": null,
-      "market": null,
+      "market": {
+        "market": "ML",
+        "decimal": [
+          2.5,
+          1.54
+        ],
+        "no_vig": [
+          0.3813686,
+          0.6186314
+        ],
+        "bookmakers": [
+          "sport888",
+          "betsson"
+        ],
+        "best_book_updates": [
+          "2026-12-28T19:04:24+00:00",
+          "2026-12-28T19:04:20+00:00"
+        ],
+        "provider": "The Odds API v4",
+        "bookmaker_count": 4,
+        "bookmaker_count_is_unique": true,
+        "complete_book_quotes": [
+          {
+            "bookmaker": "sport888",
+            "decimal": [
+              2.5,
+              1.53
+            ],
+            "no_vig": [
+              0.3796526054590571,
+              0.6203473945409429
+            ],
+            "updated_utc": "2026-12-28T19:04:24+00:00"
+          },
+          {
+            "bookmaker": "williamhill",
+            "decimal": [
+              2.5,
+              1.53
+            ],
+            "no_vig": [
+              0.3796526054590571,
+              0.6203473945409429
+            ],
+            "updated_utc": "2026-12-28T19:04:55+00:00"
+          },
+          {
+            "bookmaker": "betsson",
+            "decimal": [
+              2.48,
+              1.54
+            ],
+            "no_vig": [
+              0.38308457711442784,
+              0.6169154228855721
+            ],
+            "updated_utc": "2026-12-28T19:04:20+00:00"
+          },
+          {
+            "bookmaker": "nordicbet",
+            "decimal": [
+              2.48,
+              1.54
+            ],
+            "no_vig": [
+              0.38308457711442784,
+              0.6169154228855721
+            ],
+            "updated_utc": "2026-12-28T19:04:57+00:00"
+          }
+        ],
+        "start_time_tolerance_seconds": 1800,
+        "quote_timestamp_available": true,
+        "scope": "EU bookmaker quotes; consensus no-vig and best prices across books"
+      },
       "classification": "FIXTURE_ONLY",
       "reason": "No calibrated model for sport"
     },
@@ -8320,6 +5839,11 @@
           "provider": "ESPN",
           "source_event_id": "401893025",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "cf3589e758deb68e44f918cd909db615",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8342,6 +5866,11 @@
           "provider": "ESPN",
           "source_event_id": "401893026",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "3082078e6a56568eb27e7a87b641c9da",
+          "sport_key": "icehockey_nhl"
         }
       ],
       "model_version": null,
@@ -8364,6 +5893,89 @@
           "provider": "ESPN",
           "source_event_id": "401893027",
           "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "8c4290a778a296857e993e9afd56a4ce",
+          "sport_key": "icehockey_nhl"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "nhl:401893028",
+      "sport": "nhl",
+      "home": "Seattle Kraken",
+      "away": "Philadelphia Flyers",
+      "start_utc": "2026-12-30T02:40:00+00:00",
+      "family": "ice_hockey",
+      "competition": "nhl",
+      "event_type": "MATCHUP",
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401893028",
+          "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "53f76d19454a095c52d3b5e40e43f9e5",
+          "sport_key": "icehockey_nhl"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "nhl:401893029",
+      "sport": "nhl",
+      "home": "Anaheim Ducks",
+      "away": "Toronto Maple Leafs",
+      "start_utc": "2026-12-30T03:00:00+00:00",
+      "family": "ice_hockey",
+      "competition": "nhl",
+      "event_type": "MATCHUP",
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401893029",
+          "route": "hockey/nhl"
+        },
+        {
+          "provider": "The Odds API",
+          "source_event_id": "99963cbce951c324031e7dbb76847ad9",
+          "sport_key": "icehockey_nhl"
+        }
+      ],
+      "model_version": null,
+      "model_probabilities": null,
+      "market": null,
+      "classification": "FIXTURE_ONLY",
+      "reason": "No calibrated model for sport"
+    },
+    {
+      "id": "espn_basketball_nba-development:401914728",
+      "sport": "espn_basketball_nba-development",
+      "home": "Greensboro Swarm",
+      "away": "Windy City Bulls",
+      "start_utc": "2026-12-29T00:00:00+00:00",
+      "family": "basketball",
+      "competition": "nba-development",
+      "title": "Windy City Bulls at Greensboro Swarm",
+      "event_type": "MATCHUP",
+      "paper_execution_enabled": false,
+      "sources": [
+        {
+          "provider": "ESPN",
+          "source_event_id": "401914728",
+          "route": "basketball/nba-development"
         }
       ],
       "model_version": null,
@@ -8373,7 +5985,7 @@
       "reason": "No calibrated model for sport"
     }
   ],
-  "global_candidates_count": 229,
+  "global_candidates_count": 221,
   "candidate_preview_is_partial": true,
   "model_gate": "NO_TIMED_MARKET_BENCHMARK",
   "integrity": [
