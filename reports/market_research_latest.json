@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-31T02:45:56.376026+00:00",
+  "asof_utc": "2026-12-31T07:25:33.279434+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-31T02:45:20.908234+00:00",
+    "asof_utc": "2026-12-31T07:24:57.470210+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-31",
     "events": [
       {
@@ -102,36 +102,6 @@
             "family": "ELO_STANDARD",
             "market": "1X2",
             "sample_min": 119
-          }
-        ]
-      },
-      {
-        "id": "nba:401910225",
-        "sport": "nba",
-        "home": "Golden State Warriors",
-        "away": "Houston Rockets",
-        "start_utc": "2026-12-31T03:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 117
-          }
-        ]
-      },
-      {
-        "id": "nhl:401893034",
-        "sport": "nhl",
-        "home": "Los Angeles Kings",
-        "away": "Toronto Maple Leafs",
-        "start_utc": "2026-12-31T03:00:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nhl",
-            "market": "ML",
-            "sample_min": 115
           }
         ]
       },
@@ -680,30 +650,30 @@
       }
     ]
   },
-  "new_forecasts": 0,
-  "new_settlements": 2,
-  "forecasts_total": 2607,
-  "zero_stake_forecasts": 2310,
-  "open_observations": 36,
-  "settlements_total": 2565,
-  "candidate_markets": 48,
-  "closing_line_values_available": 20,
+  "new_forecasts": 6,
+  "new_settlements": 12,
+  "forecasts_total": 2613,
+  "zero_stake_forecasts": 2316,
+  "open_observations": 33,
+  "settlements_total": 2577,
+  "candidate_markets": 46,
+  "closing_line_values_available": 21,
   "blocks": {
     "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 5,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 26,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 30,
     "NEEDS_100_DISTINCT_EVENTS": 16,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 26,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 16,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 30,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 20,
     "CALIBRATION_ERROR_OVER_10PP": 11,
-    "EDGE_BELOW_4PP": 16,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 20,
+    "EDGE_BELOW_4PP": 17,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 21,
     "NEEDS_14_DISTINCT_MARKET_DATES": 8,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 1,
     "NEEDS_TWO_BOOKMAKERS": 6,
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 1,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 1,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 10,
-    "missing_timestamped_ML_odds": 18
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 14,
+    "missing_timestamped_ML_odds": 12
   },
   "history": {
     "requests": 3,
@@ -711,20 +681,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=300",
-        "sha256": "8772ca1e20f503b4af771e107d1408763e238ba4139ec9ad754fae6e5d880d89",
-        "captured_at_utc": "2026-12-31T02:45:20.908234+00:00",
+        "sha256": "06ba705bf12a8293e4b6d04d60758d901f720de6c4608560a00d394576a1b6c4",
+        "captured_at_utc": "2026-12-31T07:24:57.470210+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261230&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-31T02:45:20.908234+00:00",
+        "captured_at_utc": "2026-12-31T07:24:57.470210+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230&limit=300",
-        "sha256": "a6f34b977d1634879c43b7818aa2036efb62640153931541fe859d52ef5df9af",
-        "captured_at_utc": "2026-12-31T02:45:20.908234+00:00",
+        "sha256": "7593d3df0183be6d2fe5adcb115ff1c45bf2ad97439ddf0f2e610c8fec77134a",
+        "captured_at_utc": "2026-12-31T07:24:57.470210+00:00",
         "completed_games": 1
       }
     ],
@@ -4933,11 +4903,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 977.155,
-    "pnl_eur": -22.845,
+    "bankroll_eur": 978.0,
+    "pnl_eur": -22.0,
     "positions": 297,
-    "open_exposure_eur": 3.0,
-    "open": 6,
+    "open_exposure_eur": 1.5,
+    "open": 3,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
