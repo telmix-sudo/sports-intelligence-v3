@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2026-12-31T21:37:24.468416+00:00",
+  "asof_utc": "2026-12-31T22:15:42.443770+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2026-12-31T21:37:03.445741+00:00",
+    "asof_utc": "2026-12-31T22:15:15.274971+00:00",
     "training_cutoff_exclusive_utc_date": "2026-12-31",
     "events": [
       {
@@ -1090,16 +1090,31 @@
             "sample_min": 27
           }
         ]
+      },
+      {
+        "id": "nba:401910242",
+        "sport": "nba",
+        "home": "Denver Nuggets",
+        "away": "New York Knicks",
+        "start_utc": "2027-01-02T22:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 119
+          }
+        ]
       }
     ]
   },
   "new_forecasts": 0,
-  "new_settlements": 4,
+  "new_settlements": 2,
   "forecasts_total": 2626,
   "zero_stake_forecasts": 2329,
-  "open_observations": 43,
-  "settlements_total": 2581,
-  "candidate_markets": 89,
+  "open_observations": 41,
+  "settlements_total": 2583,
+  "candidate_markets": 90,
   "closing_line_values_available": 21,
   "blocks": {
     "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 30,
@@ -1117,7 +1132,7 @@
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 3,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 3,
     "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 7,
-    "missing_timestamped_ML_odds": 15,
+    "missing_timestamped_ML_odds": 16,
     "missing_timestamped_OVER_UNDER_2_5_odds": 12,
     "insufficient_football_home_away_history": 6
   },
@@ -1127,20 +1142,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230&limit=300",
-        "sha256": "75fba7105115295beebfb94733734a97426aed78b65399cf696b2f66ece5e58c",
-        "captured_at_utc": "2026-12-31T21:37:03.445741+00:00",
+        "sha256": "4da54a222a4413270fcb60376938cc89d40706a2424deb4030c567354546ede2",
+        "captured_at_utc": "2026-12-31T22:15:15.274971+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261230&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2026-12-31T21:37:03.445741+00:00",
+        "captured_at_utc": "2026-12-31T22:15:15.274971+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230&limit=300",
-        "sha256": "3fecdbca413c044c71b809774cc5f9655056555c1cc1b64a836ceedd4df569c9",
-        "captured_at_utc": "2026-12-31T21:37:03.445741+00:00",
+        "sha256": "11e71e2e812b5e4e6121cc07cf8333098b605b6ba26d8b25a72b8dfafd77514a",
+        "captured_at_utc": "2026-12-31T22:15:15.274971+00:00",
         "completed_games": 1
       }
     ],
