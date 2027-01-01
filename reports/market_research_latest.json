@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2027-01-01T02:16:31.263169+00:00",
+  "asof_utc": "2027-01-01T03:17:02.194395+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2027-01-01T02:15:35.864787+00:00",
+    "asof_utc": "2027-01-01T03:16:04.152607+00:00",
     "training_cutoff_exclusive_utc_date": "2027-01-01",
     "events": [
       {
@@ -1385,16 +1385,76 @@
             "sample_min": 116
           }
         ]
+      },
+      {
+        "id": "nba:401910250",
+        "sport": "nba",
+        "home": "Portland Trail Blazers",
+        "away": "Boston Celtics",
+        "start_utc": "2027-01-03T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nba",
+            "market": "ML",
+            "sample_min": 119
+          }
+        ]
+      },
+      {
+        "id": "nhl:401893058",
+        "sport": "nhl",
+        "home": "Utah Mammoth",
+        "away": "Vancouver Canucks",
+        "start_utc": "2027-01-03T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nhl",
+            "market": "ML",
+            "sample_min": 116
+          }
+        ]
+      },
+      {
+        "id": "nhl:401893059",
+        "sport": "nhl",
+        "home": "Vegas Golden Knights",
+        "away": "Colorado Avalanche",
+        "start_utc": "2027-01-03T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nhl",
+            "market": "ML",
+            "sample_min": 126
+          }
+        ]
+      },
+      {
+        "id": "nhl:401893060",
+        "sport": "nhl",
+        "home": "Seattle Kraken",
+        "away": "New York Islanders",
+        "start_utc": "2027-01-03T03:00:00+00:00",
+        "status": "READY",
+        "forecasts": [
+          {
+            "family": "MULTIMARKET-1.0.0-nhl",
+            "market": "ML",
+            "sample_min": 114
+          }
+        ]
       }
     ]
   },
   "new_forecasts": 0,
-  "new_settlements": 3,
+  "new_settlements": 0,
   "forecasts_total": 2661,
   "zero_stake_forecasts": 2359,
   "open_observations": 65,
   "settlements_total": 2591,
-  "candidate_markets": 128,
+  "candidate_markets": 132,
   "closing_line_values_available": 21,
   "blocks": {
     "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 57,
@@ -1413,7 +1473,7 @@
     "EXPERIMENTAL_EVENT_ALREADY_TRADED": 10,
     "missing_timestamped_BTTS_odds": 15,
     "NEEDS_14_DAY_FORWARD_PERIOD": 2,
-    "missing_timestamped_ML_odds": 32,
+    "missing_timestamped_ML_odds": 36,
     "missing_timestamped_OVER_UNDER_2_5_odds": 8,
     "insufficient_football_home_away_history": 6
   },
@@ -1423,20 +1483,20 @@
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=300",
-        "sha256": "6a215ba747c72525229363460058a33f75c9df96fd5e04b15d289816c54f45ca",
-        "captured_at_utc": "2027-01-01T02:15:35.864787+00:00",
+        "sha256": "05d391579da6c0b63d21bea1e6fd16fdca31ac951f6d027f1cf506add1c3414b",
+        "captured_at_utc": "2027-01-01T03:16:04.152607+00:00",
         "completed_games": 6
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=300",
-        "sha256": "426b42f39a480373b0120a1439d6cae1a6312c6a800b78885090340c345384f3",
-        "captured_at_utc": "2027-01-01T02:15:35.864787+00:00",
+        "sha256": "05f8764e7ed2c944981768f282176935dfb7b8217aa05cfc07b97e7fe5f89134",
+        "captured_at_utc": "2027-01-01T03:16:04.152607+00:00",
         "completed_games": 0
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231&limit=300",
-        "sha256": "f704506bb2cc4c2e782712128be42539874ae7900725ca9e4d693d7a5f382429",
-        "captured_at_utc": "2027-01-01T02:15:35.864787+00:00",
+        "sha256": "fe04dd18c290c0df01c43903cfae6d750b29a792abbbe7db04e429fda51f4d1d",
+        "captured_at_utc": "2027-01-01T03:16:04.152607+00:00",
         "completed_games": 6
       }
     ],
