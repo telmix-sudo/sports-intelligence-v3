@@ -1,8 +1,8 @@
 {
-  "asof_utc": "2027-01-02T01:43:14.895128+00:00",
+  "asof_utc": "2027-01-02T06:24:54.643510+00:00",
   "status": "OPERATIONAL_PROSPECTIVE_PAPER_RESEARCH",
   "pricing_readiness": {
-    "asof_utc": "2027-01-02T01:42:43.432382+00:00",
+    "asof_utc": "2027-01-02T06:24:11.411492+00:00",
     "training_cutoff_exclusive_utc_date": "2027-01-02",
     "events": [
       {
@@ -675,21 +675,6 @@
             "family": "ELO_STANDARD",
             "market": "1X2",
             "sample_min": 195
-          }
-        ]
-      },
-      {
-        "id": "nba:401910240",
-        "sport": "nba",
-        "home": "Utah Jazz",
-        "away": "Boston Celtics",
-        "start_utc": "2027-01-02T02:30:00+00:00",
-        "status": "READY",
-        "forecasts": [
-          {
-            "family": "MULTIMARKET-1.0.0-nba",
-            "market": "ML",
-            "sample_min": 115
           }
         ]
       },
@@ -2009,75 +1994,57 @@
       }
     ]
   },
-  "new_forecasts": 35,
-  "new_settlements": 1,
+  "new_forecasts": 0,
+  "new_settlements": 3,
   "forecasts_total": 2748,
   "zero_stake_forecasts": 2441,
-  "open_observations": 116,
-  "settlements_total": 2625,
-  "candidate_markets": 192,
+  "open_observations": 114,
+  "settlements_total": 2628,
+  "candidate_markets": 191,
   "closing_line_values_available": 22,
   "blocks": {
     "QUARTER_LINE_NEEDS_EXPLICIT_SPLIT_SETTLEMENT": 25,
     "HOLDOUT_BRIER_NOT_BETTER_THAN_UNIFORM": 5,
     "HOLDOUT_LOG_LOSS_NOT_BETTER_THAN_UNIFORM": 5,
-    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 101,
+    "NEEDS_VALIDATED_PROSPECTIVE_MARKET_COMPARISON": 79,
     "NEEDS_100_DISTINCT_EVENTS": 75,
     "NEEDS_14_DISTINCT_MARKET_DATES": 58,
-    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 99,
-    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 73,
-    "CALIBRATION_ERROR_OVER_10PP": 61,
-    "EDGE_BELOW_4PP": 34,
-    "CONSERVATIVE_EV_BELOW_1_PERCENT": 49,
+    "PAIRED_BRIER_EDGE_NOT_ESTABLISHED": 77,
+    "LOG_LOSS_NOT_BETTER_THAN_MARKET": 51,
+    "CALIBRATION_ERROR_OVER_10PP": 59,
+    "EDGE_BELOW_4PP": 26,
+    "CONSERVATIVE_EV_BELOW_1_PERCENT": 39,
     "EXPERIMENTAL_EVENT_ALREADY_TRADED": 16,
     "NEEDS_TWO_BOOKMAKERS": 20,
     "missing_timestamped_ASIAN_HOME_MINUS_0_5_odds": 21,
     "NEEDS_14_DAY_FORWARD_PERIOD": 3,
     "missing_timestamped_BTTS_odds": 26,
     "insufficient_football_home_away_history": 10,
-    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 24,
     "missing_timestamped_OVER_UNDER_2_5_odds": 15,
-    "missing_timestamped_ML_odds": 28
+    "PROSPECTIVE_MODEL_UNDERPERFORMS_MARKET": 2,
+    "missing_timestamped_ML_odds": 44
   },
   "history": {
-    "requests": 6,
+    "requests": 3,
     "failures": [],
     "sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101&limit=300",
-        "sha256": "5d114b9fa51b54d83a38426aeaeb91279936698db3c641ae2a9c9447612f047a",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
+        "sha256": "81816f9253dae86d72232b178e5fd9c3796fff06e2761aee5f03f6662dbe86bd",
+        "captured_at_utc": "2027-01-02T06:24:11.411492+00:00",
         "completed_games": 1
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231&limit=300",
-        "sha256": "15a7882c7936f74cfa666c4d6ec6f6b36efda3d1235a719b0048edbbe9b289e2",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
-        "completed_games": 9
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270101&limit=300",
         "sha256": "50b9c3dd9a55bf543ce5d94f0c58250eaefe529e3de9280c6664ad88d1768e05",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
+        "captured_at_utc": "2027-01-02T06:24:11.411492+00:00",
         "completed_games": 0
       },
       {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261231&limit=300",
-        "sha256": "b38c19d1f6e68c2beb22dd426eb2001236c30173797733bfc652018b5af27763",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
-        "completed_games": 1
-      },
-      {
         "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20270101&limit=300",
-        "sha256": "7a03e58eb33d71d539f9476735817d9a159a9835f0060c2c4f34757e8bfaab05",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
+        "sha256": "b5feba7c065a7c506d12ee1740b6ff70ade30ebce76217f2ff39f5300b2f91f4",
+        "captured_at_utc": "2027-01-02T06:24:11.411492+00:00",
         "completed_games": 5
-      },
-      {
-        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231&limit=300",
-        "sha256": "2f103dcab1dff911fcf4f818c5c2f9cc32e5e32664aa48572007492145e5f7be",
-        "captured_at_utc": "2027-01-02T01:42:43.432382+00:00",
-        "completed_games": 8
       }
     ],
     "games_per_sport": {
@@ -2400,7 +2367,7 @@
   },
   "team_statistics_history": {
     "scoreboard_requests": 0,
-    "summary_requests": 1,
+    "summary_requests": 0,
     "events_with_statistics": 3764,
     "failures": [],
     "missing_stats": 0,
@@ -7074,11 +7041,11 @@
   "experimental_account": {
     "created": true,
     "initial_bankroll_eur": 1000,
-    "bankroll_eur": 977.885,
-    "pnl_eur": -22.115,
+    "bankroll_eur": 977.385,
+    "pnl_eur": -22.615,
     "positions": 307,
-    "open_exposure_eur": 3.5,
-    "open": 7,
+    "open_exposure_eur": 3.0,
+    "open": 6,
     "note": "Separate experimental virtual account; original twelve wallets preserved."
   },
   "settlement_errors": [],
